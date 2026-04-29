@@ -1,0 +1,1562 @@
+{
+  "summary": {
+    "total_posts_scraped": 79,
+    "scraped_at": "2026-04-21T22:08:29.648646Z",
+    "issue_frequency": {
+      "other": 42,
+      "5g_connectivity": 9,
+      "carrier_issue": 8,
+      "wifi_not_working": 7,
+      "firmware_update": 5,
+      "battery_issue": 3,
+      "boot_loop_bricked": 3,
+      "power_cycle": 3,
+      "ethernet_port": 3,
+      "band_lock": 3,
+      "overheating": 3,
+      "network_searching": 3,
+      "sim_card_issue": 2,
+      "esim_issue": 2,
+      "ip_passthrough": 2,
+      "app_not_working": 1,
+      "slow_speed": 1,
+      "factory_reset": 1
+    },
+    "top_issues": [
+      {
+        "issue": "other",
+        "count": 42
+      },
+      {
+        "issue": "5g_connectivity",
+        "count": 9
+      },
+      {
+        "issue": "carrier_issue",
+        "count": 8
+      },
+      {
+        "issue": "wifi_not_working",
+        "count": 7
+      },
+      {
+        "issue": "firmware_update",
+        "count": 5
+      },
+      {
+        "issue": "battery_issue",
+        "count": 3
+      },
+      {
+        "issue": "boot_loop_bricked",
+        "count": 3
+      },
+      {
+        "issue": "power_cycle",
+        "count": 3
+      },
+      {
+        "issue": "ethernet_port",
+        "count": 3
+      },
+      {
+        "issue": "band_lock",
+        "count": 3
+      }
+    ],
+    "by_tag": {
+      "mr6110": {
+        "total_posts": 9,
+        "issue_frequency": {
+          "other": 5,
+          "wifi_not_working": 1,
+          "battery_issue": 1,
+          "firmware_update": 1,
+          "boot_loop_bricked": 1
+        }
+      },
+      "mr6500": {
+        "total_posts": 43,
+        "issue_frequency": {
+          "other": 22,
+          "5g_connectivity": 5,
+          "wifi_not_working": 4,
+          "carrier_issue": 4,
+          "firmware_update": 4,
+          "ethernet_port": 3,
+          "sim_card_issue": 2,
+          "esim_issue": 2,
+          "power_cycle": 2,
+          "ip_passthrough": 2,
+          "boot_loop_bricked": 2,
+          "overheating": 2,
+          "app_not_working": 1,
+          "battery_issue": 1,
+          "slow_speed": 1,
+          "band_lock": 1
+        }
+      },
+      "mr6150": {
+        "total_posts": 27,
+        "issue_frequency": {
+          "other": 15,
+          "5g_connectivity": 4,
+          "carrier_issue": 4,
+          "network_searching": 3,
+          "wifi_not_working": 2,
+          "band_lock": 2,
+          "power_cycle": 1,
+          "factory_reset": 1,
+          "battery_issue": 1,
+          "overheating": 1
+        }
+      }
+    }
+  },
+  "posts": [
+    {
+      "title": "NIghtgear Nighthawk M6 - Nikon Z9 - FTP Settings",
+      "url": "https://community.netgear.com/discussions/aircard/nightgear-nighthawk-m6---nikon-z9---ftp-settings/2477305",
+      "author": "DamonEcosse",
+      "date": "April 19, 2026 at 2:01 PM",
+      "views": 18,
+      "likes": 0,
+      "comments": 0,
+      "solved": false,
+      "preview": "Hello there,     I have recently purchased a Nightgear Nighthawk M6. I am hoping to set it up for sending FTP files from my Nikon Z9 to my Macbook and to find out the best and most efficient settings.     This is for sports photography and I need the images to be sent as quickly as possible without ",
+      "body": "",
+      "replies": [],
+      "tag": "mr6110",
+      "issues": [
+        "other"
+      ],
+      "scraped_at": "2026-04-21T22:00:20.013057Z"
+    },
+    {
+      "title": "MR6110 WiFi Schedule fails to work",
+      "url": "https://community.netgear.com/discussions/aircard/mr6110-wifi-schedule-fails-to-work/2475781",
+      "author": "dhd2026",
+      "date": "March 17, 2026 at 5:00 PM",
+      "views": 133,
+      "likes": 0,
+      "comments": 7,
+      "solved": false,
+      "preview": "Hi all,     I have a Nighthawk M6 MR6110-1TLAUS Mobile router that I am having an issue with. It is running on the latest firmware, NTGX65_12.01.41.00     Every time I try to setup this device to have a schedule to set when the hotspot is usable, the second you enable the schedule (even if there is ",
+      "body": "",
+      "replies": [],
+      "tag": "mr6110",
+      "issues": [
+        "wifi_not_working"
+      ],
+      "scraped_at": "2026-04-21T22:00:25.348567Z"
+    },
+    {
+      "title": "Use supplied power adapter",
+      "url": "https://community.netgear.com/discussions/aircard/use-supplied-power-adapter/2475578",
+      "author": "Plucker",
+      "date": "March 7, 2026 at 2:03 PM",
+      "views": 43,
+      "likes": 0,
+      "comments": 0,
+      "solved": false,
+      "preview": "I noted the EXACT same symptoms when I first tried installing mine 2 years ago. However in my case after getting the unit to work on my Apple USB-C adapter I never could get it to work with its original Netgear charger. As such I opted to connect it to my  Anker Quick Charge 3.0 51.5W 5-Port charger",
+      "body": "",
+      "replies": [],
+      "tag": "mr6110",
+      "issues": [
+        "battery_issue"
+      ],
+      "scraped_at": "2026-04-21T22:00:30.792823Z"
+    },
+    {
+      "title": "Can I please have a firmware update for MR6110?",
+      "url": "https://community.netgear.com/discussions/aircard/can-i-please-have-a-firmware-update-for-mr6110/2475391",
+      "author": "EFurtak",
+      "date": "March 3, 2026 at 5:28 AM",
+      "views": 65,
+      "likes": 0,
+      "comments": 1,
+      "solved": false,
+      "preview": "Hey there  I also need N78 access. Can I please have a firmware update for MR6110?  Many thanks",
+      "body": "",
+      "replies": [],
+      "tag": "mr6110",
+      "issues": [
+        "firmware_update"
+      ],
+      "scraped_at": "2026-04-21T22:00:38.512578Z"
+    },
+    {
+      "title": "MR6110 Won't boot anymore",
+      "url": "https://community.netgear.com/discussions/aircard/mr6110-wont-boot-anymore/2474837",
+      "author": "mikewuk",
+      "date": "February 19, 2026 at 10:48 AM",
+      "views": 80,
+      "likes": 0,
+      "comments": 1,
+      "solved": false,
+      "preview": "My router worked fine for many months but then froze and won't boot past the 'Netgear' screen.    Power cycling and switching between mains and battery doesn't help.    The reset button has no effect.    Reseating the SIM doesn't help.    I was looking to download the firmware and try TFTPing it to ",
+      "body": "",
+      "replies": [],
+      "tag": "mr6110",
+      "issues": [
+        "boot_loop_bricked"
+      ],
+      "scraped_at": "2026-04-21T22:00:43.653110Z"
+    },
+    {
+      "title": "MR5200 broke down",
+      "url": "https://community.netgear.com/discussions/aircard/mr5200-broke-down/2469205",
+      "author": "LeonNab",
+      "date": "November 4, 2025 at 11:48 AM",
+      "views": 160,
+      "likes": 0,
+      "comments": 3,
+      "solved": true,
+      "preview": "Last week at once the battery in my NightHawk M5 said puffff. The screen of my Nighthawk was black..... and no connection no more. After it cooled down I was not able to close the back of the Nighthawk since the battery had become too thick.  I thought I could solve this simply by ordering a new bat",
+      "body": "",
+      "replies": [],
+      "tag": "mr6110",
+      "issues": [
+        "other"
+      ],
+      "scraped_at": "2026-04-21T22:00:49.294360Z"
+    },
+    {
+      "title": "netgear m6 - 6110- tlaus",
+      "url": "https://community.netgear.com/discussions/aircard/netgear-m6---6110--tlaus/2468387",
+      "author": "nszoubai",
+      "date": "October 23, 2025 at 5:15 PM",
+      "views": 120,
+      "likes": 0,
+      "comments": 1,
+      "solved": false,
+      "preview": "Good evening my friends  I have a Netgear m6 mr6110 router, Australian version, but I discovered that this version does not support 5G frequencies except n78 only. Is there a way to activate the rest of the 5G frequencies such as n40 - n77 - n28? I am from Saudi Arabia and all of these frequencies w",
+      "body": "",
+      "replies": [],
+      "tag": "mr6110",
+      "issues": [
+        "other"
+      ],
+      "scraped_at": "2026-04-21T22:00:54.770061Z"
+    },
+    {
+      "title": "NIGHTHAWK M6 & M6 PRO Connectivity Issue Resolved!",
+      "url": "https://community.netgear.com/discussions/aircard/nighthawk-m6--m6-pro-connectivity-issue-resolved/2465491",
+      "author": "KevinLiT",
+      "date": "September 16, 2025 at 7:05 AM",
+      "views": 776,
+      "likes": 4,
+      "comments": 0,
+      "solved": false,
+      "preview": "Hello NIGHTHAWK Community, \n   \n A new software update is now available and being pushed over the air to all AT&T M6 Pro and M6 devices to address the recent Ethernet issue. If your device does not show PRI version 4.10 under Device Information, please check for updates manually from your device. \n ",
+      "body": "",
+      "replies": [],
+      "tag": "mr6110",
+      "issues": [
+        "other"
+      ],
+      "scraped_at": "2026-04-21T22:01:00.014714Z"
+    },
+    {
+      "title": "POWER OFF MR6110 & POWER BACK ON!",
+      "url": "https://community.netgear.com/discussions/aircard/power-off-mr6110--power-back-on/2465701",
+      "author": "coxcm88",
+      "date": "September 12, 2025 at 9:30 PM",
+      "views": 100,
+      "likes": 0,
+      "comments": 1,
+      "solved": false,
+      "preview": "A new update was just pushed through after a power cycle.  I will let you know if this is the fix for the ethernet port.",
+      "body": "",
+      "replies": [],
+      "tag": "mr6110",
+      "issues": [
+        "other"
+      ],
+      "scraped_at": "2026-04-21T22:01:05.372212Z"
+    },
+    {
+      "title": "MR6450 crashes when SIM card is used",
+      "url": "https://community.netgear.com/discussions/aircard/mr6450-crashes-when-sim-card-is-used/2476954",
+      "author": "someoneelse2222",
+      "date": "April 13, 2026 at 6:07 AM",
+      "views": 35,
+      "likes": 0,
+      "comments": 0,
+      "solved": false,
+      "preview": "Hi,  I have an issue with my MR6450, it works fine when there is no sim card inserted but as soon as it boots with one in it crashes?  Firmware version: NTGX6_12_74.00",
+      "body": "",
+      "replies": [],
+      "tag": "mr6500",
+      "issues": [
+        "sim_card_issue"
+      ],
+      "scraped_at": "2026-04-21T22:01:42.310643Z"
+    },
+    {
+      "title": "Failed eSIM Installation on NETGEAR MH7150 May Break WiFi Functionality",
+      "url": "https://community.netgear.com/discussions/aircard/failed-esim-installation-on-netgear-mh7150-may-break-wifi-functionality/2476931",
+      "author": "Jirasin",
+      "date": "April 12, 2026 at 7:40 AM",
+      "views": 32,
+      "likes": 0,
+      "comments": 0,
+      "solved": false,
+      "preview": "I tried installing a third-party eSIM (free mobile esim) that requires verification code .     However, I quickly realized:     The device has no interface to input verification codes  There’s no way to complete the activation flow  The installation process gets stuck halfway     At first, I assumed",
+      "body": "",
+      "replies": [],
+      "tag": "mr6500",
+      "issues": [
+        "wifi_not_working",
+        "esim_issue"
+      ],
+      "scraped_at": "2026-04-21T22:01:47.626338Z"
+    },
+    {
+      "title": "eSIM Data Plan Lost After Device Reset (NETGEAR MH7150)",
+      "url": "https://community.netgear.com/discussions/aircard/esim-data-plan-lost-after-device-reset-netgear-mh7150/2476929",
+      "author": "Jirasin",
+      "date": "April 12, 2026 at 7:28 AM",
+      "views": 18,
+      "likes": 0,
+      "comments": 0,
+      "solved": false,
+      "preview": "Dear NETGEAR Support Team,     I am writing to request assistance regarding an issue with my recently purchased eSIM data plan.     I purchased the following plan:     Plan: 10GB Asia & Oceania  Subscription ID: sub_0VGUc2HI2i0X3r0diK2lZasizVR7  Purchase Date: Saturday, Apr 11, 2026, 3:28 AM     How",
+      "body": "",
+      "replies": [],
+      "tag": "mr6500",
+      "issues": [
+        "esim_issue",
+        "power_cycle"
+      ],
+      "scraped_at": "2026-04-21T22:01:52.719128Z"
+    },
+    {
+      "title": "M6 and IP-passthrough with routable static IP",
+      "url": "https://community.netgear.com/discussions/aircard/m6-and-ip-passthrough-with-routable-static-ip/2474093",
+      "author": "pprindeville",
+      "date": "April 3, 2026 at 9:49 AM",
+      "views": 604,
+      "likes": 0,
+      "comments": 22,
+      "solved": false,
+      "preview": "I have an M6 Pro (MR6550) and a T-Mobile business internet account, and I'm unable to use the M6 in passthrough mode.     The M6 (the hotspot) does some pretty inexplicable things.  Like ARP my firewall from 192.168.3.1.     As I said, my firewall has a public routable (non RFC-1918) address, so 192",
+      "body": "",
+      "replies": [],
+      "tag": "mr6500",
+      "issues": [
+        "ethernet_port",
+        "ip_passthrough"
+      ],
+      "scraped_at": "2026-04-21T22:01:58.018783Z"
+    },
+    {
+      "title": "MR7500 (M7 Ultra Telstra) not connecting to 5G on Optus – Solution / Fix",
+      "url": "https://community.netgear.com/discussions/aircard/mr7500-m7-ultra-telstra-not-connecting-to-5g-on-optus-%E2%80%93-solution--fix/2476542",
+      "author": "Insider",
+      "date": "April 2, 2026 at 6:16 AM",
+      "views": 61,
+      "likes": 0,
+      "comments": 1,
+      "solved": false,
+      "preview": "Hello everyone,     I wanted to share a full update on this issue in case it helps others, as I was facing the exact same problem.     Device:  Netgear Nighthawk M7 Ultra (MR7500 – Telstra firmware)     Firmware:  NTGX75_10.04.09.00  GUI: M7_Telstra_v07.01.47.00     Issue:  The device was only conne",
+      "body": "",
+      "replies": [],
+      "tag": "mr6500",
+      "issues": [
+        "5g_connectivity",
+        "carrier_issue"
+      ],
+      "scraped_at": "2026-04-21T22:02:03.514632Z"
+    },
+    {
+      "title": "MR7500 (M7 Ultra Telstra) not connecting to 5G on Optus – firmware restriction?",
+      "url": "https://community.netgear.com/discussions/aircard/mr7500-m7-ultra-telstra-not-connecting-to-5g-on-optus-%E2%80%93-firmware-restriction/2474744",
+      "author": "masifazmat",
+      "date": "April 2, 2026 at 6:10 AM",
+      "views": 158,
+      "likes": 0,
+      "comments": 2,
+      "solved": false,
+      "preview": "Hello everyone,     I have a Netgear Nighthawk M7 Ultra (MR7500) originally branded with Telstra firmware.     Current firmware details:     Firmware Version: NTGX75_10.04.09.00     GUI Version: M7_Telstra_v07.01.47.00     The device is unlocked and paid outright.     I am using an Optus 5G SIM in a",
+      "body": "",
+      "replies": [],
+      "tag": "mr6500",
+      "issues": [
+        "firmware_update",
+        "5g_connectivity",
+        "carrier_issue"
+      ],
+      "scraped_at": "2026-04-21T22:02:08.668390Z"
+    },
+    {
+      "title": "Official Firmware Update Bricked M6 Pro - Stuck on Logo",
+      "url": "https://community.netgear.com/discussions/aircard/official-firmware-update-bricked-m6-pro---stuck-on-logo/2476102",
+      "author": "PBSoundy",
+      "date": "March 24, 2026 at 2:51 AM",
+      "views": 199,
+      "likes": 0,
+      "comments": 4,
+      "solved": false,
+      "preview": "My Nighthawk M6 Pro was working perfectly until it downloaded an official Netgear firmware update yesterday. The update failed and bricked the device. It is now permanently stuck in a boot loop on the Netgear logo. Hard resets do not work. I bought this directly from Netgear UK in March 2023. Since ",
+      "body": "",
+      "replies": [],
+      "tag": "mr6500",
+      "issues": [
+        "firmware_update",
+        "boot_loop_bricked"
+      ],
+      "scraped_at": "2026-04-21T22:02:14.161480Z"
+    },
+    {
+      "title": "I’ve recently started having this problem for my MR6550 while using a Verizon SIM card",
+      "url": "https://community.netgear.com/discussions/aircard/i%E2%80%99ve-recently-started-having-this-problem-for-my-mr6550-while-using-a-verizon-si/2476009",
+      "author": "Draco_Dread",
+      "date": "March 19, 2026 at 1:45 AM",
+      "views": 64,
+      "likes": 0,
+      "comments": 1,
+      "solved": false,
+      "preview": "Hello,     I’ve recently started having this problem for my MR6550 while using a Verizon SIM card. I can access the web page but if I try to use my app on my iPhone 16 Plus with iOS 23.3.1 it says that the router is not supported. I’ve already updated the firm wear on the device, and I’ve uninstalle",
+      "body": "",
+      "replies": [],
+      "tag": "mr6500",
+      "issues": [
+        "sim_card_issue",
+        "carrier_issue"
+      ],
+      "scraped_at": "2026-04-21T22:02:19.698791Z"
+    },
+    {
+      "title": "Nighthawk/AT&T/Disconnecting #MR7400",
+      "url": "https://community.netgear.com/discussions/aircard/nighthawkattdisconnecting-mr7400/2475729",
+      "author": "tullycarrccs",
+      "date": "March 11, 2026 at 7:40 AM",
+      "views": 42,
+      "likes": 0,
+      "comments": 0,
+      "solved": false,
+      "preview": "I have an MR7400 mobile router.  I have 2 laptops and one smart phone connected to it.  Service by AT&T, unlimited data (or so they say).  While using the hotspot (from multiple locations) i get a \"no internet\" pop up/message on my laptop.  Phone data quits working until I turn off wifi.  The router",
+      "body": "",
+      "replies": [],
+      "tag": "mr6500",
+      "issues": [
+        "other"
+      ],
+      "scraped_at": "2026-04-21T22:02:24.966065Z"
+    },
+    {
+      "title": "no software update available",
+      "url": "https://community.netgear.com/discussions/aircard/no-software-update-available/2474706",
+      "author": "Manitou",
+      "date": "March 4, 2026 at 7:30 AM",
+      "views": 551,
+      "likes": 0,
+      "comments": 11,
+      "solved": true,
+      "preview": "I received a message from Netgear that I should update my MR6450 - Nighthawk M6 Pro mobile router as soon as possible. However, there is no software update available when I request an update through the device's menu. The current software version in my M6Pro is: NTGX65_12.01.54.00 and is from 12 Apr",
+      "body": "",
+      "replies": [],
+      "tag": "mr6500",
+      "issues": [
+        "firmware_update"
+      ],
+      "scraped_at": "2026-04-21T22:02:30.574746Z"
+    },
+    {
+      "title": "MR7450",
+      "url": "https://community.netgear.com/discussions/aircard/mr7450/2467447",
+      "author": "Fortra",
+      "date": "February 8, 2026 at 9:31 PM",
+      "views": 1,
+      "likes": 1,
+      "comments": 24,
+      "solved": true,
+      "preview": "I have purchased a Netgear MR7450 mobile router, it's working as it should. However, the problem I have with it, within the Advanced option Data Usage is that it's NOT showing the number of (0 Day's left). I have included a screen shot of the problem. I have setup the selected trigger date for it to",
+      "body": "",
+      "replies": [],
+      "tag": "mr6500",
+      "issues": [
+        "other"
+      ],
+      "scraped_at": "2026-04-21T22:02:37.370906Z"
+    },
+    {
+      "title": "M7 Pro (MR7400)... Bridge Mode/IP-Passthrough Only Works After Reboot?",
+      "url": "https://community.netgear.com/discussions/aircard/m7-pro-mr7400-bridge-modeip-passthrough-only-works-after-reboot/2473332",
+      "author": "user-not-found",
+      "date": "January 21, 2026 at 12:01 AM",
+      "views": 741,
+      "likes": 0,
+      "comments": 10,
+      "solved": false,
+      "preview": "As the topic says... If I reboot the router to which the M7 is attached via eth, then I have to reboot the M7 as well before bridge mode works.      Has anyone else experienced this, or the contrary; bridge mode works without having to reboot the M7?     Also.... what gives with not being able to re",
+      "body": "",
+      "replies": [],
+      "tag": "mr6500",
+      "issues": [
+        "ethernet_port",
+        "power_cycle",
+        "ip_passthrough"
+      ],
+      "scraped_at": "2026-04-21T22:02:42.728647Z"
+    },
+    {
+      "title": "MR7400 (M7 Pro AT&T)",
+      "url": "https://community.netgear.com/discussions/aircard/mr7400-m7-pro-att/2473181",
+      "author": "bigs_",
+      "date": "January 16, 2026 at 2:47 PM",
+      "views": 390,
+      "likes": 0,
+      "comments": 1,
+      "solved": false,
+      "preview": "I've got it setup, firmware updated, but I'm unable to change specific settings like WIFI settings, even disabling/enabling wifi is not enabled, either on the device or through http://attwifimanager/.      A number of settings are simply greyed out and you're not able to interact with them.      Aft",
+      "body": "",
+      "replies": [],
+      "tag": "mr6500",
+      "issues": [
+        "other"
+      ],
+      "scraped_at": "2026-04-21T22:02:48.199381Z"
+    },
+    {
+      "title": "Extender for MR6500",
+      "url": "https://community.netgear.com/discussions/aircard/extender-for-mr6500/2472943",
+      "author": "magsm5",
+      "date": "January 16, 2026 at 2:23 PM",
+      "views": 390,
+      "likes": 0,
+      "comments": 4,
+      "solved": false,
+      "preview": "I have acquired a Nighthawk MR6500 and am looking for an extender.  I can see that models like the EX8000 have been recommended in the past, but these are no longer updated by Netgear, so I'm wondering if there is anything more recent that will work with it?  Thanksf",
+      "body": "",
+      "replies": [],
+      "tag": "mr6500",
+      "issues": [
+        "other"
+      ],
+      "scraped_at": "2026-04-21T22:02:53.798157Z"
+    },
+    {
+      "title": "Orange Light",
+      "url": "https://community.netgear.com/discussions/aircard/orange-light/2471966",
+      "author": "PaulAU",
+      "date": "December 23, 2025 at 7:05 AM",
+      "views": 371,
+      "likes": 1,
+      "comments": 2,
+      "solved": false,
+      "preview": "I have a Nighthawk M6 Pro. On the Home Screen, I get an orange triangle with an exclamation mark inside it. I understand this might be an error or maybe a notification that needs attention BUT I cannot find where to find out what this means. The manual is no help. This device is out of warranty so N",
+      "body": "",
+      "replies": [],
+      "tag": "mr6500",
+      "issues": [
+        "other"
+      ],
+      "scraped_at": "2026-04-21T22:02:59.255658Z"
+    },
+    {
+      "title": "Nigthhawk M6 Pro, 3 networks simultaneously",
+      "url": "https://community.netgear.com/discussions/aircard/nigthhawk-m6-pro-3-networks-simultaneously/2471789",
+      "author": "Anzeigefehler",
+      "date": "December 23, 2025 at 4:57 AM",
+      "views": 290,
+      "likes": 0,
+      "comments": 1,
+      "solved": false,
+      "preview": "Hello everyone,  Can anyone tell me how to use three networks (2.4 GHz, 5 GHz, and 6 GHz) simultaneously?  I am using the Nighthawk M6 Pro.  I would really appreciate your help.",
+      "body": "",
+      "replies": [],
+      "tag": "mr6500",
+      "issues": [
+        "other"
+      ],
+      "scraped_at": "2026-04-21T22:03:05.153004Z"
+    },
+    {
+      "title": "MR 7450 is not detectable in mobile app..",
+      "url": "https://community.netgear.com/discussions/aircard/mr-7450-is-not-detectable-in-mobile-app-/2470439",
+      "author": "VadiChek",
+      "date": "December 12, 2025 at 7:25 AM",
+      "views": 320,
+      "likes": 1,
+      "comments": 4,
+      "solved": false,
+      "preview": "Hello! Recently purchased an Nighthawk MR7450 mobile router and am experiencing the following issue: it can't detect in Netgear Mobile app. It's connected via Wi-Fi and web access is fine. I also have an MR6550 mobile hotspot, and it can be detected and connected to your app without any issues. The ",
+      "body": "",
+      "replies": [],
+      "tag": "mr6500",
+      "issues": [
+        "app_not_working"
+      ],
+      "scraped_at": "2026-04-21T22:03:10.608049Z"
+    },
+    {
+      "title": "Nighthawk M7pro MTU problems.",
+      "url": "https://community.netgear.com/discussions/aircard/nighthawk-m7pro-mtu-problems-/2469865",
+      "author": "kentosgatharp",
+      "date": "November 16, 2025 at 12:55 AM",
+      "views": 202,
+      "likes": 0,
+      "comments": 1,
+      "solved": false,
+      "preview": "While trying to play xbox multi-player states MTU problems. How do you change MTU or fix MTU problems.",
+      "body": "",
+      "replies": [],
+      "tag": "mr6500",
+      "issues": [
+        "other"
+      ],
+      "scraped_at": "2026-04-21T22:03:16.047468Z"
+    },
+    {
+      "title": "I purchased a used M6 Pro that did not come with the power adapter",
+      "url": "https://community.netgear.com/discussions/aircard/i-purchased-a-used-m6-pro-that-did-not-come-with-the-power-adapter/2469595",
+      "author": "kbashby",
+      "date": "November 13, 2025 at 8:13 PM",
+      "views": 150,
+      "likes": 0,
+      "comments": 1,
+      "solved": false,
+      "preview": "I purchased a used M6 Pro that did not come with the power adapter.  I saw the same error when I tried to run with the battery removed.  I tried several different power adapters and still received the same warning message.  In another forum someone said they solved it by using a Quick Charge 2.0 pow",
+      "body": "",
+      "replies": [],
+      "tag": "mr6500",
+      "issues": [
+        "battery_issue"
+      ],
+      "scraped_at": "2026-04-21T22:03:21.554858Z"
+    },
+    {
+      "title": "M6 PRO Wifi Signal Dropping Out",
+      "url": "https://community.netgear.com/discussions/aircard/m6-pro-wifi-signal-dropping-out/2468904",
+      "author": "Autoben",
+      "date": "November 11, 2025 at 4:23 AM",
+      "views": 985,
+      "likes": 0,
+      "comments": 39,
+      "solved": false,
+      "preview": "We have a M6 Pro Nighthawk modem which has been great & worked very well the past couple of years.    The Nighthawk is connected directly to power with no battery fitted & has a couple of wifi cameras running off them at 2.4g.  However in the past week (since the latest firmware update 25/10) it now",
+      "body": "",
+      "replies": [],
+      "tag": "mr6500",
+      "issues": [
+        "wifi_not_working",
+        "slow_speed"
+      ],
+      "scraped_at": "2026-04-21T22:03:27.548515Z"
+    },
+    {
+      "title": "MR7400 became brick",
+      "url": "https://community.netgear.com/discussions/aircard/mr7400-became-brick/2467958",
+      "author": "jackjohn",
+      "date": "October 23, 2025 at 5:11 AM",
+      "views": 124,
+      "likes": 0,
+      "comments": 5,
+      "solved": false,
+      "preview": "Hello everyone, my MR7400 became brick after upgrade, the screen is black and no response, i tried to get download mode or fastboot mode also no response, and when i connected the brick MR7400 to my PC, will show a COM port Qualcomm HS-USB Diagnostics 900E, what should i do to restore my MR7400? Tha",
+      "body": "",
+      "replies": [],
+      "tag": "mr6500",
+      "issues": [
+        "boot_loop_bricked"
+      ],
+      "scraped_at": "2026-04-21T22:03:33.729634Z"
+    },
+    {
+      "title": "MR7500 M7 Blocking VPN clients with MacOS Tahoe 26",
+      "url": "https://community.netgear.com/discussions/aircard/mr7500-m7-blocking-vpn-clients-with-macos-tahoe-26/2466533",
+      "author": "carl-chapman",
+      "date": "September 27, 2025 at 1:31 AM",
+      "views": 385,
+      "likes": 1,
+      "comments": 4,
+      "solved": false,
+      "preview": "Hi,     I run a MacBookPro M2 through a MR7500 Nighthawk M7 (on the Telstra network).     I use OpenVPN client software to connect to a remote business network, and it has been running fine for years.     However after recently upgrading to MacOS Tahoe 26 on my laptop, iPad and iPhone, my M7 is bloc",
+      "body": "",
+      "replies": [],
+      "tag": "mr6500",
+      "issues": [
+        "other"
+      ],
+      "scraped_at": "2026-04-21T22:03:39.243964Z"
+    },
+    {
+      "title": "Managing M6 Pro with Insight Pro - Key Settings Missing?",
+      "url": "https://community.netgear.com/discussions/aircard/managing-m6-pro-with-insight-pro---key-settings-missing/2463884",
+      "author": "geofco",
+      "date": "September 23, 2025 at 6:34 AM",
+      "views": 246,
+      "likes": 0,
+      "comments": 9,
+      "solved": false,
+      "preview": "Hi,      I have purchased an Insight Pro subscription to try to manage my M6 Pro MR6450 mobile router remotely. I have successfully managed to get the router enrolled and can see it through the Insight Portal. have built a device profile with most of the settings I need the M6 to have, but I cannot ",
+      "body": "",
+      "replies": [],
+      "tag": "mr6500",
+      "issues": [
+        "other"
+      ],
+      "scraped_at": "2026-04-21T22:03:44.601729Z"
+    },
+    {
+      "title": "Nighthawk M6 Pro Ethernet port",
+      "url": "https://community.netgear.com/discussions/aircard/nighthawk-m6-pro-ethernet-port/2465165",
+      "author": "AnnetteL",
+      "date": "September 17, 2025 at 12:35 PM",
+      "views": 1,
+      "likes": 6,
+      "comments": 68,
+      "solved": false,
+      "preview": "After recent automatic update, Ethernet port on nighthawk M6 Pro not working. Can toggle it on/off, but has no output signal. Any troubleshooting suggestions?",
+      "body": "",
+      "replies": [],
+      "tag": "mr6500",
+      "issues": [
+        "ethernet_port"
+      ],
+      "scraped_at": "2026-04-21T22:03:50.662146Z"
+    },
+    {
+      "title": "NIGHTHAWK M6 & M6 PRO Connectivity Issue Resolved!",
+      "url": "https://community.netgear.com/discussions/aircard/nighthawk-m6--m6-pro-connectivity-issue-resolved/2465491",
+      "author": "KevinLiT",
+      "date": "September 16, 2025 at 7:05 AM",
+      "views": 776,
+      "likes": 4,
+      "comments": 0,
+      "solved": false,
+      "preview": "Hello NIGHTHAWK Community, \n   \n A new software update is now available and being pushed over the air to all AT&T M6 Pro and M6 devices to address the recent Ethernet issue. If your device does not show PRI version 4.10 under Device Information, please check for updates manually from your device. \n ",
+      "body": "",
+      "replies": [],
+      "tag": "mr6500",
+      "issues": [
+        "other"
+      ],
+      "scraped_at": "2026-04-21T22:03:55.909913Z"
+    },
+    {
+      "title": "MR7400 Bugs",
+      "url": "https://community.netgear.com/discussions/aircard/mr7400-bugs/2465801",
+      "author": "Hoffstrong9",
+      "date": "September 14, 2025 at 2:41 PM",
+      "views": 148,
+      "likes": 0,
+      "comments": 0,
+      "solved": false,
+      "preview": "MR7400 Bug: WiFi standby issue with apostrophe in SSID + Cellular tab only shows info in Cellular-only mode     I’m using a Netgear Nighthawk MR7400 (M7 Pro) and have run into two reproducible issues:      WiFi Standby with Apostrophe in SSID  If I set my SSID to include an apostrophe (e.g. Hoff's N",
+      "body": "",
+      "replies": [],
+      "tag": "mr6500",
+      "issues": [
+        "other"
+      ],
+      "scraped_at": "2026-04-21T22:04:01.198976Z"
+    },
+    {
+      "title": "Is there a way to disable IPv6 on MR6500",
+      "url": "https://community.netgear.com/discussions/aircard/is-there-a-way-to-disable-ipv6-on-mr6500/2465207",
+      "author": "Mgross102",
+      "date": "September 6, 2025 at 6:43 PM",
+      "views": 51,
+      "likes": 0,
+      "comments": 0,
+      "solved": false,
+      "preview": "I need to disable IPv6 because some games just refuse to connect with IPv6 on.",
+      "body": "",
+      "replies": [],
+      "tag": "mr6500",
+      "issues": [
+        "other"
+      ],
+      "scraped_at": "2026-04-21T22:04:06.412591Z"
+    },
+    {
+      "title": "How to unlock 5G SA in band region for MR6550",
+      "url": "https://community.netgear.com/discussions/aircard/how-to-unlock-5g-sa-in-band-region-for-mr6550/2464651",
+      "author": "totorotenten",
+      "date": "September 1, 2025 at 1:08 AM",
+      "views": 95,
+      "likes": 0,
+      "comments": 1,
+      "solved": false,
+      "preview": "Dear all      I bought a model MR6550-100PAS on Amazon US store from last year     Now I’m using it in Viet Nam and it only has two options in Band Region menu     4G  4G+5G ( 5G NSA)     I need one more option is 5G ( SA) to use with other carriers      How can I unlock more 5G band for it?     Tha",
+      "body": "",
+      "replies": [],
+      "tag": "mr6500",
+      "issues": [
+        "5g_connectivity",
+        "band_lock"
+      ],
+      "scraped_at": "2026-04-21T22:04:12.762372Z"
+    },
+    {
+      "title": "MR5200 (M5) Download Firmware",
+      "url": "https://community.netgear.com/discussions/aircard/mr5200-m5-download-firmware/2464227",
+      "author": "ChePepito",
+      "date": "August 31, 2025 at 8:09 AM",
+      "views": 317,
+      "likes": 0,
+      "comments": 3,
+      "solved": false,
+      "preview": "Hi guys,     I need to update the firmware of my M5 Nighthawk (MR5200); i suspect that it is not working correctly... impossible to connect to any internet operator.     I have the firmaware: NTGX55_12.04.17.00 (MR5200-100EUS)     Can someone give me a link to download the firmware ? Netgear gives o",
+      "body": "",
+      "replies": [],
+      "tag": "mr6500",
+      "issues": [
+        "firmware_update"
+      ],
+      "scraped_at": "2026-04-21T22:04:18.379781Z"
+    },
+    {
+      "title": "MR6500 shutting off multiple times a day",
+      "url": "https://community.netgear.com/discussions/aircard/mr6500-shutting-off-multiple-times-a-day/2461947",
+      "author": "Mgross102",
+      "date": "August 8, 2025 at 7:32 AM",
+      "views": 120,
+      "likes": 0,
+      "comments": 4,
+      "solved": false,
+      "preview": "Saw some previous discussions about the same issue. Running, no battery mode, Device is shutting down multiple times in a day's use. Previous discussions all said to update the firmware device is showing that it is up to date.      Current firmware NTGX65_12.01.49.00",
+      "body": "",
+      "replies": [],
+      "tag": "mr6500",
+      "issues": [
+        "other"
+      ],
+      "scraped_at": "2026-04-21T22:04:24.200155Z"
+    },
+    {
+      "title": "How to Bind IP-Address to MAC-address on M6",
+      "url": "https://community.netgear.com/discussions/aircard/how-to-bind-ip-address-to-mac-address-on-m6/2462491",
+      "author": "snahl",
+      "date": "August 3, 2025 at 2:49 PM",
+      "views": 158,
+      "likes": 1,
+      "comments": 2,
+      "solved": false,
+      "preview": "Is there an option to bind predefined IP-Address(es) to certain MAC address(es) on a Nighthawk M6 MR6450?  How could that be achieved otherwise (for example with some other device on the same Network)?",
+      "body": "",
+      "replies": [],
+      "tag": "mr6500",
+      "issues": [
+        "other"
+      ],
+      "scraped_at": "2026-04-21T22:04:29.842183Z"
+    },
+    {
+      "title": "Mobile Call",
+      "url": "https://community.netgear.com/discussions/aircard/mobile-call/2460024",
+      "author": "GovernorNG",
+      "date": "July 27, 2025 at 10:10 PM",
+      "views": 233,
+      "likes": 0,
+      "comments": 1,
+      "solved": false,
+      "preview": "How can I make and recieve mobile call form the sim in the my router, when my laptop is connected to Nighthawk MR1100 router?",
+      "body": "",
+      "replies": [],
+      "tag": "mr6500",
+      "issues": [
+        "other"
+      ],
+      "scraped_at": "2026-04-21T22:04:35.437792Z"
+    },
+    {
+      "title": "Using MR6500 with Unifi Express Router",
+      "url": "https://community.netgear.com/discussions/aircard/using-mr6500-with-unifi-express-router/2460433",
+      "author": "sidprice",
+      "date": "July 23, 2025 at 10:22 PM",
+      "views": 131,
+      "likes": 0,
+      "comments": 4,
+      "solved": false,
+      "preview": "I just purchased an MR6500 and I need some pointers of how to set it up to work with my current network.      My router is a Unifi Express device and presently it connects to a DSL modem. I want to replace the DSL with the MR6500. I am planning to connect the MR6500 using ethernet and to connect the",
+      "body": "",
+      "replies": [],
+      "tag": "mr6500",
+      "issues": [
+        "other"
+      ],
+      "scraped_at": "2026-04-21T22:04:41.120200Z"
+    },
+    {
+      "title": "SIM unlock domains not working",
+      "url": "https://community.netgear.com/discussions/aircard/sim-unlock-domains-not-working/2461300",
+      "author": "mhewitt23",
+      "date": "July 22, 2025 at 11:12 PM",
+      "views": 289,
+      "likes": 0,
+      "comments": 1,
+      "solved": false,
+      "preview": "Hello,   My unlocked M1 connects to my devices, I’m all logged in, and the signal works, but I am prompted to unlock my SIM to connect to Internet. However, the suggested http://attwifimanager and routerlogin domains and IP domain do not load     I have cleared cache and done everything suggested. T",
+      "body": "",
+      "replies": [],
+      "tag": "mr6500",
+      "issues": [
+        "other"
+      ],
+      "scraped_at": "2026-04-21T22:04:46.952843Z"
+    },
+    {
+      "title": "Need to find AT&T PUK Code for Refurbished Nighthawk MR7400",
+      "url": "https://community.netgear.com/discussions/aircard/need-to-find-att-puk-code-for-refurbished-nighthawk-mr7400/2459607",
+      "author": "JEONeill71",
+      "date": "July 20, 2025 at 12:18 AM",
+      "views": 152,
+      "likes": 0,
+      "comments": 2,
+      "solved": false,
+      "preview": "Just purchased a refurbished Nighthawk M7 Pro 5G MR7400 Mobile hotspot router for AT&T and it is asking for the AT&T PUK Code to unlock the SIM.  Who or where can I get this information from?",
+      "body": "",
+      "replies": [],
+      "tag": "mr6500",
+      "issues": [
+        "other"
+      ],
+      "scraped_at": "2026-04-21T22:04:52.228247Z"
+    },
+    {
+      "title": "How do I lock my Netgear Nighthawk hotspot to only use 5G?",
+      "url": "https://community.netgear.com/discussions/aircard/how-do-i-lock-my-netgear-nighthawk-hotspot-to-only-use-5g/2460281",
+      "author": "hummous",
+      "date": "July 2, 2025 at 1:39 AM",
+      "views": 166,
+      "likes": 0,
+      "comments": 6,
+      "solved": false,
+      "preview": "It keeps flipping back to 4G even though there is a strong, fast 5G signal available. I have to reboot the hotspot for it to go back to the much faster 5G signal. Give it a few minutes or a few hours and it'll get stuck on 4G. The hotspot is stationary. I am not moving it at all when this happens.",
+      "body": "",
+      "replies": [],
+      "tag": "mr6500",
+      "issues": [
+        "5g_connectivity",
+        "overheating"
+      ],
+      "scraped_at": "2026-04-21T22:04:57.703107Z"
+    },
+    {
+      "title": "Nighthawk mr5200 no service",
+      "url": "https://community.netgear.com/discussions/aircard/nighthawk-mr5200-no-service/2458841",
+      "author": "TiemcoBolt",
+      "date": "June 17, 2025 at 10:15 AM",
+      "views": 84,
+      "likes": 0,
+      "comments": 2,
+      "solved": false,
+      "preview": "Hello,  I have taken over an MR5200 from someone and now the device appears to be unable to connect.  I have tried this with a card from Vodafone and Movistar.  I have tried both automatic and manual network modes.     When the card is used in a Huawei device, it works fine.     The MR5200 runs on f",
+      "body": "",
+      "replies": [],
+      "tag": "mr6500",
+      "issues": [
+        "other"
+      ],
+      "scraped_at": "2026-04-21T22:05:03.049163Z"
+    },
+    {
+      "title": "Nighthawk M7 Pro release in EU",
+      "url": "https://community.netgear.com/discussions/aircard/nighthawk-m7-pro-release-in-eu/2459254",
+      "author": "Okan02",
+      "date": "June 14, 2025 at 6:20 AM",
+      "views": 129,
+      "likes": 0,
+      "comments": 0,
+      "solved": false,
+      "preview": "I wanted to ask if and when the M7 Pro gets release in EU.  Is there already an etimated date for this ?",
+      "body": "",
+      "replies": [],
+      "tag": "mr6500",
+      "issues": [
+        "other"
+      ],
+      "scraped_at": "2026-04-21T22:05:08.577023Z"
+    },
+    {
+      "title": "Nighthawk M7 Ultra (Telstra)",
+      "url": "https://community.netgear.com/discussions/aircard/nighthawk-m7-ultra-telstra/2458775",
+      "author": "prchappy",
+      "date": "June 8, 2025 at 3:02 AM",
+      "views": 143,
+      "likes": 0,
+      "comments": 2,
+      "solved": false,
+      "preview": "I am looking at buying this product to use at home. I have tried a Nighthawk 4G M2 model and it does not give me the WiFi range required for a camera setup for the backyard. Currently using NBN.     Does the M7 Ultra give a greater straight line metre/feet Wi Fi coverage?      The only info I can fi",
+      "body": "",
+      "replies": [],
+      "tag": "mr6500",
+      "issues": [
+        "carrier_issue"
+      ],
+      "scraped_at": "2026-04-21T22:05:14.134085Z"
+    },
+    {
+      "title": "Nighthawk M7 Pro Hotspot Wifi range stuck on \"Long\"???",
+      "url": "https://community.netgear.com/discussions/aircard/nighthawk-m7-pro-hotspot-wifi-range-stuck-on-long/2458695",
+      "author": "brittb92",
+      "date": "June 6, 2025 at 6:31 AM",
+      "views": 156,
+      "likes": 0,
+      "comments": 0,
+      "solved": false,
+      "preview": "Hello! This is a recent issue that has started within the last couple of days and I'm not sure how to fix it... Usually when my hotspot resets, it automatically changes it to the \"long\" wifi range option. I don't like this because it makes my connection issues bad, so I set it back to \"standard\" eve",
+      "body": "",
+      "replies": [],
+      "tag": "mr6500",
+      "issues": [
+        "wifi_not_working",
+        "overheating"
+      ],
+      "scraped_at": "2026-04-21T22:05:19.368133Z"
+    },
+    {
+      "title": "Feature Request: Security Protocol (IPsec, OpenVPN, WireGuard)",
+      "url": "https://community.netgear.com/discussions/aircard/feature-request-security-protocol-ipsec-openvpn-wireguard/2458516",
+      "author": "stonix82",
+      "date": "June 4, 2025 at 12:45 AM",
+      "views": 139,
+      "likes": 0,
+      "comments": 0,
+      "solved": false,
+      "preview": "Hello Netgear and Community,     in the meantime most of any routers (i. e. AVM/FritzBox, NetModule, etc.) supports least as one security protocol. I'm wondering that I can't find any VPN feature on the Nighthawk M6 Pro. A 5G high performance mobile router worth about 1000 EUR. I think IPsec, OpenVP",
+      "body": "",
+      "replies": [],
+      "tag": "mr6500",
+      "issues": [
+        "other"
+      ],
+      "scraped_at": "2026-04-21T22:05:25.586649Z"
+    },
+    {
+      "title": "Just bought brand new M6 Pro",
+      "url": "https://community.netgear.com/discussions/aircard/just-bought-brand-new-m6-pro/2457729",
+      "author": "Rayzorman",
+      "date": "May 26, 2025 at 5:35 AM",
+      "views": 52,
+      "likes": 0,
+      "comments": 0,
+      "solved": false,
+      "preview": "Just bought brand new M6 Pro. I can’t believe how awful it is. Just stops responding, turns off cellular, won’t connect on 5g  or 2.4g. Turn off WiFi and yes I have tried all the options to disable WiFi timing out including WiFi always on. There is something seriously wrong with this product! Surely",
+      "body": "",
+      "replies": [],
+      "tag": "mr6500",
+      "issues": [
+        "other"
+      ],
+      "scraped_at": "2026-04-21T22:05:30.876153Z"
+    },
+    {
+      "title": "Netgear M7 Ultra (MR7500) - WiFi MLO / NR-DC",
+      "url": "https://community.netgear.com/discussions/aircard/netgear-m7-ultra-mr7500---wifi-mlo--nr-dc/2457684",
+      "author": "DayveAU",
+      "date": "May 25, 2025 at 12:44 AM",
+      "views": 46,
+      "likes": 0,
+      "comments": 0,
+      "solved": false,
+      "preview": "Hi team,      I have a Netgear M7 Ultra (MR7500) and have been testing it around Sydney on both Telstra and Optus.      I have a couple of questions:      MLO (Multi-Link Operation) doesn't seem to be enabled? Does anyone know when an update might be pushed to enable it? Using iperf3, I hit a maximu",
+      "body": "",
+      "replies": [],
+      "tag": "mr6500",
+      "issues": [
+        "wifi_not_working",
+        "5g_connectivity"
+      ],
+      "scraped_at": "2026-04-21T22:05:36.157774Z"
+    },
+    {
+      "title": "Nighthawk M6 to Brother printer",
+      "url": "https://community.netgear.com/discussions/aircard/nighthawk-m6-to-brother-printer/2476278",
+      "author": "chris13764",
+      "date": "March 26, 2026 at 3:52 PM",
+      "views": 117,
+      "likes": 0,
+      "comments": 4,
+      "solved": true,
+      "preview": "Having issues connecting my Brother HL-L2305W printer. The my network name does not show up and having issues trying to manually enter it.      Hoping im just doing something wrong or missing something.      Any ideas or a detailed explanation.     Best I found for connecting is this YT Video:   htt",
+      "body": "",
+      "replies": [],
+      "tag": "mr6150",
+      "issues": [
+        "other"
+      ],
+      "scraped_at": "2026-04-21T22:06:05.081534Z"
+    },
+    {
+      "title": "Nighthawk M3 – Cannot change SSID for 2.4 GHz / 5 GHz without factory reset",
+      "url": "https://community.netgear.com/discussions/aircard/nighthawk-m3-%E2%80%93-cannot-change-ssid-for-2-4-ghz--5-ghz-without-factory-reset/2473807",
+      "author": "clemson",
+      "date": "February 9, 2026 at 4:30 AM",
+      "views": 262,
+      "likes": 0,
+      "comments": 2,
+      "solved": false,
+      "preview": "Hi,  I have an issue with my Netgear Nighthawk M3.  I can only change the SSID for the 2.4 GHz and 5 GHz bands immediately after a factory reset. After normal setup, the “Apply” button stays red in the WiFi settings and changes are not saved.  Because of this, I cannot set the same SSID for both ban",
+      "body": "",
+      "replies": [],
+      "tag": "mr6150",
+      "issues": [
+        "wifi_not_working",
+        "power_cycle",
+        "factory_reset"
+      ],
+      "scraped_at": "2026-04-21T22:06:10.557557Z"
+    },
+    {
+      "title": "MR7400 (M7 Pro AT&T)",
+      "url": "https://community.netgear.com/discussions/aircard/mr7400-m7-pro-att/2473181",
+      "author": "bigs_",
+      "date": "January 16, 2026 at 2:47 PM",
+      "views": 391,
+      "likes": 0,
+      "comments": 1,
+      "solved": false,
+      "preview": "I've got it setup, firmware updated, but I'm unable to change specific settings like WIFI settings, even disabling/enabling wifi is not enabled, either on the device or through http://attwifimanager/.      A number of settings are simply greyed out and you're not able to interact with them.      Aft",
+      "body": "",
+      "replies": [],
+      "tag": "mr6150",
+      "issues": [
+        "other"
+      ],
+      "scraped_at": "2026-04-21T22:06:15.841747Z"
+    },
+    {
+      "title": "MR6150 5G SA Band Lock",
+      "url": "https://community.netgear.com/discussions/aircard/mr6150-5g-sa-band-lock/2469955",
+      "author": "RFEngineer01",
+      "date": "November 30, 2025 at 6:44 AM",
+      "views": 363,
+      "likes": 0,
+      "comments": 4,
+      "solved": false,
+      "preview": "I need to be able to band lock the MR6150 to a 5G standalone network. Is this not possible as I don't see any settings to do so?     It appears the device keeps trying to access a nearby AT&T network, but i need a lock to my private enterprise 5G SA network.     My 5G SA Network:  Band = N48  PLMN =",
+      "body": "",
+      "replies": [],
+      "tag": "mr6150",
+      "issues": [
+        "5g_connectivity",
+        "band_lock"
+      ],
+      "scraped_at": "2026-04-21T22:06:21.173995Z"
+    },
+    {
+      "title": "MR6150 keeps searching for the network",
+      "url": "https://community.netgear.com/discussions/aircard/mr6150-keeps-searching-for-the-network/2467587",
+      "author": "Marian_P",
+      "date": "October 17, 2025 at 5:15 AM",
+      "views": 166,
+      "likes": 0,
+      "comments": 2,
+      "solved": false,
+      "preview": "I just received my MR6150. It worked great in the first few days, and I plugged it in on the desk to charge the battery last night. In the morning, it kept searching for the network, so I power cycled it, and about an hour later, it was still searching. Occasionally, it is connected and then starts ",
+      "body": "",
+      "replies": [],
+      "tag": "mr6150",
+      "issues": [
+        "network_searching"
+      ],
+      "scraped_at": "2026-04-21T22:06:26.649209Z"
+    },
+    {
+      "title": "Need to find fix - MR6150 just searching - no connection",
+      "url": "https://community.netgear.com/discussions/aircard/need-to-find-fix---mr6150-just-searching---no-connection/2467397",
+      "author": "mturley",
+      "date": "October 7, 2025 at 4:07 PM",
+      "views": 106,
+      "likes": 0,
+      "comments": 0,
+      "solved": false,
+      "preview": "This MR6150 is notoriously hard to connect.  I have been in the middle of several different large cities, with 5G coverage all over according to the coverage map - unit just searching with no connection.  Occasionally it will connect and later lose the connection, and then go searching for hours aga",
+      "body": "",
+      "replies": [],
+      "tag": "mr6150",
+      "issues": [
+        "network_searching"
+      ],
+      "scraped_at": "2026-04-21T22:06:31.808182Z"
+    },
+    {
+      "title": "Can the screen on M6 be rotated?",
+      "url": "https://community.netgear.com/discussions/aircard/can-the-screen-on-m6-be-rotated/2466674",
+      "author": "Marian_P",
+      "date": "September 29, 2025 at 3:38 AM",
+      "views": 280,
+      "likes": 0,
+      "comments": 3,
+      "solved": false,
+      "preview": "Is the LED screen on the M6 rotatable?  The reason I'm asking is that I saw there is an Ethernet port at the bottom of M6. I plan to plug my laptop via the cable. If I want to put this device vertically, the Touchscreen would be upside down.  I prefer to plug the cable from the top:-D.  Heard somewh",
+      "body": "",
+      "replies": [],
+      "tag": "mr6150",
+      "issues": [
+        "other"
+      ],
+      "scraped_at": "2026-04-21T22:06:37.496429Z"
+    },
+    {
+      "title": "Carrier aggregation info on MR6150?",
+      "url": "https://community.netgear.com/discussions/aircard/carrier-aggregation-info-on-mr6150/2466671",
+      "author": "Marian_P",
+      "date": "September 26, 2025 at 5:22 AM",
+      "views": 221,
+      "likes": 0,
+      "comments": 1,
+      "solved": true,
+      "preview": "Does M6 5g support carrier aggregation? I guess it is. If so, how many carrier aggregation bands can I use? For example, the Nokia 5G Receiver 5G16-A supports 4 Carrier Aggregation (4CA), allowing it to achieve up to 300 MHz of aggregated bandwidth.  Any help will be much appreciated!  Oh, I also wa",
+      "body": "",
+      "replies": [],
+      "tag": "mr6150",
+      "issues": [
+        "band_lock",
+        "carrier_issue"
+      ],
+      "scraped_at": "2026-04-21T22:06:43.248713Z"
+    },
+    {
+      "title": "Will 5G SA support on MR6150 be reassessed in the future?",
+      "url": "https://community.netgear.com/discussions/aircard/will-5g-sa-support-on-mr6150-be-reassessed-in-the-future/2463722",
+      "author": "kirk137",
+      "date": "September 16, 2025 at 7:46 AM",
+      "views": 252,
+      "likes": 1,
+      "comments": 5,
+      "solved": false,
+      "preview": "I have two MR6150 hotspots connected to the T-Mobile network, and sometimes they will try to carrier aggregate with LTE bands that appear to be congested in my area.  I have seen the two hotspots sitting right next to each other where one decides to connect to LTE B2 and achieves speeds of around 40",
+      "body": "",
+      "replies": [],
+      "tag": "mr6150",
+      "issues": [
+        "5g_connectivity"
+      ],
+      "scraped_at": "2026-04-21T22:06:48.661311Z"
+    },
+    {
+      "title": "M5 Nighthawk MR5200 Problem Acces Intern",
+      "url": "https://community.netgear.com/discussions/aircard/m5-nighthawk-mr5200-problem-acces-intern/2463332",
+      "author": "ChePepito",
+      "date": "August 20, 2025 at 12:51 PM",
+      "views": 212,
+      "likes": 0,
+      "comments": 5,
+      "solved": false,
+      "preview": "Hello,     I am reaching out for assistance with my Netgear Nighthawk M5 router. I have a 5G Surf Unlimited subscription with Salt (Switzerland), and the SIM card works perfectly when used in my mobile phone (iphone), including when I use my phone as a hotspot.     However, when I insert the same SI",
+      "body": "",
+      "replies": [],
+      "tag": "mr6150",
+      "issues": [
+        "other"
+      ],
+      "scraped_at": "2026-04-21T22:06:54.039798Z"
+    },
+    {
+      "title": "Guest Network & Dual Band Issues on Nighthawk M6 (MR6150-100EUS)",
+      "url": "https://community.netgear.com/discussions/aircard/guest-network--dual-band-issues-on-nighthawk-m6-mr6150-100eus/2463650",
+      "author": "afraz92",
+      "date": "August 15, 2025 at 12:44 PM",
+      "views": 154,
+      "likes": 0,
+      "comments": 1,
+      "solved": false,
+      "preview": "Hi everyone,     I’m using a Netgear Nighthawk M6 (MR6150-100EUS) and recently ran into two problems that weren’t there before — everything used to work fine until a short while ago:   Guest Wi-Fi network not showing up  Guest network is enabled in the admin panel and set to broadcast.  SSID is simp",
+      "body": "",
+      "replies": [],
+      "tag": "mr6150",
+      "issues": [
+        "other"
+      ],
+      "scraped_at": "2026-04-21T22:06:59.222675Z"
+    },
+    {
+      "title": "M6 MR6150 Not Connecting to 5G NR (n78) in Brazil – Only LTE",
+      "url": "https://community.netgear.com/discussions/aircard/m6-mr6150-not-connecting-to-5g-nr-n78-in-brazil-%E2%80%93-only-lte/2463148",
+      "author": "mcnv2025",
+      "date": "August 15, 2025 at 7:06 AM",
+      "views": 164,
+      "likes": 0,
+      "comments": 1,
+      "solved": false,
+      "preview": "GoodMorning!     Hello, I’m using a Netgear Nighthawk M6 (MR6150) in Brazil with a Vivo SIM card. This SIM is on the same mobile plan as my phone, and when inserted into my iPhone, it connects to 5G NR (n78) and gets speeds over 1200 Mbps.     However, when used in the M6, the device only connects t",
+      "body": "",
+      "replies": [],
+      "tag": "mr6150",
+      "issues": [
+        "5g_connectivity"
+      ],
+      "scraped_at": "2026-04-21T22:07:04.502409Z"
+    },
+    {
+      "title": "How to Bind IP-Address to MAC-address on M6",
+      "url": "https://community.netgear.com/discussions/aircard/how-to-bind-ip-address-to-mac-address-on-m6/2462491",
+      "author": "snahl",
+      "date": "August 3, 2025 at 2:49 PM",
+      "views": 159,
+      "likes": 1,
+      "comments": 2,
+      "solved": false,
+      "preview": "Is there an option to bind predefined IP-Address(es) to certain MAC address(es) on a Nighthawk M6 MR6450?  How could that be achieved otherwise (for example with some other device on the same Network)?",
+      "body": "",
+      "replies": [],
+      "tag": "mr6150",
+      "issues": [
+        "other"
+      ],
+      "scraped_at": "2026-04-21T22:07:09.940867Z"
+    },
+    {
+      "title": "MR6110 unable to connect to Telstra",
+      "url": "https://community.netgear.com/discussions/aircard/mr6110-unable-to-connect-to-telstra/2459949",
+      "author": "nevdowling",
+      "date": "July 28, 2025 at 10:23 PM",
+      "views": 80,
+      "likes": 0,
+      "comments": 1,
+      "solved": false,
+      "preview": "Bought the MR6110 from JB Hi-Fi in Tweed City (BTW great service there) but after just 3 days I've experienced \"Unable to join the network [SSID]\" on multiple devices (iPhone, iPad, sometime after being connected for 30+ minutes.   Disconnecting and forgetting the SSID then reconnecting seems to wor",
+      "body": "",
+      "replies": [],
+      "tag": "mr6150",
+      "issues": [
+        "network_searching",
+        "carrier_issue"
+      ],
+      "scraped_at": "2026-04-21T22:07:15.389680Z"
+    },
+    {
+      "title": "Mobile Call",
+      "url": "https://community.netgear.com/discussions/aircard/mobile-call/2460024",
+      "author": "GovernorNG",
+      "date": "July 27, 2025 at 10:10 PM",
+      "views": 234,
+      "likes": 0,
+      "comments": 1,
+      "solved": false,
+      "preview": "How can I make and recieve mobile call form the sim in the my router, when my laptop is connected to Nighthawk MR1100 router?",
+      "body": "",
+      "replies": [],
+      "tag": "mr6150",
+      "issues": [
+        "other"
+      ],
+      "scraped_at": "2026-04-21T22:07:21.433331Z"
+    },
+    {
+      "title": "MR6150 - Nighthawk M6 - MCC/MNC issue",
+      "url": "https://community.netgear.com/discussions/aircard/mr6150---nighthawk-m6---mccmnc-issue/2460384",
+      "author": "rolelael",
+      "date": "July 25, 2025 at 11:02 AM",
+      "views": 108,
+      "likes": 0,
+      "comments": 2,
+      "solved": false,
+      "preview": "I'm using the nighthawk for a while with a Belgium sim card ( Digi Belgium ) . Custom apn added.   When I was abroad ( Holland ) last week it didn't work. But ok roaming was not enabled so enabled it , fine.     When I came back to Belgium, no luck. On the display 'searching' ... Even after rebootin",
+      "body": "",
+      "replies": [],
+      "tag": "mr6150",
+      "issues": [
+        "other"
+      ],
+      "scraped_at": "2026-04-21T22:07:26.634821Z"
+    },
+    {
+      "title": "SIM unlock domains not working",
+      "url": "https://community.netgear.com/discussions/aircard/sim-unlock-domains-not-working/2461300",
+      "author": "mhewitt23",
+      "date": "July 22, 2025 at 11:12 PM",
+      "views": 290,
+      "likes": 0,
+      "comments": 1,
+      "solved": false,
+      "preview": "Hello,   My unlocked M1 connects to my devices, I’m all logged in, and the signal works, but I am prompted to unlock my SIM to connect to Internet. However, the suggested http://attwifimanager and routerlogin domains and IP domain do not load     I have cleared cache and done everything suggested. T",
+      "body": "",
+      "replies": [],
+      "tag": "mr6150",
+      "issues": [
+        "other"
+      ],
+      "scraped_at": "2026-04-21T22:07:31.982083Z"
+    },
+    {
+      "title": "M6 (MR6110) Battery symbol meaning",
+      "url": "https://community.netgear.com/discussions/aircard/m6-mr6110-battery-symbol-meaning/2460632",
+      "author": "sfksuperman",
+      "date": "July 3, 2025 at 2:40 AM",
+      "views": 45,
+      "likes": 0,
+      "comments": 0,
+      "solved": false,
+      "preview": "Sorry for the image clarity, as I cannot zoom more than this.  What is the meaning of the battery symbol it's showing while charging? In the (left-top) starting of the battery icon, there are 2 horizontal lines. It appears sometimes, and sometimes the battery icon (charging) remains okay.",
+      "body": "",
+      "replies": [],
+      "tag": "mr6150",
+      "issues": [
+        "battery_issue",
+        "carrier_issue"
+      ],
+      "scraped_at": "2026-04-21T22:07:37.182645Z"
+    },
+    {
+      "title": "M6 -6110-111 eus not connecting to n78+n40, ENDC,CA issues.",
+      "url": "https://community.netgear.com/discussions/aircard/m6--6110-111-eus-not-connecting-to-n78n40-endcca-issues-/2460357",
+      "author": "amt2020",
+      "date": "June 29, 2025 at 6:54 AM",
+      "views": 30,
+      "likes": 0,
+      "comments": 0,
+      "solved": false,
+      "preview": "Hi,     I have a Netgear M6 modem (model 6110-111 EUS) that is currently connecting to only one 5G band at a time.  It connects either to N40 or N78, and I would like to know how I can configure it to connect to both bands simultaneously. (attached)     I have also noticed that there is an LTE (B0 u",
+      "body": "",
+      "replies": [],
+      "tag": "mr6150",
+      "issues": [
+        "5g_connectivity"
+      ],
+      "scraped_at": "2026-04-21T22:07:42.440974Z"
+    },
+    {
+      "title": "M6 -6110-111 eus CA & ENDC Connectivity and Specifications issues",
+      "url": "https://community.netgear.com/discussions/aircard/m6--6110-111-eus-ca--endc-connectivity-and-specifications-issues/2460356",
+      "author": "amt2020",
+      "date": "June 29, 2025 at 6:04 AM",
+      "views": 40,
+      "likes": 0,
+      "comments": 0,
+      "solved": false,
+      "preview": "Hi,     I have a Netgear M6 modem (model 6110-111 EUS) that is currently connecting to only one 5G band at a time.  It connects either to N40 or N78, and I would like to know how I can configure it to connect to both bands simultaneously. (attached)     I have also noticed that there is an LTE (B0 u",
+      "body": "",
+      "replies": [],
+      "tag": "mr6150",
+      "issues": [
+        "other"
+      ],
+      "scraped_at": "2026-04-21T22:07:47.618237Z"
+    },
+    {
+      "title": "MR6150 - Nighthawk M6 | Error - type #2, Reason #209",
+      "url": "https://community.netgear.com/discussions/aircard/mr6150---nighthawk-m6--error---type-2-reason-209/2456614",
+      "author": "markstothard",
+      "date": "June 22, 2025 at 7:11 AM",
+      "views": 137,
+      "likes": 0,
+      "comments": 3,
+      "solved": false,
+      "preview": "Hello,    I recently purchased a new M6 Pro (SIM-free) and normally use it on the EE network within the UK without any issues.    Today is the first time I’ve tried to use the device abroad.    Roaming is enabled both on my EE account and within the device settings.      However, when attempting to ",
+      "body": "",
+      "replies": [],
+      "tag": "mr6150",
+      "issues": [
+        "other"
+      ],
+      "scraped_at": "2026-04-21T22:07:52.857685Z"
+    },
+    {
+      "title": "Nighthawk mr5200 no service",
+      "url": "https://community.netgear.com/discussions/aircard/nighthawk-mr5200-no-service/2458841",
+      "author": "TiemcoBolt",
+      "date": "June 17, 2025 at 10:15 AM",
+      "views": 85,
+      "likes": 0,
+      "comments": 2,
+      "solved": false,
+      "preview": "Hello,  I have taken over an MR5200 from someone and now the device appears to be unable to connect.  I have tried this with a card from Vodafone and Movistar.  I have tried both automatic and manual network modes.     When the card is used in a Huawei device, it works fine.     The MR5200 runs on f",
+      "body": "",
+      "replies": [],
+      "tag": "mr6150",
+      "issues": [
+        "other"
+      ],
+      "scraped_at": "2026-04-21T22:07:58.222971Z"
+    },
+    {
+      "title": "Nighthawk M7 Pro release in EU",
+      "url": "https://community.netgear.com/discussions/aircard/nighthawk-m7-pro-release-in-eu/2459254",
+      "author": "Okan02",
+      "date": "June 14, 2025 at 6:20 AM",
+      "views": 130,
+      "likes": 0,
+      "comments": 0,
+      "solved": false,
+      "preview": "I wanted to ask if and when the M7 Pro gets release in EU.  Is there already an etimated date for this ?",
+      "body": "",
+      "replies": [],
+      "tag": "mr6150",
+      "issues": [
+        "other"
+      ],
+      "scraped_at": "2026-04-21T22:08:03.413231Z"
+    },
+    {
+      "title": "MR6150 vs. MR6550 pre-purchase question",
+      "url": "https://community.netgear.com/discussions/aircard/mr6150-vs-mr6550-pre-purchase-question/2458398",
+      "author": "AreCF",
+      "date": "June 12, 2025 at 11:13 PM",
+      "views": 139,
+      "likes": 0,
+      "comments": 1,
+      "solved": false,
+      "preview": "Issue: I plan to upgrade from my MR1100 and need assistance selecting from an MR6150 or an MR6550 .  My objective is to increase the download and upload speeds.     Background info:  1. I use the Netgear 600045  MIMO antenna with my MR1100 and plan t continue to use this antenna with the new MIMO ro",
+      "body": "",
+      "replies": [],
+      "tag": "mr6150",
+      "issues": [
+        "other"
+      ],
+      "scraped_at": "2026-04-21T22:08:08.980153Z"
+    },
+    {
+      "title": "Nighthawk M7 Pro Hotspot Wifi range stuck on \"Long\"???",
+      "url": "https://community.netgear.com/discussions/aircard/nighthawk-m7-pro-hotspot-wifi-range-stuck-on-long/2458695",
+      "author": "brittb92",
+      "date": "June 6, 2025 at 6:31 AM",
+      "views": 157,
+      "likes": 0,
+      "comments": 0,
+      "solved": false,
+      "preview": "Hello! This is a recent issue that has started within the last couple of days and I'm not sure how to fix it... Usually when my hotspot resets, it automatically changes it to the \"long\" wifi range option. I don't like this because it makes my connection issues bad, so I set it back to \"standard\" eve",
+      "body": "",
+      "replies": [],
+      "tag": "mr6150",
+      "issues": [
+        "wifi_not_working",
+        "overheating"
+      ],
+      "scraped_at": "2026-04-21T22:08:14.234808Z"
+    },
+    {
+      "title": "Feature Request: Security Protocol (IPsec, OpenVPN, WireGuard)",
+      "url": "https://community.netgear.com/discussions/aircard/feature-request-security-protocol-ipsec-openvpn-wireguard/2458516",
+      "author": "stonix82",
+      "date": "June 4, 2025 at 12:45 AM",
+      "views": 140,
+      "likes": 0,
+      "comments": 0,
+      "solved": false,
+      "preview": "Hello Netgear and Community,     in the meantime most of any routers (i. e. AVM/FritzBox, NetModule, etc.) supports least as one security protocol. I'm wondering that I can't find any VPN feature on the Nighthawk M6 Pro. A 5G high performance mobile router worth about 1000 EUR. I think IPsec, OpenVP",
+      "body": "",
+      "replies": [],
+      "tag": "mr6150",
+      "issues": [
+        "other"
+      ],
+      "scraped_at": "2026-04-21T22:08:19.633876Z"
+    },
+    {
+      "title": "Cellular Carrier Compatibility vs. Certified",
+      "url": "https://community.netgear.com/discussions/aircard/cellular-carrier-compatibility-vs-certified/2458401",
+      "author": "AreCF",
+      "date": "June 2, 2025 at 12:52 PM",
+      "views": 44,
+      "likes": 0,
+      "comments": 0,
+      "solved": false,
+      "preview": "What is the difference between Cellular Carrier Compatibility vs. Certified?\\:  https://kb.netgear.com/000063963/Which-mobile-carriers-are-compatible-with-my-NETGEAR-mobile-hotspot-or-fixed-wireless-device",
+      "body": "",
+      "replies": [],
+      "tag": "mr6150",
+      "issues": [
+        "carrier_issue"
+      ],
+      "scraped_at": "2026-04-21T22:08:25.129585Z"
+    }
+  ]
+}

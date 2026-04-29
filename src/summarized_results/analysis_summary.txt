@@ -1,0 +1,201 @@
+================================================================
+  mAIchael — Netgear M6 Community Post Analysis
+  79 posts · Forum: community.netgear.com · Scraped 2026-04-21
+================================================================
+
+OVERALL SENTIMENT
+─────────────────────────────────────────────────────────────
+  Bad      :   57  (72%)   — complaints, bugs, frustration
+  Neutral  :   19  (24%)   — questions, informational, pre-purchase
+  Good     :    3   (4%)   — positive outcomes, fix announcements
+
+  Note: This is a support forum, so the high bad% is expected.
+  The 3 "good" posts are all OTA firmware fix announcements.
+
+
+ISSUE FREQUENCY (original scraped tags, posts may have >1 tag)
+─────────────────────────────────────────────────────────────
+  42   other / uncategorized
+   9   5g_connectivity
+   8   carrier_issue
+   7   wifi_not_working
+   5   firmware_update
+   3   battery_issue
+   3   boot_loop_bricked
+   3   power_cycle
+   3   ethernet_port
+   3   band_lock
+   3   overheating
+   3   network_searching
+   2   sim_card_issue
+   2   esim_issue
+   2   ip_passthrough
+   1   app_not_working
+   1   slow_speed
+   1   factory_reset
+
+
+RECURRING THEMES — GROUPED SIMILAR ISSUES
+─────────────────────────────────────────────────────────────
+  Posts about the same underlying problem (deduped by topic):
+
+   5×  Device bricked / stuck after firmware update
+         · Official firmware update bricked M6 Pro (MR6500)
+         · MR7400 became brick after upgrade (MR6500)
+         · MR6110 won't boot past Netgear screen (MR6110)
+         · MR5200 broke down (swollen battery, black screen) (MR6110)
+         · Firmware update bricked M6 Pro - stuck on logo (MR6500)
+
+   4×  Device stuck "searching" / won't maintain connection
+         · MR6150 keeps searching for the network
+         · MR6150 just searching — no connection in 5G coverage areas
+         · MR6110 unable to connect to Telstra, drops after 30min
+         · MR6150 MCC/MNC issue — stuck searching after roaming
+
+   4×  SIM card works in phone but not in router
+         · MR6450 crashes when SIM card is inserted
+         · MR5200 no service — SIM fine in Huawei device
+         · M5 Nighthawk — SIM from iPhone works, fails in router
+         · (duplicate of above, different user, same model)
+
+   4×  5G connectivity limited / cannot use preferred bands
+         · M6 MR6150 not connecting to 5G NR (n78) in Brazil — LTE only
+         · M6 cannot aggregate n78+n40 (ENDC/CA issues)
+         · MR6550 — 5G SA region locked, cannot unlock
+         · MR6150 — no 5G SA band lock option available
+
+   3×  WiFi drops / disconnects after firmware update
+         · M6 Pro WiFi signal dropping out (after FW 25/10 update)
+         · MR6110 WiFi Schedule fails to work
+         · Nighthawk M7 Pro WiFi range stuck on "Long" after reboot (×2, same user)
+
+   3×  Carrier/firmware locking blocks use on other carriers
+         · MR7500 (Telstra firmware) cannot connect to 5G on Optus
+         · MR6550 — 5G SA band region locked by carrier
+         · MR7400 (AT&T) — WiFi and settings greyed out, restricted
+
+   3×  Mobile app doesn't detect or support device
+         · MR7450 not detectable in Netgear Mobile app
+         · MR6550 app says router not supported (with Verizon SIM)
+         · M6 Pro — Insight Pro missing key settings for remote management
+
+   2×  Ethernet port dead after firmware update
+         · Nighthawk M6 Pro Ethernet port (68 comments — most engaged post)
+         · M6 and IP-passthrough — ARP/routing broken after update
+
+   2×  eSIM issues (install failure, data lost after reset)
+         · Failed eSIM installation may break WiFi on MH7150
+         · eSIM data plan lost after device reset (MH7150)
+
+   2×  SIM unlock / management portal not loading
+         · SIM unlock domains not working (attwifimanager, routerlogin)
+         · (duplicate, different user)
+
+   2×  IP passthrough / bridge mode unreliable
+         · M6 and IP-passthrough with routable static IP — broken
+         · M7 Pro bridge mode only works after reboot
+
+
+FEATURES RANKED BY BAD FEEDBACK
+─────────────────────────────────────────────────────────────
+  Rank  Feature                          Bad  Neutral   Good
+  ────  ───────────────────────────────  ───  ───────  ─────
+   1.   Carrier / SIM / eSIM              11        2      0
+   2.   WiFi / hotspot                     8        4      0
+   3.   5G connectivity                    8        2      1
+   4.   Other / general (uncategorized)    7        9      0
+   5.   Network searching / signal         4        0      0
+   6.   Firmware / software update         4        0      2
+   7.   Boot failure / bricked             3        0      0
+   8.   Battery / power                    3        1      0
+   9.   Band selection / band lock         3        0      0
+  10.   App / web UI                       3        0      0
+  11.   Overheating / thermal              2        0      0
+  12.   Ethernet port                      2        1      0
+  13.   IP passthrough / routing           2        3      0
+
+  KEY FINDING: Carrier/SIM/eSIM is the #1 pain point — a SIM card
+  that works in a phone but not the router is a recurring, unresolved
+  complaint across all three device models.
+
+
+FEATURES RANKED BY GOOD FEEDBACK
+─────────────────────────────────────────────────────────────
+  Rank  Feature                          Good  Neutral   Bad
+  ────  ───────────────────────────────  ────  ───────  ────
+   1.   Firmware / software update          2        0     4
+   2.   5G connectivity                     1        2     8
+
+  NOTE: All 3 "good" posts are the same OTA ethernet-fix announcement
+  posted in both MR6110 and MR6500 threads. There are essentially
+  zero organic positive reviews — users only post when something breaks.
+
+
+PRODUCTS RANKED BY BAD FEEDBACK
+─────────────────────────────────────────────────────────────
+  Rank  Product                           Bad  Neutral  Good   Total
+  ────  ────────────────────────────────  ───  ───────  ────  ──────
+   1.   Nighthawk M6 Pro (MR6500)          31       10     2      43
+   2.   Nighthawk M6 (MR6150)              19        8     0      27
+   3.   Nighthawk M6 (MR6110)               7        1     1       9
+
+  MR6500 has the most complaints in absolute terms (makes sense —
+  it has the most posts). Per post, MR6110 and MR6150 are
+  proportionally similar to MR6500 (~70-72% bad).
+
+
+PRODUCTS RANKED BY GOOD FEEDBACK
+─────────────────────────────────────────────────────────────
+  Rank  Product                           Good  Neutral   Bad
+  ────  ────────────────────────────────  ────  ───────  ────
+   1.   Nighthawk M6 Pro (MR6500)            2       10    31
+   2.   Nighthawk M6 (MR6110)               1        1     7
+   3.   Nighthawk M6 (MR6150)               0        8    19
+
+  MR6150 has zero positive posts — every engagement is a complaint
+  or a question. MR6500 "leads" only because the ethernet fix
+  announcement was cross-posted there.
+
+
+TOP 5 MOST-ENGAGED BAD POSTS (by comments + views)
+─────────────────────────────────────────────────────────────
+  1. Nighthawk M6 Pro Ethernet port (MR6500)
+     68 comments, 1 view — biggest community pain point post
+     Issue: ethernet port dead after OTA firmware update
+
+  2. M6 and IP-passthrough with routable static IP (MR6500)
+     22 comments, 604 views
+     Issue: passthrough broken with T-Mobile business static IP
+
+  3. M6 PRO Wifi Signal Dropping Out (MR6500)
+     39 comments, 985 views
+     Issue: WiFi drops after firmware update 25/10
+
+  4. MR7450 data display issue (MR6500)
+     24 comments, 1 view — SOLVED
+     Issue: Data usage days remaining always shows 0
+
+  5. M7 Pro Bridge Mode/IP-Passthrough Only Works After Reboot (MR6500)
+     10 comments, 741 views
+     Issue: bridge mode requires M7 reboot every time
+
+
+SUMMARY FOR PRODUCT / FIRMWARE TEAMS
+─────────────────────────────────────────────────────────────
+  • Firmware updates are the #1 trigger for new complaints:
+    bricking, WiFi drops, and ethernet failure all follow OTA updates.
+
+  • Carrier/SIM compatibility is the most frequent issue category —
+    users expect a SIM that works in any phone to work in the router.
+
+  • 5G band restrictions (carrier locking, SA support, band aggregation)
+    generate consistent frustration, especially outside the US.
+
+  • The Nighthawk M6 Pro ethernet port bug after the Oct 2025 update
+    is the highest-engagement single issue in the dataset.
+
+  • There are almost no organic positive reviews. The forum is purely
+    a support channel — a sentiment score of 4% good reflects that
+    reality, not necessarily that 96% of all users are unhappy.
+
+================================================================

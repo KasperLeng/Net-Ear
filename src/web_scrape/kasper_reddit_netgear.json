@@ -1,0 +1,1442 @@
+{
+  "summary": {
+    "total_posts_scraped": 65,
+    "scraped_at": "2026-04-21T22:53:07.361730Z",
+    "issue_frequency": {
+      "other": 24,
+      "performance_speed": 13,
+      "software_firmware": 13,
+      "compatibility_interoperability": 9,
+      "setup_installation": 2,
+      "customer_support": 2,
+      "hardware_build_quality": 1,
+      "reliability_stability": 1
+    },
+    "top_issues": [
+      {
+        "issue": "other",
+        "count": 24
+      },
+      {
+        "issue": "performance_speed",
+        "count": 13
+      },
+      {
+        "issue": "software_firmware",
+        "count": 13
+      },
+      {
+        "issue": "compatibility_interoperability",
+        "count": 9
+      },
+      {
+        "issue": "setup_installation",
+        "count": 2
+      },
+      {
+        "issue": "customer_support",
+        "count": 2
+      },
+      {
+        "issue": "hardware_build_quality",
+        "count": 1
+      },
+      {
+        "issue": "reliability_stability",
+        "count": 1
+      }
+    ],
+    "by_tag": {
+      "netgear_forum": {
+        "total_posts": 30,
+        "issue_frequency": {
+          "performance_speed": 10,
+          "software_firmware": 9,
+          "compatibility_interoperability": 7,
+          "other": 1,
+          "setup_installation": 1,
+          "hardware_build_quality": 1,
+          "reliability_stability": 1
+        }
+      },
+      "reddit": {
+        "total_posts": 35,
+        "issue_frequency": {
+          "other": 23,
+          "software_firmware": 4,
+          "performance_speed": 3,
+          "customer_support": 2,
+          "compatibility_interoperability": 2,
+          "setup_installation": 1
+        }
+      }
+    }
+  },
+  "posts": [
+    {
+      "title": "Data Blackmail via Router Function?",
+      "url": "https://community.netgear.com/discussions/en-home-routers-nighthawk-wifi-ax6/x/2477176",
+      "author": "Murby",
+      "date": "2026-04-16T14:13:04.195000-07:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "solved": false,
+      "preview": "Board: Nighthawk with WiFi 6 (AX) and WiFi 6E (AXE) Routers | Replies: 9\n\nI'm considering purchasing a NetGear AX5400 router, or maybe a similar model, but I have a question. My current router is an ASUS unit that is comparable in technology to the AX5400. My home network has about 20 devices that c",
+      "body": "Board: Nighthawk with WiFi 6 (AX) and WiFi 6E (AXE) Routers | Replies: 9\n\nI'm considering purchasing a NetGear AX5400 router, or maybe a similar model, but I have a question. My current router is an ASUS unit that is comparable in technology to the AX5400. My home network has about 20 devices that connect. Security cameras, tablets, PC's, laptops, etc. I'm very careful when it comes to certain security issues and one of the things I have done is to block my security cameras from communicating outside my own network. They have no access to the WAN per a setting in the ASUS router. Now I have a child who is accessing the internet and I want to set up some additional controls. The ASUS router has the controls (features) I want, but in order to use them, I have to check the box on a user agreement that allows the router to send my data to another company.. WTF???? In order to make full use of the router, ASUS wants to force me to allow Trend Micro or some name like that, to get my data. (see screenshot) NO WAY am I allowing that. I'm still trying to wrap my head around the fact that any company would pull this type of thing.. My question: Does Netgear pull this same garbage? If I purchase the netgear router, will I be able to use all the features without giving up my data to another company?",
+      "replies": [],
+      "issues": [
+        "performance_speed"
+      ],
+      "tag": "netgear_forum",
+      "product_model": "AX5400",
+      "sentiment": "neutral",
+      "category_confidence": "medium",
+      "scraped_at": "2026-04-21T22:53:07.361271Z"
+    },
+    {
+      "title": "Nighthawk RAX30",
+      "url": "https://community.netgear.com/discussions/en-home-routers-nighthawk-wifi-ax6/x/2477169",
+      "author": "TKay74",
+      "date": "2026-04-16T12:44:54.390000-07:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "solved": false,
+      "preview": "Board: Nighthawk with WiFi 6 (AX) and WiFi 6E (AXE) Routers | Replies: 4\n\nHello! I can't figure out how to change my router name & password. All support has expired so I'm hoping someone here can help guide me. Thanks in advance for any help.",
+      "body": "Board: Nighthawk with WiFi 6 (AX) and WiFi 6E (AXE) Routers | Replies: 4\n\nHello! I can't figure out how to change my router name & password. All support has expired so I'm hoping someone here can help guide me. Thanks in advance for any help.",
+      "replies": [],
+      "issues": [
+        "performance_speed"
+      ],
+      "tag": "netgear_forum",
+      "product_model": null,
+      "sentiment": "neutral",
+      "category_confidence": "medium",
+      "scraped_at": "2026-04-21T22:53:07.361296Z"
+    },
+    {
+      "title": "AX1600 - new out of box - default password not working",
+      "url": "https://community.netgear.com/discussions/en-home-routers-nighthawk-wifi-ax6/x/2476913",
+      "author": "benderrodriguez",
+      "date": "2026-04-11T16:10:04.325000-07:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "solved": false,
+      "preview": "Board: Nighthawk with WiFi 6 (AX) and WiFi 6E (AXE) Routers | Replies: 2\n\njust opened a new AX1600 (RAX5) connected the nighthawk app...and the default admin password is not working for the router. also connected to 192.168.1.1 - same issue. I am using the 'admin' user name and all lower case 'passw",
+      "body": "Board: Nighthawk with WiFi 6 (AX) and WiFi 6E (AXE) Routers | Replies: 2\n\njust opened a new AX1600 (RAX5) connected the nighthawk app...and the default admin password is not working for the router. also connected to 192.168.1.1 - same issue. I am using the 'admin' user name and all lower case 'password'. connected to wifi no problem, with ethernet connection to the modem. I am tried both the default and 5G networks. hard reset has not fixed it.",
+      "replies": [],
+      "issues": [
+        "performance_speed"
+      ],
+      "tag": "netgear_forum",
+      "product_model": "AX1600",
+      "sentiment": "neutral",
+      "category_confidence": "medium",
+      "scraped_at": "2026-04-21T22:53:07.361303Z"
+    },
+    {
+      "title": "model CAX30 Netflix will not connect",
+      "url": "https://community.netgear.com/discussions/en-home-routers-nighthawk-wifi-ax6/x/2476799",
+      "author": "chipforex101",
+      "date": "2026-04-08T18:51:48.277000-07:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "solved": false,
+      "preview": "Board: Nighthawk with WiFi 6 (AX) and WiFi 6E (AXE) Routers | Replies: 12\n\nHello, Looking to see if there are any reported issues with nighthawk router after a power interruption . Seems Something is not allowing it to load Netflix. Keep getting connection failed code. But Internet is up and running",
+      "body": "Board: Nighthawk with WiFi 6 (AX) and WiFi 6E (AXE) Routers | Replies: 12\n\nHello, Looking to see if there are any reported issues with nighthawk router after a power interruption . Seems Something is not allowing it to load Netflix. Keep getting connection failed code. But Internet is up and running fine??? Any help greatly appreciated. I also called my provider to check for any technical issues. None found.",
+      "replies": [],
+      "issues": [
+        "performance_speed"
+      ],
+      "tag": "netgear_forum",
+      "product_model": null,
+      "sentiment": "neutral",
+      "category_confidence": "medium",
+      "scraped_at": "2026-04-21T22:53:07.361311Z"
+    },
+    {
+      "title": "Upgrading from Netgear AX1800 to RS300",
+      "url": "https://community.netgear.com/discussions/en-home-routers-nighthawk-wifi-ax6/x/2476660",
+      "author": "EastSider01",
+      "date": "2026-04-05T11:13:08.164000-07:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "solved": false,
+      "preview": "Board: Nighthawk with WiFi 6 (AX) and WiFi 6E (AXE) Routers | Replies: 2\n\nHello: I just ordered a new Netgear RS300 router to replace my nearly 6 year old Netgear AX1800 router which will soon be unsupported. Is there an easy way I can keep all my connected network devices and settings without havin",
+      "body": "Board: Nighthawk with WiFi 6 (AX) and WiFi 6E (AXE) Routers | Replies: 2\n\nHello: I just ordered a new Netgear RS300 router to replace my nearly 6 year old Netgear AX1800 router which will soon be unsupported. Is there an easy way I can keep all my connected network devices and settings without having to re-enter them in the Nighthawk software when I upgrade to the new RS300? Will the Nighthawk software allow me to add the new router and delete the old one? I have the Nighthawk app on my iPhone but have in the past used the Netgear program and screens on my computer for setup. Any guidance would be much appreciated!",
+      "replies": [],
+      "issues": [
+        "software_firmware"
+      ],
+      "tag": "netgear_forum",
+      "product_model": "AX1800",
+      "sentiment": "neutral",
+      "category_confidence": "high",
+      "scraped_at": "2026-04-21T22:53:07.361315Z"
+    },
+    {
+      "title": "netgear rax200",
+      "url": "https://community.netgear.com/discussions/en-home-routers-nighthawk-wifi-ax6/x/2476024",
+      "author": "soniccatboy",
+      "date": "2026-03-18T09:23:57.143000-07:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "solved": false,
+      "preview": "Board: Nighthawk with WiFi 6 (AX) and WiFi 6E (AXE) Routers | Replies: 4\n\nHello to all i have a question regarding netgear rax200 is it still safe to use. i purchsed it via amazon and trying to setup router i noticed netgear uk doesnt sell it anymore in united kingdom, it updated to latest firmware ",
+      "body": "Board: Nighthawk with WiFi 6 (AX) and WiFi 6E (AXE) Routers | Replies: 4\n\nHello to all i have a question regarding netgear rax200 is it still safe to use. i purchsed it via amazon and trying to setup router i noticed netgear uk doesnt sell it anymore in united kingdom, it updated to latest firmware upo setting it up. works on my broadband perfect bt jusy had concerns if its still getting software updates in uk please",
+      "replies": [],
+      "issues": [
+        "software_firmware"
+      ],
+      "tag": "netgear_forum",
+      "product_model": "RAX200",
+      "sentiment": "positive",
+      "category_confidence": "medium",
+      "scraped_at": "2026-04-21T22:53:07.361319Z"
+    },
+    {
+      "title": "Upgrading to a new router with existing account",
+      "url": "https://community.netgear.com/discussions/en-home-routers-nighthawk-wifi-ax6/x/2475801",
+      "author": "T3rribl3T",
+      "date": "2026-03-12T08:02:18.560000-07:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "solved": false,
+      "preview": "Board: Nighthawk with WiFi 6 (AX) and WiFi 6E (AXE) Routers | Replies: 4\n\nI am about to purchase a RAX36 router to replace an old (8-10 years old) Netgear model. I already have a admin/password login for the 192.168.1.1 site from that old model. Is there anything I need to be aware of to avoid probl",
+      "body": "Board: Nighthawk with WiFi 6 (AX) and WiFi 6E (AXE) Routers | Replies: 4\n\nI am about to purchase a RAX36 router to replace an old (8-10 years old) Netgear model. I already have a admin/password login for the 192.168.1.1 site from that old model. Is there anything I need to be aware of to avoid problems before proceeding with the set up of the new router? Do most people prefer to use the app to set up the new router or the ethernet route?",
+      "replies": [],
+      "issues": [
+        "performance_speed"
+      ],
+      "tag": "netgear_forum",
+      "product_model": "THE192",
+      "sentiment": "neutral",
+      "category_confidence": "medium",
+      "scraped_at": "2026-04-21T22:53:07.361322Z"
+    },
+    {
+      "title": "RAXE300 serving DHCP despite AP mode",
+      "url": "https://community.netgear.com/discussions/en-home-routers-nighthawk-wifi-ax6/x/2475689",
+      "author": "andrew_z",
+      "date": "2026-03-10T11:01:33.242000-07:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "solved": false,
+      "preview": "Board: Nighthawk with WiFi 6 (AX) and WiFi 6E (AXE) Routers | Replies: 7\n\ntl;dr: I have the RAXE300 in AP mode, but it's suddenly serving DHCP. I've had a Netgear Nighthawk RAXE300 (6E) since August 2024, and I always used it in access point mode. My LAN is 10.0.x.x with DHCP server on OpenWRT route",
+      "body": "Board: Nighthawk with WiFi 6 (AX) and WiFi 6E (AXE) Routers | Replies: 7\n\ntl;dr: I have the RAXE300 in AP mode, but it's suddenly serving DHCP. I've had a Netgear Nighthawk RAXE300 (6E) since August 2024, and I always used it in access point mode. My LAN is 10.0.x.x with DHCP server on OpenWRT router (which has no Wi-Fi). A few days ago, I suddenly started getting Wi-Fi outages, which were temporarily resolved by rebooting the Nighthawk. However, the Netgear DHCP server is providing 192.168.1.x addresses tcpdump -i br-lan -n -e 'udp port 67' # LEGITIMATE DHCP EXCHANGE (Server 10.0.0.1) 11:39:20.676394 34:98:b5:72:8c:ad > ff:ff:ff:ff:ff:ff ... 0.0.0.0.68 > 255.255.255.255.67: DHCP Request 11:39:20.677916 e8:9f:80:4f:f1:0b > 34:98:b5:72:8c:ad ... 10.0.0.1.67 > 10.0.6.21.68: DHCP Reply (OK) # THE ROGUE EVENT (Netgear RAXE300 interfering) 11:39:52.373800 f4:2b:8c:0c:c5:76 > ff:ff:ff:ff:ff:ff ... 0.0.0.0.68 > 255.255.255.255.67: DHCP Request 11:39:52.378200 e8:9f:80:4f:f1:0b > f4:2b:8c:0c:c5:76 ... 10.0.0.1.67 > 10.0.10.2.68: DHCP Reply (Good) 11:39:52.380646 34:98:b5:72:8c:ac > ff:ff:ff:ff:ff:ff ... 10.0.4.42.67 > 255.255.255.255.68: DHCP Reply (ROGUE) Notice 34:98:b5:72:8c:ad and 34:98:b5:72:8c:ac are neighbors Netgear Firmware Version V1.0.9.82_1 (no updates available)",
+      "replies": [],
+      "issues": [
+        "software_firmware"
+      ],
+      "tag": "netgear_forum",
+      "product_model": "RAXE300",
+      "sentiment": "positive",
+      "category_confidence": "medium",
+      "scraped_at": "2026-04-21T22:53:07.361328Z"
+    },
+    {
+      "title": "RAX48 VPN?",
+      "url": "https://community.netgear.com/discussions/en-home-routers-nighthawk-wifi-ax6/x/2475260",
+      "author": "maarkr",
+      "date": "2026-02-26T09:58:33.950000-08:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "solved": false,
+      "preview": "Board: Nighthawk with WiFi 6 (AX) and WiFi 6E (AXE) Routers | Replies: 4\n\nI want to get a VPN provider but I read online that Nord or Express VPN does not work with the RSX48 model. Is there a VPN that works with this model?",
+      "body": "Board: Nighthawk with WiFi 6 (AX) and WiFi 6E (AXE) Routers | Replies: 4\n\nI want to get a VPN provider but I read online that Nord or Express VPN does not work with the RSX48 model. Is there a VPN that works with this model?",
+      "replies": [],
+      "issues": [
+        "compatibility_interoperability"
+      ],
+      "tag": "netgear_forum",
+      "product_model": null,
+      "sentiment": "neutral",
+      "category_confidence": "medium",
+      "scraped_at": "2026-04-21T22:53:07.361332Z"
+    },
+    {
+      "title": "Security Email",
+      "url": "https://community.netgear.com/discussions/en-home-routers-nighthawk-wifi-ax6/x/2475099",
+      "author": "FrankSJr",
+      "date": "2026-02-22T11:56:13.311000-08:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "solved": false,
+      "preview": "Board: Nighthawk with WiFi 6 (AX) and WiFi 6E (AXE) Routers | Replies: 1\n\nI am having a problem setting up Security email to my icloud account. I have followed all the directions I can find but still get failure to send messages in the message log. Setting i have used are: smpt.mail.icloud.com; outg",
+      "body": "Board: Nighthawk with WiFi 6 (AX) and WiFi 6E (AXE) Routers | Replies: 1\n\nI am having a problem setting up Security email to my icloud account. I have followed all the directions I can find but still get failure to send messages in the message log. Setting i have used are: smpt.mail.icloud.com; outgoing port 587; also tries ports 25 and 465. Anyone have any ideas. Thanks. Frank",
+      "replies": [],
+      "issues": [
+        "performance_speed"
+      ],
+      "tag": "netgear_forum",
+      "product_model": "AND465",
+      "sentiment": "neutral",
+      "category_confidence": "medium",
+      "scraped_at": "2026-04-21T22:53:07.361335Z"
+    },
+    {
+      "title": "R7800 reboots in AP mode",
+      "url": "https://community.netgear.com/discussions/home-wifi-routers-nighthawk/x/2477295",
+      "author": "svr2000",
+      "date": "2026-04-19T08:44:59.737000-07:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "solved": false,
+      "preview": "Board: Nighthawk Wi-Fi 5 (AC) Routers | Replies: 10\n\nFor a long time my R7800 was working fine in normal mode. Recently I got a firewalla and then put R7800 in AP mode . if I do that, the system stays on only for a few minutes and then reboots. before it reboots first the wireless stops working any ",
+      "body": "Board: Nighthawk Wi-Fi 5 (AC) Routers | Replies: 10\n\nFor a long time my R7800 was working fine in normal mode. Recently I got a firewalla and then put R7800 in AP mode . if I do that, the system stays on only for a few minutes and then reboots. before it reboots first the wireless stops working any ideas what could be causing this",
+      "replies": [],
+      "issues": [
+        "other"
+      ],
+      "tag": "netgear_forum",
+      "product_model": "R7800",
+      "sentiment": "neutral",
+      "category_confidence": "low",
+      "scraped_at": "2026-04-21T22:53:07.361339Z"
+    },
+    {
+      "title": "Upgrade firmware",
+      "url": "https://community.netgear.com/discussions/home-wifi-routers-nighthawk/x/2477304",
+      "author": "svr2000",
+      "date": "2026-04-19T12:56:31.669000-07:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "solved": false,
+      "preview": "Board: Nighthawk Wi-Fi 5 (AC) Routers | Replies: 1\n\nI’m trying to update firmware for my 7800 from the admin portal. Even though there’s a newer version available it is saying no new update available. Is that a common issue?",
+      "body": "Board: Nighthawk Wi-Fi 5 (AC) Routers | Replies: 1\n\nI’m trying to update firmware for my 7800 from the admin portal. Even though there’s a newer version available it is saying no new update available. Is that a common issue?",
+      "replies": [],
+      "issues": [
+        "software_firmware"
+      ],
+      "tag": "netgear_forum",
+      "product_model": "MY7800",
+      "sentiment": "neutral",
+      "category_confidence": "medium",
+      "scraped_at": "2026-04-21T22:53:07.361342Z"
+    },
+    {
+      "title": "I can't get it to setup via the app",
+      "url": "https://community.netgear.com/discussions/home-wifi-routers-nighthawk/x/2477123",
+      "author": "SoCalGirl",
+      "date": "2026-04-15T14:09:42.632000-07:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "solved": false,
+      "preview": "Board: Nighthawk Wi-Fi 5 (AC) Routers | Replies: 2\n\nI also am trying to use this router (I had it in storage for a minute) again, and I can't get it to setup via the app, and I can't login via the browser site http://www.routerlogin.net . please help. There's no qr code to scan to set it up via the ",
+      "body": "Board: Nighthawk Wi-Fi 5 (AC) Routers | Replies: 2\n\nI also am trying to use this router (I had it in storage for a minute) again, and I can't get it to setup via the app, and I can't login via the browser site http://www.routerlogin.net . please help. There's no qr code to scan to set it up via the app, and there isn't an option for this router in the manual setup.",
+      "replies": [],
+      "issues": [
+        "setup_installation"
+      ],
+      "tag": "netgear_forum",
+      "product_model": null,
+      "sentiment": "neutral",
+      "category_confidence": "medium",
+      "scraped_at": "2026-04-21T22:53:07.361346Z"
+    },
+    {
+      "title": "VPN setup on NETGEAR router causing high latency and reduced speed",
+      "url": "https://community.netgear.com/discussions/home-wifi-routers-nighthawk/x/2476873",
+      "author": "bazhenm199",
+      "date": "2026-04-11T10:25:54.316000-07:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "solved": false,
+      "preview": "Board: Nighthawk Wi-Fi 5 (AC) Routers | Replies: 2\n\nHi everyone, I’m using a NETGEAR router (Nighthawk series) for home networking, mainly for gaming, streaming, and remote work. Recently I configured a VPN directly on the router to improve privacy and secure all connected devices. After enabling th",
+      "body": "Board: Nighthawk Wi-Fi 5 (AC) Routers | Replies: 2\n\nHi everyone, I’m using a NETGEAR router (Nighthawk series) for home networking, mainly for gaming, streaming, and remote work. Recently I configured a VPN directly on the router to improve privacy and secure all connected devices. After enabling the VPN, I’ve noticed a significant drop in internet speed and increased latency, especially during online gaming and video calls. I understand that VPN encryption and routing can affect performance, but I’m trying to figure out the best way to optimize this setup on NETGEAR hardware. I also came across this resource explaining VPN behavior and performance factors: https://vpnmag.net/ — it provides a good overview of how different VPN protocols impact speed, latency, and stability. So I’d like to ask the community: - What are the best VPN settings for NETGEAR Nighthawk routers to minimize performance loss? - Are there recommended firmware versions or VPN protocols (WireGuard/OpenVPN) that work - better? - Is it generally better to run VPN on the router or on individual devices for better performance? Any advice or real-world experience would be greatly appreciated. Thanks!",
+      "replies": [],
+      "issues": [
+        "performance_speed"
+      ],
+      "tag": "netgear_forum",
+      "product_model": null,
+      "sentiment": "positive",
+      "category_confidence": "high",
+      "scraped_at": "2026-04-21T22:53:07.361352Z"
+    },
+    {
+      "title": "Need recommendations",
+      "url": "https://community.netgear.com/discussions/home-wifi-routers-nighthawk/x/2476780",
+      "author": "homefiber",
+      "date": "2026-04-08T10:18:44.806000-07:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "solved": false,
+      "preview": "Board: Nighthawk Wi-Fi 5 (AC) Routers | Replies: 6\n\nNormally I rent the equipment from my ISP but I hate eero (which is the only option for renting) and want to get away from it because it's only controlled via apps and I don't do apps. I need some recommendations. Here is how I plan to use the equi",
+      "body": "Board: Nighthawk Wi-Fi 5 (AC) Routers | Replies: 6\n\nNormally I rent the equipment from my ISP but I hate eero (which is the only option for renting) and want to get away from it because it's only controlled via apps and I don't do apps. I need some recommendations. Here is how I plan to use the equipment: Whatever router I go with, I need to be able to connect to it via my desktop computer by typing in the router's ip address the old-school way. I like to be able to turn wireless on or off when I want to, or change the signal strength, and I only want to access it via desktop computer. First I plan to purchase modem and router, or a modem/router combo, to use with ISP #1, who has fiber in the ground that connects to a box that switches to coax cable for final delivery to the house, and therefore we would connect said equipment to the coax. Coax and ethernet cable are in the walls. Then, we will be switching to ISP #2 later; they are currently installing fiber in our neighborhood, and they may end up running fiber all the way to the house so that coax is no longer used for final delivery. If this is the case, will I need to change my equipment or is there equipment I can buy that can do both? And I've read that maybe I should buy modem and router separately instead of doing them as a combo; why is that? Oh and our speed will either be the 500 or 1000 plan. Thanks for any advice provided, much appreciated!",
+      "replies": [],
+      "issues": [
+        "performance_speed"
+      ],
+      "tag": "netgear_forum",
+      "product_model": "OR1000",
+      "sentiment": "negative",
+      "category_confidence": "medium",
+      "scraped_at": "2026-04-21T22:53:07.361355Z"
+    },
+    {
+      "title": "Best WiFi 5 Router?",
+      "url": "https://community.netgear.com/discussions/home-wifi-routers-nighthawk/x/2472917",
+      "author": "sktn77a",
+      "date": "2026-01-08T16:44:39.642000-08:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "solved": false,
+      "preview": "Board: Nighthawk Wi-Fi 5 (AC) Routers | Replies: 7\n\nI have three (3) Netgear R7000 wifi 5 routers. All 3 are having issues with the 5GHz band intermittently dropping (design issue with the R7000)? I'm looking to replace all 3 with a wifi router with equal or better range (range, not features, wifi 6",
+      "body": "Board: Nighthawk Wi-Fi 5 (AC) Routers | Replies: 7\n\nI have three (3) Netgear R7000 wifi 5 routers. All 3 are having issues with the 5GHz band intermittently dropping (design issue with the R7000)? I'm looking to replace all 3 with a wifi router with equal or better range (range, not features, wifi 6 or wifi 7 are the most important for my applications and wifi 5 speeds are perfectly adequate for my needs). I considered getting the latest and greatest WiFi 7 router but I only have wifi 5 clients and it appears that speed, not range are the benefits of wifi 7. Does Netgear have a reliable wifi 5 router still or have they moved on? How about an Asus AX86U or AC68U routers?",
+      "replies": [],
+      "issues": [
+        "performance_speed"
+      ],
+      "tag": "netgear_forum",
+      "product_model": "R7000",
+      "sentiment": "positive",
+      "category_confidence": "high",
+      "scraped_at": "2026-04-21T22:53:07.361358Z"
+    },
+    {
+      "title": "USB HD attach to R6900v2",
+      "url": "https://community.netgear.com/discussions/home-wifi-routers-nighthawk/x/2476010",
+      "author": "rusty_mahler",
+      "date": "2026-03-17T22:12:04.736000-07:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "solved": false,
+      "preview": "Board: Nighthawk Wi-Fi 5 (AC) Routers | Replies: 6\n\nI believe I read (likely in the user manual) that there's a USB port to which I can connect an external HD. What wasn't clear was maximum size for the HD. Also, I was surprised to see the drive formatting included Linux ext2 / ext3 / ext4 (I think)",
+      "body": "Board: Nighthawk Wi-Fi 5 (AC) Routers | Replies: 6\n\nI believe I read (likely in the user manual) that there's a USB port to which I can connect an external HD. What wasn't clear was maximum size for the HD. Also, I was surprised to see the drive formatting included Linux ext2 / ext3 / ext4 (I think). I guess I could go with a 5Tb drive, formatted prior to the router to ext4. That would satisfy my plan. Sound OK? Thx.",
+      "replies": [],
+      "issues": [
+        "hardware_build_quality"
+      ],
+      "tag": "netgear_forum",
+      "product_model": null,
+      "sentiment": "neutral",
+      "category_confidence": "medium",
+      "scraped_at": "2026-04-21T22:53:07.361361Z"
+    },
+    {
+      "title": "I was having some issues with the 2.4GHz not showing properly",
+      "url": "https://community.netgear.com/discussions/home-wifi-routers-nighthawk/x/2475810",
+      "author": "Bapoer",
+      "date": "2026-03-12T11:10:04.865000-07:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "solved": false,
+      "preview": "Board: Nighthawk Wi-Fi 5 (AC) Routers | Replies: 1\n\nI was having some issues with the 2.4GHz not showing properly, but mine was initiated by having a Spectrum router connected after they talked me into it. Their router only displays the network name of whatever has been defined by them or requested ",
+      "body": "Board: Nighthawk Wi-Fi 5 (AC) Routers | Replies: 1\n\nI was having some issues with the 2.4GHz not showing properly, but mine was initiated by having a Spectrum router connected after they talked me into it. Their router only displays the network name of whatever has been defined by them or requested by yourself, and it decides if it will use 2.4 or 5 GHz. The Spectrum router seemed to have limited range compared to my Nighthawk, and it seemed to keep randomly dropping out, so I elected to which it back to the Nighthawk. The one thing I forgot to do when I switched the internet cable from the Spectrum router to the nighthawk was I forgot to power down the Spectrum router, which was still broadcasting the same network name as my Nighthawk. I could not figure out why 5GHz was displaying under properties of the network, when the router was clearly set for 2.4GHz. It was also taking a long time to connect. Then it occurred to me that the Spectrum router was still sending out the same network name as the Nighthawk, and I was connecting to or the other routers with hit or miss internet connection . Once I powered down the Spectrum router all was working as before.",
+      "replies": [],
+      "issues": [
+        "performance_speed"
+      ],
+      "tag": "netgear_forum",
+      "product_model": null,
+      "sentiment": "neutral",
+      "category_confidence": "medium",
+      "scraped_at": "2026-04-21T22:53:07.361364Z"
+    },
+    {
+      "title": "R8000P firmware - 1.4.4.94_1.3.56 (beta version)",
+      "url": "https://community.netgear.com/discussions/home-wifi-routers-nighthawk/x/2475709",
+      "author": "nyinyi82",
+      "date": "2026-03-11T02:19:46.413000-07:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "solved": false,
+      "preview": "Board: Nighthawk Wi-Fi 5 (AC) Routers | Replies: 4\n\nI was just given a Netgear X6S R8000P. My current firmware is 1.4.4.94_1.3.56. I read somewhere in this community that there is a beta version of 1.4.4.94_1.3.56 firmware. Does anyone have the link for the beta version? I can't find it to download ",
+      "body": "Board: Nighthawk Wi-Fi 5 (AC) Routers | Replies: 4\n\nI was just given a Netgear X6S R8000P. My current firmware is 1.4.4.94_1.3.56. I read somewhere in this community that there is a beta version of 1.4.4.94_1.3.56 firmware. Does anyone have the link for the beta version? I can't find it to download anywhere. I would appreciate if anyone can share it with me. thanks, Nyi",
+      "replies": [],
+      "issues": [
+        "software_firmware"
+      ],
+      "tag": "netgear_forum",
+      "product_model": "R8000P",
+      "sentiment": "neutral",
+      "category_confidence": "medium",
+      "scraped_at": "2026-04-21T22:53:07.361367Z"
+    },
+    {
+      "title": "R7450 AP Mode Stop Guest access LAN",
+      "url": "https://community.netgear.com/discussions/home-wifi-routers-nighthawk/x/2474155",
+      "author": "tkvoice",
+      "date": "2026-02-02T14:34:22.893000-08:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "solved": false,
+      "preview": "Board: Nighthawk Wi-Fi 5 (AC) Routers | Replies: 6\n\nI am new to AP Mode I have a R7450 router and have placed it into AP mode. I connected the WAN RJ45 to a LAN RJ45 on another Netgear Router (This is the one that is in normal router mode that actually has a connection to the internet) I will call t",
+      "body": "Board: Nighthawk Wi-Fi 5 (AC) Routers | Replies: 6\n\nI am new to AP Mode I have a R7450 router and have placed it into AP mode. I connected the WAN RJ45 to a LAN RJ45 on another Netgear Router (This is the one that is in normal router mode that actually has a connection to the internet) I will call this the \"Master router\" The Master router is a R6350 and is configured as follows: WAN RJ45 is connected to the ISP gateway LAN RJ45 has a wired uplink to the R7450 (the one in AP mode) The Guest Network WiFi is enabled and I don't allow guest devices to see each other or access my local network The Slave router (R7450) running in AP Mode is configured as follows: WAN RJ45 has a wired uplink to the R6350 (the master running in normal router mode) The Guest Network WiFi is enabled. The picks to allow guests to see each other is \"greyed out\" (I can't change it) but it does looked \"checked\" When I connect to the Guest Network on the AP router (R7450 - Slave) I am able to see everything on the LAN back at the Master router (R6350) I am even able to log onto the R6350 using a guest connection on the AP. My question is how do I stop guest devices on the AP router from getting to my LAN? How do I lock a guest down to internet only?",
+      "replies": [],
+      "issues": [
+        "compatibility_interoperability"
+      ],
+      "tag": "netgear_forum",
+      "product_model": "R6350",
+      "sentiment": "neutral",
+      "category_confidence": "medium",
+      "scraped_at": "2026-04-21T22:53:07.361374Z"
+    },
+    {
+      "title": "How to remove device? And account?",
+      "url": "https://community.netgear.com/discussions/Orbi/x/2477257",
+      "author": "GoneForRide",
+      "date": "2026-04-18T07:25:25.245000-07:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "solved": false,
+      "preview": "Board: Orbi Wi-Fi 5 (AC) and Orbi with Voice Mesh | Replies: 2\n\nOMG, Every week I get an email that my Orbi is End of Life and not supported. I no longer own an Orbi product or Netgear product. I cannot delete my account. I cannot unsubscribe. I don't want this account active but removed. Who design",
+      "body": "Board: Orbi Wi-Fi 5 (AC) and Orbi with Voice Mesh | Replies: 2\n\nOMG, Every week I get an email that my Orbi is End of Life and not supported. I no longer own an Orbi product or Netgear product. I cannot delete my account. I cannot unsubscribe. I don't want this account active but removed. Who designed this site? You have our info, serial, email, but no option to remove it? What if a user sold or discarded the Orbi product? There needs to be a remove device option. What is one supposed to do to have an account removed?",
+      "replies": [],
+      "issues": [
+        "compatibility_interoperability"
+      ],
+      "tag": "netgear_forum",
+      "product_model": "Orbi is End",
+      "sentiment": "neutral",
+      "category_confidence": "medium",
+      "scraped_at": "2026-04-21T22:53:07.361377Z"
+    },
+    {
+      "title": "RBR40 Blinking White Light",
+      "url": "https://community.netgear.com/discussions/Orbi/x/2476991",
+      "author": "Animal827",
+      "date": "2026-04-13T14:32:51.223000-07:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "solved": false,
+      "preview": "Board: Orbi Wi-Fi 5 (AC) and Orbi with Voice Mesh | Replies: 16\n\nAt about 3pm today I started experiencing connection issues on some devices, so AI decided to reboot the RBR40. It will not reconnect to my Verizon modem . It remains in a pulsating white light. I have tried power cycling the Verizon m",
+      "body": "Board: Orbi Wi-Fi 5 (AC) and Orbi with Voice Mesh | Replies: 16\n\nAt about 3pm today I started experiencing connection issues on some devices, so AI decided to reboot the RBR40. It will not reconnect to my Verizon modem . It remains in a pulsating white light. I have tried power cycling the Verizon modem and the RBR40, but no success. I have unplugged all the satellites and AI am focusing on justing getting the RBR40 connected. I confirmed that the Verizon modem works by connecting directly to it with another device. The current firmware version is V2.7.5.6 which is one version before the recent release of V2.7.6.6 in January 2026. I am looking for next steps in troubleshooting. I can see the router in the Orbi app, but I cannot connect directly to it (e.g., to update firmware). Oddly, it does show the devices connected to the router, but the router is not connected to the Internet. I assume the next steps is to update the firmware before doing a factory reset. Can the update be done via web, or just download the firmware to a laptop and connect via Ethernet cable? Is it straightforward or so I need to be able to manipulate things that maybe a work laptop would not allow? Any other ideas? Is there anything else I can provide to help?",
+      "replies": [],
+      "issues": [
+        "software_firmware"
+      ],
+      "tag": "netgear_forum",
+      "product_model": "Orbi app",
+      "sentiment": "neutral",
+      "category_confidence": "medium",
+      "scraped_at": "2026-04-21T22:53:07.361379Z"
+    },
+    {
+      "title": "RBR50 VPN Setup with OpenVPN Client on Mac",
+      "url": "https://community.netgear.com/discussions/Orbi/x/2476845",
+      "author": "rckingsley",
+      "date": "2026-04-10T14:45:41.682000-07:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "solved": false,
+      "preview": "Board: Orbi Wi-Fi 5 (AC) and Orbi with Voice Mesh | Replies: 13\n\nI am trying to set up a VPN server on my RBR50. After I enable the VPN server on the router (using the default settings), I clicked on the 'For Mac OSX' download button, which did create a folder (titled 'nonwindows') in my Mac downloa",
+      "body": "Board: Orbi Wi-Fi 5 (AC) and Orbi with Voice Mesh | Replies: 13\n\nI am trying to set up a VPN server on my RBR50. After I enable the VPN server on the router (using the default settings), I clicked on the 'For Mac OSX' download button, which did create a folder (titled 'nonwindows') in my Mac downloads folder, and inside that folder were 5 files. The documentation for the RBR50 (from 2018) indicated using the Tunnelblick app instead of the Tunnelblick app, but I was unable to get that to work. In addition, it appears as though the Tunnelblick app will not work effectively without adding extra extensions and such - and that had issues as well. Could not get Tunnelblick to connect to the Internet (much less my home network). Therefore, I also downloaded the OpenVPN client and launched it, and the app asked for a configuration file that had a file extension of .ovpn - which was not created when I downloaded the client stuff above. What \"is\" interesting is that I also downloaded client configuration information for both Windows and smartphone - and the smartphone download ended up being an .ovpn file! On a whim, I decided to upload that .ovpn file to the OpenVPN client on my Mac - and it worked. I was able to connect to the Internet (using my mobile phone as a hotspot so that I wasn't connecting my Mac to my home). However, it appears as though the Mac OpenVPN did \"not\" connect to my RBR50, and thus cannot \"see\" any of the devices on my home network. Maybe there are some port forwarding rules that I need to have in place \"somewhere\" so that they get put into the .ovpn file? FYI, I do have port forwarding rules in place for several servers in my home network. Anyway, does anyone have any ideas on what I might be able to do? Thanks in advance.",
+      "replies": [],
+      "issues": [
+        "compatibility_interoperability"
+      ],
+      "tag": "netgear_forum",
+      "product_model": "FROM2018",
+      "sentiment": "neutral",
+      "category_confidence": "high",
+      "scraped_at": "2026-04-21T22:53:07.361382Z"
+    },
+    {
+      "title": "RBS20 bricked? red power led flashing",
+      "url": "https://community.netgear.com/discussions/Orbi/x/2476684",
+      "author": "LandoSan",
+      "date": "2026-04-06T07:06:58.680000-07:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "solved": false,
+      "preview": "Board: Orbi Wi-Fi 5 (AC) and Orbi with Voice Mesh | Replies: 2\n\nhad an old pair of RBS20 satellites with red power led flashing won´t connect to router removed them bricked? searched a lot what worked for me removed satellites from router updated router to last firmware version download and unpacked",
+      "body": "Board: Orbi Wi-Fi 5 (AC) and Orbi with Voice Mesh | Replies: 2\n\nhad an old pair of RBS20 satellites with red power led flashing won´t connect to router removed them bricked? searched a lot what worked for me removed satellites from router updated router to last firmware version download and unpacked satellite firmware version (same version as router) connected the satellite by ethernet cable to router (RBR20) changed router address (it was 192.168.1.1), changed to 192.168.1.200 used software TFTPD32, connecting to the interface where router was connected uploaded the firmware to 192.168.1.1 (this goes to satellite, through router!) that is all... repeat with other satellites then add the satellite back to router using web interface!",
+      "replies": [],
+      "issues": [
+        "software_firmware"
+      ],
+      "tag": "netgear_forum",
+      "product_model": "TO192",
+      "sentiment": "neutral",
+      "category_confidence": "high",
+      "scraped_at": "2026-04-21T22:53:07.361388Z"
+    },
+    {
+      "title": "Looks like today is the day for firmware updates",
+      "url": "https://community.netgear.com/discussions/Orbi/x/2476121",
+      "author": "DShipCapt",
+      "date": "2026-03-20T14:13:12.130000-07:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "solved": false,
+      "preview": "Board: Orbi Wi-Fi 5 (AC) and Orbi with Voice Mesh | Replies: 4\n\nLooks like today is the day for firmware updates. :-) I have a situation similar to CrimpOn: The router admin interface tells me that \"There are no new firmware version available\". I assumed that this was due to the fact that the RBS/RB",
+      "body": "Board: Orbi Wi-Fi 5 (AC) and Orbi with Voice Mesh | Replies: 4\n\nLooks like today is the day for firmware updates. :-) I have a situation similar to CrimpOn: The router admin interface tells me that \"There are no new firmware version available\". I assumed that this was due to the fact that the RBS/RBR50s are EOL and there is probably some glitch in the check system now that they don't care about fixing. I also figured that I would have to do a manual install. However, there is one twist to my situation: The router and one of the satellites are on V2.7.5.6 but the other satellite is shown as being on V9.2.7.5.4. I did not see any previous version listed on the download site with \"V9.x.x.x\" in the name. So, is that some weird naming or display error on my end? Has anyone else seen a V9 version of the FW? Do I just ignore it and manually install V2.7.6.6? IMWTK.",
+      "replies": [],
+      "issues": [
+        "software_firmware"
+      ],
+      "tag": "netgear_forum",
+      "product_model": null,
+      "sentiment": "neutral",
+      "category_confidence": "medium",
+      "scraped_at": "2026-04-21T22:53:07.361390Z"
+    },
+    {
+      "title": "RBS2.0 satellite",
+      "url": "https://community.netgear.com/discussions/Orbi/x/2476175",
+      "author": "Buster26",
+      "date": "2026-03-22T10:58:59.032000-07:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "solved": false,
+      "preview": "Board: Orbi Wi-Fi 5 (AC) and Orbi with Voice Mesh | Replies: 2\n\nI am looking for a satellite and seeing used for sale. Are any current satellite s backward compatible? TY",
+      "body": "Board: Orbi Wi-Fi 5 (AC) and Orbi with Voice Mesh | Replies: 2\n\nI am looking for a satellite and seeing used for sale. Are any current satellite s backward compatible? TY",
+      "replies": [],
+      "issues": [
+        "compatibility_interoperability"
+      ],
+      "tag": "netgear_forum",
+      "product_model": null,
+      "sentiment": "neutral",
+      "category_confidence": "medium",
+      "scraped_at": "2026-04-21T22:53:07.361393Z"
+    },
+    {
+      "title": "RBR50-V2.7.6.6 firmware install issues",
+      "url": "https://community.netgear.com/discussions/Orbi/x/2476071",
+      "author": "OrbiSupport99",
+      "date": "2026-03-19T10:19:45.192000-07:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "solved": false,
+      "preview": "Board: Orbi Wi-Fi 5 (AC) and Orbi with Voice Mesh | Replies: 7\n\nI have repeatedly tried installing via both the mobile app and downloading the latest firmware directly from Orbi and ran into issues. When I try using the mobile app and ask it to check for updates, it soon comes back with \"Firmware Ch",
+      "body": "Board: Orbi Wi-Fi 5 (AC) and Orbi with Voice Mesh | Replies: 7\n\nI have repeatedly tried installing via both the mobile app and downloading the latest firmware directly from Orbi and ran into issues. When I try using the mobile app and ask it to check for updates, it soon comes back with \"Firmware Check Error.\" In attempts to download the firmware by way of computer, I receive notice that the disk image (.img file) is corrupt. I am using the latest versions of the iPhone and Mac operating systems on hardware less than a year old.",
+      "replies": [],
+      "issues": [
+        "software_firmware"
+      ],
+      "tag": "netgear_forum",
+      "product_model": "Orbi and ran",
+      "sentiment": "neutral",
+      "category_confidence": "medium",
+      "scraped_at": "2026-04-21T22:53:07.361396Z"
+    },
+    {
+      "title": "RBS50Yv2",
+      "url": "https://community.netgear.com/discussions/Orbi/x/2475199",
+      "author": "Mando1",
+      "date": "2026-02-24T21:48:30.460000-08:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "solved": false,
+      "preview": "Board: Orbi Wi-Fi 5 (AC) and Orbi with Voice Mesh | Replies: 3\n\nI have a RBS50Yv2 about four years old set up in extender mode with a Starlink version 1 router. Has been working great had power outages and the extender would restart and connect with saved settings. Now if the power goes off the exte",
+      "body": "Board: Orbi Wi-Fi 5 (AC) and Orbi with Voice Mesh | Replies: 3\n\nI have a RBS50Yv2 about four years old set up in extender mode with a Starlink version 1 router. Has been working great had power outages and the extender would restart and connect with saved settings. Now if the power goes off the extender resets to setup mode and has to be setup and synced to the Starlink to function. Do these have an internal battery that saves the settings or is their another issue I'm missing.",
+      "replies": [],
+      "issues": [
+        "reliability_stability"
+      ],
+      "tag": "netgear_forum",
+      "product_model": null,
+      "sentiment": "positive",
+      "category_confidence": "medium",
+      "scraped_at": "2026-04-21T22:53:07.361400Z"
+    },
+    {
+      "title": "Resetting Orbi RBS50Y outdoor satellite",
+      "url": "https://community.netgear.com/discussions/Orbi/x/2474710",
+      "author": "Ingatestonian",
+      "date": "2026-02-13T04:03:23.983000-08:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "solved": false,
+      "preview": "Board: Orbi Wi-Fi 5 (AC) and Orbi with Voice Mesh | Replies: 2\n\nI've bought a second-hand RBS50Y and want to add it into my existing mesh. However, from reading the manual, once the satellite is synced it needs resetting to be able to sync it to a new device. How can I reset the device in order to a",
+      "body": "Board: Orbi Wi-Fi 5 (AC) and Orbi with Voice Mesh | Replies: 2\n\nI've bought a second-hand RBS50Y and want to add it into my existing mesh. However, from reading the manual, once the satellite is synced it needs resetting to be able to sync it to a new device. How can I reset the device in order to allow it to sync again? The manual is not really clear, just mentioning the reset button - is that sufficient? Do you just press it briefly and that's it?",
+      "replies": [],
+      "issues": [
+        "compatibility_interoperability"
+      ],
+      "tag": "netgear_forum",
+      "product_model": "Orbi RBS50Y outdoor",
+      "sentiment": "neutral",
+      "category_confidence": "medium",
+      "scraped_at": "2026-04-21T22:53:07.361403Z"
+    },
+    {
+      "title": "using Orbi VPN server with User Name/Password",
+      "url": "https://community.netgear.com/discussions/Orbi/x/1594238",
+      "author": "AKLGUY",
+      "date": "2018-06-20T22:57:11.034000-07:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "solved": false,
+      "preview": "Board: Orbi Wi-Fi 5 (AC) and Orbi with Voice Mesh | Replies: 10\n\nIs there a way with the RBK50 and the VPN to allow a user name and password? I have a friend that is currently over seas and he wants to watch some VoD stuff but they only allow people from NZ to access and watch it. I have set my so m",
+      "body": "Board: Orbi Wi-Fi 5 (AC) and Orbi with Voice Mesh | Replies: 10\n\nIs there a way with the RBK50 and the VPN to allow a user name and password? I have a friend that is currently over seas and he wants to watch some VoD stuff but they only allow people from NZ to access and watch it. I have set my so my Orbi is in Router mode behind my normal Fibre Router in a DMZ zone. And set up DDNS. I can do the VPN but I would want to have username password rather than just giving a security config. Or once I set up the VPN I can regenerate the config security incase a device gets lost.",
+      "replies": [],
+      "issues": [
+        "compatibility_interoperability"
+      ],
+      "tag": "netgear_forum",
+      "product_model": "Orbi VPN server",
+      "sentiment": "neutral",
+      "category_confidence": "medium",
+      "scraped_at": "2026-04-21T22:53:07.361408Z"
+    },
+    {
+      "title": "Netgear becomes the first consumer router company in the US to get FCC approval with the new regulations.",
+      "url": "https://www.reddit.com/r/HomeNetworking/comments/1sljp0z/netgear_becomes_the_first_consumer_router_company",
+      "author": "Dometalican_90",
+      "date": "2026-04-14T19:58:13+00:00",
+      "views": 0,
+      "likes": 231,
+      "comments": 0,
+      "solved": false,
+      "preview": "Just got the email from them since I used one of their products in the past. Thoughts? Discuss.",
+      "body": "Just got the email from them since I used one of their products in the past. Thoughts? Discuss.",
+      "replies": [],
+      "issues": [
+        "other"
+      ],
+      "tag": "reddit",
+      "product_model": null,
+      "sentiment": "neutral",
+      "category_confidence": "low",
+      "scraped_at": "2026-04-21T22:53:07.361411Z"
+    },
+    {
+      "title": "Netgear becomes the first consumer router company in the US to get FCC approval with the new regulations.",
+      "url": "https://www.reddit.com/r/HomeNetworking/comments/1sljp0z/netgear_becomes_the_first_consumer_router_company/og9m5kb",
+      "author": "quintios",
+      "date": "2026-04-15T04:09:30+00:00",
+      "views": 0,
+      "likes": 14,
+      "comments": 0,
+      "solved": false,
+      "preview": "I stopped buying Netgear products when they started removing features and injecting ads into their apps. I will never buy another one of their products. During an app update they literally removed my ability to change some settings... It's been so long, I don't remember what it was but at that point",
+      "body": "I stopped buying Netgear products when they started removing features and injecting ads into their apps. I will never buy another one of their products. During an app update they literally removed my ability to change some settings... It's been so long, I don't remember what it was but at that point, never again.",
+      "replies": [],
+      "issues": [
+        "software_firmware"
+      ],
+      "tag": "reddit",
+      "product_model": null,
+      "sentiment": "neutral",
+      "category_confidence": "medium",
+      "scraped_at": "2026-04-21T22:53:07.361414Z"
+    },
+    {
+      "title": "Netgear becomes the first consumer router company in the US to get FCC approval with the new regulations.",
+      "url": "https://www.reddit.com/r/HomeNetworking/comments/1sljp0z/netgear_becomes_the_first_consumer_router_company/og7vugl",
+      "author": "squuiidy",
+      "date": "2026-04-14T22:15:16+00:00",
+      "views": 0,
+      "likes": 19,
+      "comments": 0,
+      "solved": false,
+      "preview": "From what I can tell, and from experience with my dealings with their support teams, Netgear firmware is outsourced to China. How is this any different to TP-Link or Huawei routers for example?",
+      "body": "From what I can tell, and from experience with my dealings with their support teams, Netgear firmware is outsourced to China. How is this any different to TP-Link or Huawei routers for example?",
+      "replies": [],
+      "issues": [
+        "other"
+      ],
+      "tag": "reddit",
+      "product_model": null,
+      "sentiment": "neutral",
+      "category_confidence": "low",
+      "scraped_at": "2026-04-21T22:53:07.361417Z"
+    },
+    {
+      "title": "Netgear becomes the first consumer router company in the US to get FCC approval with the new regulations.",
+      "url": "https://www.reddit.com/r/HomeNetworking/comments/1sljp0z/netgear_becomes_the_first_consumer_router_company/og8qzkj",
+      "author": "CrustyBatchOfNature",
+      "date": "2026-04-15T01:05:19+00:00",
+      "views": 0,
+      "likes": 18,
+      "comments": 0,
+      "solved": false,
+      "preview": "In other words, Netgear paid a bribe",
+      "body": "In other words, Netgear paid a bribe",
+      "replies": [],
+      "issues": [
+        "other"
+      ],
+      "tag": "reddit",
+      "product_model": null,
+      "sentiment": "neutral",
+      "category_confidence": "low",
+      "scraped_at": "2026-04-21T22:53:07.361422Z"
+    },
+    {
+      "title": "Netgear becomes the first consumer router company in the US to get FCC approval with the new regulations.",
+      "url": "https://www.reddit.com/r/HomeNetworking/comments/1sljp0z/netgear_becomes_the_first_consumer_router_company/og769z7",
+      "author": "thanatossassin",
+      "date": "2026-04-14T20:15:46+00:00",
+      "views": 0,
+      "likes": 41,
+      "comments": 0,
+      "solved": false,
+      "preview": "I was saving up a fart for this, but fuck this government, and fuck Netgear with their prepackaged, government-approved backdoors. Hope they get exploited sooner than later.",
+      "body": "I was saving up a fart for this, but fuck this government, and fuck Netgear with their prepackaged, government-approved backdoors. Hope they get exploited sooner than later.",
+      "replies": [],
+      "issues": [
+        "other"
+      ],
+      "tag": "reddit",
+      "product_model": null,
+      "sentiment": "neutral",
+      "category_confidence": "low",
+      "scraped_at": "2026-04-21T22:53:07.361425Z"
+    },
+    {
+      "title": "Netgear becomes the first consumer router company in the US to get FCC approval with the new regulations.",
+      "url": "https://www.reddit.com/r/HomeNetworking/comments/1sljp0z/netgear_becomes_the_first_consumer_router_company/og9mmid",
+      "author": "XB_Demon1337",
+      "date": "2026-04-15T04:12:46+00:00",
+      "views": 0,
+      "likes": 6,
+      "comments": 0,
+      "solved": false,
+      "preview": "So don't buy Netgear.",
+      "body": "So don't buy Netgear.",
+      "replies": [],
+      "issues": [
+        "other"
+      ],
+      "tag": "reddit",
+      "product_model": null,
+      "sentiment": "neutral",
+      "category_confidence": "none",
+      "scraped_at": "2026-04-21T22:53:07.361428Z"
+    },
+    {
+      "title": "Netgear becomes the first consumer router company in the US to get FCC approval with the new regulations.",
+      "url": "https://www.reddit.com/r/HomeNetworking/comments/1sljp0z/netgear_becomes_the_first_consumer_router_company/oge2lmr",
+      "author": "JollyRoger8X",
+      "date": "2026-04-15T19:55:16+00:00",
+      "views": 0,
+      "likes": 4,
+      "comments": 0,
+      "solved": false,
+      "preview": "Still not buying another Netgear product. Not sorry.",
+      "body": "Still not buying another Netgear product. Not sorry.",
+      "replies": [],
+      "issues": [
+        "other"
+      ],
+      "tag": "reddit",
+      "product_model": null,
+      "sentiment": "neutral",
+      "category_confidence": "none",
+      "scraped_at": "2026-04-21T22:53:07.361431Z"
+    },
+    {
+      "title": "Netgear becomes the first consumer router company in the US to get FCC approval with the new regulations.",
+      "url": "https://www.reddit.com/r/HomeNetworking/comments/1sljp0z/netgear_becomes_the_first_consumer_router_company/og9r7ie",
+      "author": "Pentosin",
+      "date": "2026-04-15T04:45:37+00:00",
+      "views": 0,
+      "likes": 7,
+      "comments": 0,
+      "solved": false,
+      "preview": "Ok, so Netgear is unsafe then.",
+      "body": "Ok, so Netgear is unsafe then.",
+      "replies": [],
+      "issues": [
+        "other"
+      ],
+      "tag": "reddit",
+      "product_model": null,
+      "sentiment": "neutral",
+      "category_confidence": "none",
+      "scraped_at": "2026-04-21T22:53:07.361435Z"
+    },
+    {
+      "title": "Netgear becomes the first consumer router company in the US to get FCC approval with the new regulations.",
+      "url": "https://www.reddit.com/r/HomeNetworking/comments/1sljp0z/netgear_becomes_the_first_consumer_router_company/ogbaahn",
+      "author": "hans57sauc",
+      "date": "2026-04-15T12:08:50+00:00",
+      "views": 0,
+      "likes": 5,
+      "comments": 0,
+      "solved": false,
+      "preview": "I haven't bought Netgear garbage in over 6 years, and cannot unsubscribe from this garbage email.",
+      "body": "I haven't bought Netgear garbage in over 6 years, and cannot unsubscribe from this garbage email.",
+      "replies": [],
+      "issues": [
+        "other"
+      ],
+      "tag": "reddit",
+      "product_model": null,
+      "sentiment": "neutral",
+      "category_confidence": "none",
+      "scraped_at": "2026-04-21T22:53:07.361438Z"
+    },
+    {
+      "title": "Netgear becomes the first consumer router company in the US to get FCC approval with the new regulations.",
+      "url": "https://www.reddit.com/r/HomeNetworking/comments/1sljp0z/netgear_becomes_the_first_consumer_router_company/og9j5t2",
+      "author": "DrMacintosh01",
+      "date": "2026-04-15T03:49:26+00:00",
+      "views": 0,
+      "likes": 1,
+      "comments": 0,
+      "solved": false,
+      "preview": "Netgear only makes switches these days",
+      "body": "Netgear only makes switches these days",
+      "replies": [],
+      "issues": [
+        "other"
+      ],
+      "tag": "reddit",
+      "product_model": null,
+      "sentiment": "neutral",
+      "category_confidence": "low",
+      "scraped_at": "2026-04-21T22:53:07.361441Z"
+    },
+    {
+      "title": "Netgear becomes the first consumer router company in the US to get FCC approval with the new regulations.",
+      "url": "https://www.reddit.com/r/HomeNetworking/comments/1sljp0z/netgear_becomes_the_first_consumer_router_company/ogrn9vu",
+      "author": "use-less-accnt",
+      "date": "2026-04-17T19:13:12+00:00",
+      "views": 0,
+      "likes": 1,
+      "comments": 0,
+      "solved": false,
+      "preview": "I used to purchase netgear products.....Used to.....No longer. Once they hopped into bed with the US Government they became a no sale. Bye Bye netgear.",
+      "body": "I used to purchase netgear products.....Used to.....No longer. Once they hopped into bed with the US Government they became a no sale. Bye Bye netgear.",
+      "replies": [],
+      "issues": [
+        "other"
+      ],
+      "tag": "reddit",
+      "product_model": null,
+      "sentiment": "neutral",
+      "category_confidence": "none",
+      "scraped_at": "2026-04-21T22:53:07.361444Z"
+    },
+    {
+      "title": "Netgear becomes the first consumer router company in the US to get FCC approval with the new regulations.",
+      "url": "https://www.reddit.com/r/HomeNetworking/comments/1sljp0z/netgear_becomes_the_first_consumer_router_company/og8jbbd",
+      "author": "HattoriHanzo9999",
+      "date": "2026-04-15T00:22:29+00:00",
+      "views": 0,
+      "likes": 1,
+      "comments": 0,
+      "solved": false,
+      "preview": "Kinda makes me think I’d be better off running my ASUS mesh beyond the patch deadline in 2027 than running hardware by a vendor who bends the knee. Seems less likely to be breached. Maybe this will finally make me go prosumer grade, as much as I don’t feel like f’ing with my home network after doing",
+      "body": "Kinda makes me think I’d be better off running my ASUS mesh beyond the patch deadline in 2027 than running hardware by a vendor who bends the knee. Seems less likely to be breached. Maybe this will finally make me go prosumer grade, as much as I don’t feel like f’ing with my home network after doing it at work all day.",
+      "replies": [],
+      "issues": [
+        "other"
+      ],
+      "tag": "reddit",
+      "product_model": "IN2027",
+      "sentiment": "neutral",
+      "category_confidence": "low",
+      "scraped_at": "2026-04-21T22:53:07.361447Z"
+    },
+    {
+      "title": "Netgear becomes the first consumer router company in the US to get FCC approval with the new regulations.",
+      "url": "https://www.reddit.com/r/HomeNetworking/comments/1sljp0z/netgear_becomes_the_first_consumer_router_company/og9kcep",
+      "author": "meiosisI",
+      "date": "2026-04-15T03:57:20+00:00",
+      "views": 0,
+      "likes": 1,
+      "comments": 0,
+      "solved": false,
+      "preview": "Yea fuck paying whatever netgear is charging now for being “official MAGATARD router”. I really hope they put whole Trump family and his cronies in jail. Pref with gen pop",
+      "body": "Yea fuck paying whatever netgear is charging now for being “official MAGATARD router”. I really hope they put whole Trump family and his cronies in jail. Pref with gen pop",
+      "replies": [],
+      "issues": [
+        "other"
+      ],
+      "tag": "reddit",
+      "product_model": null,
+      "sentiment": "neutral",
+      "category_confidence": "low",
+      "scraped_at": "2026-04-21T22:53:07.361450Z"
+    },
+    {
+      "title": "Netgear is a scam company",
+      "url": "https://www.reddit.com/r/HomeNetworking/comments/1qii085/netgear_is_a_scam_company",
+      "author": "Caro2018",
+      "date": "2026-01-20T23:58:08+00:00",
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "solved": false,
+      "preview": "BEWARE: NETGEAR SCAM PRACTICES & TERRIBLE CUSTOMER SERVICE I own a Netgear Nighthawk AC1900 Smart WiFi Router (R7000) and all I needed to do was change my WiFi password. That should be simple -- but Netgear turned it into a nightmare. They locked me out of my own router, removed my admin access, and",
+      "body": "BEWARE: NETGEAR SCAM PRACTICES & TERRIBLE CUSTOMER SERVICE I own a Netgear Nighthawk AC1900 Smart WiFi Router (R7000) and all I needed to do was change my WiFi password. That should be simple -- but Netgear turned it into a nightmare. They locked me out of my own router, removed my admin access, and made it impossible for me to change the password. When I tried logging in through my browser, I got a 404 error every single time. So I called customer support. First call: After I provided my serial number, they hung up on me. Second call: The technician tried to sell me a $150 \"security package\" just to reset my password -- then hung up again. Third call: I had to give my model and serial number all over again, only to be told my warranty had expired and I now must pay $150 for 3 years or $200 for lifetime support just to regain access to MY OWN router. When I started complaining. This guy hang up on me as well. Let that sink in: They want money just to reset a password on hardware I already own. This is not customer support -- it's extortion. This is not a premium product -- it's a trap. And this company is clearly focused on scamming customers into paying for things they don't need. I will never buy Netgear again. If you value your money, your time, and your sanity -- STAY AWAY FROM NETGEAR. BEWARE! PS. : All the agents had Indian accents. Is this something like an indien netgear scam ring???",
+      "replies": [],
+      "issues": [
+        "customer_support"
+      ],
+      "tag": "reddit",
+      "product_model": "AC1900",
+      "sentiment": "negative",
+      "category_confidence": "high",
+      "scraped_at": "2026-04-21T22:53:07.361455Z"
+    },
+    {
+      "title": "Netgear is a scam company",
+      "url": "https://www.reddit.com/r/HomeNetworking/comments/1qii085/netgear_is_a_scam_company/o0rjszm",
+      "author": "heritage95",
+      "date": "2026-01-21T00:06:05+00:00",
+      "views": 0,
+      "likes": 18,
+      "comments": 0,
+      "solved": false,
+      "preview": "Ya what? You can’t factory reset it by pressing a button at the back? Edit: https://kb.netgear.com/9665/How-do-I-perform-a-factory-reset-on-my-NETGEAR-router",
+      "body": "Ya what? You can’t factory reset it by pressing a button at the back? Edit: https://kb.netgear.com/9665/How-do-I-perform-a-factory-reset-on-my-NETGEAR-router",
+      "replies": [],
+      "issues": [
+        "other"
+      ],
+      "tag": "reddit",
+      "product_model": "AC1900",
+      "sentiment": "neutral",
+      "category_confidence": "low",
+      "scraped_at": "2026-04-21T22:53:07.361458Z"
+    },
+    {
+      "title": "Netgear is a scam company",
+      "url": "https://www.reddit.com/r/HomeNetworking/comments/1qii085/netgear_is_a_scam_company/o0rjr56",
+      "author": "slalomz",
+      "date": "2026-01-21T00:05:49+00:00",
+      "views": 0,
+      "likes": 3,
+      "comments": 0,
+      "solved": false,
+      "preview": "> They locked me out of my own router, removed my admin access, and made it impossible for me to change the password. When I tried logging in through my browser, I got a 404 error every single time. How did they do any of these things? Tech support scams where scam call centers impersonate a legit c",
+      "body": "> They locked me out of my own router, removed my admin access, and made it impossible for me to change the password. When I tried logging in through my browser, I got a 404 error every single time. How did they do any of these things? Tech support scams where scam call centers impersonate a legit company then try to extort you are very common. What number did you call? Have you tried following the instructions here which lets you reset your password yourself? https://www.netgear.com/hub/technology/router-password/",
+      "replies": [],
+      "issues": [
+        "other"
+      ],
+      "tag": "reddit",
+      "product_model": "AC1900",
+      "sentiment": "neutral",
+      "category_confidence": "low",
+      "scraped_at": "2026-04-21T22:53:07.361461Z"
+    },
+    {
+      "title": "Netgear is a scam company",
+      "url": "https://www.reddit.com/r/HomeNetworking/comments/1qii085/netgear_is_a_scam_company/o0rk3du",
+      "author": "CryonieR",
+      "date": "2026-01-21T00:07:39+00:00",
+      "views": 0,
+      "likes": 7,
+      "comments": 0,
+      "solved": false,
+      "preview": "Why not just factory reset it to regain access to it ? Had experience with Netgear support by email. Old switch (7years so out of warranty) that power adapter broke. Asked for specs to be sure to buy a compatible new one. They shipped one for free. So for me they are cool (by email at least)",
+      "body": "Why not just factory reset it to regain access to it ? Had experience with Netgear support by email. Old switch (7years so out of warranty) that power adapter broke. Asked for specs to be sure to buy a compatible new one. They shipped one for free. So for me they are cool (by email at least)",
+      "replies": [],
+      "issues": [
+        "customer_support"
+      ],
+      "tag": "reddit",
+      "product_model": "AC1900",
+      "sentiment": "neutral",
+      "category_confidence": "medium",
+      "scraped_at": "2026-04-21T22:53:07.361464Z"
+    },
+    {
+      "title": "Netgear is a scam company",
+      "url": "https://www.reddit.com/r/HomeNetworking/comments/1qii085/netgear_is_a_scam_company/o0s6clw",
+      "author": "jec6613",
+      "date": "2026-01-21T02:12:46+00:00",
+      "views": 0,
+      "likes": 3,
+      "comments": 0,
+      "solved": false,
+      "preview": "I've dealt with their support a dozen or so times, they always go above and beyond, but they do actually expect that you read the manual before you get in touch with them. You lost your password for the app, they have a KB that tells you exactly how to fix that: [https://kb.netgear.com/9665/How-do-I",
+      "body": "I've dealt with their support a dozen or so times, they always go above and beyond, but they do actually expect that you read the manual before you get in touch with them. You lost your password for the app, they have a KB that tells you exactly how to fix that: [https://kb.netgear.com/9665/How-do-I-perform-a-factory-reset-on-my-NETGEAR-router](https://kb.netgear.com/9665/How-do-I-perform-a-factory-reset-on-my-NETGEAR-router)",
+      "replies": [],
+      "issues": [
+        "other"
+      ],
+      "tag": "reddit",
+      "product_model": "AC1900",
+      "sentiment": "neutral",
+      "category_confidence": "low",
+      "scraped_at": "2026-04-21T22:53:07.361469Z"
+    },
+    {
+      "title": "Netgear is a scam company",
+      "url": "https://www.reddit.com/r/HomeNetworking/comments/1qii085/netgear_is_a_scam_company/o0tltgi",
+      "author": "sunrisebreeze",
+      "date": "2026-01-21T08:23:42+00:00",
+      "views": 0,
+      "likes": 2,
+      "comments": 0,
+      "solved": false,
+      "preview": "I don't think Netgear can \"lock you out\" of your router and remove your admin access. If so, that's a big red flag and I'm sure everyone would be spreading this news. Your post is the first time I've heard of it. BTW a \"404\" error means the website isn't found/page can't be loaded. Perhaps the URL t",
+      "body": "I don't think Netgear can \"lock you out\" of your router and remove your admin access. If so, that's a big red flag and I'm sure everyone would be spreading this news. Your post is the first time I've heard of it. BTW a \"404\" error means the website isn't found/page can't be loaded. Perhaps the URL that was attempted was incorrect, or the computer that was trying to connect to the website didn't have an ethernet cable connected. If you forget the password, you could factory reset the router and reconfigure it. Annoying and time consuming, but it's an available option. These recovery details are explained in the manual or on Netgear's support website. I know this, because I own a Netgear Router (Nighthawk R7000). Sorry you had a bad experience, but I don't think it's completely Netgear's fault. Perhaps they could make the directions easier to find, or provide better (more clear) technical support, though.",
+      "replies": [],
+      "issues": [
+        "setup_installation"
+      ],
+      "tag": "reddit",
+      "product_model": "R7000",
+      "sentiment": "neutral",
+      "category_confidence": "medium",
+      "scraped_at": "2026-04-21T22:53:07.361472Z"
+    },
+    {
+      "title": "Netgear router \"end of service email\" how serious is this and now what?",
+      "url": "https://www.reddit.com/r/HomeNetworking/comments/1s9ntwi/netgear_router_end_of_service_email_how_serious",
+      "author": "CHRIS_P_BOI",
+      "date": "2026-04-01T15:29:42+00:00",
+      "views": 0,
+      "likes": 8,
+      "comments": 0,
+      "solved": false,
+      "preview": "Hi Reddit, I got an email from Netgear today informing me that my router (Nighthawk AX12 AX6000) is no longer being supported after 5/1/26, and this could lead to security issues. I guess first of all, is this as serious as it sounds, and how urgently do I need to address it? And assuming it means I",
+      "body": "Hi Reddit, I got an email from Netgear today informing me that my router (Nighthawk AX12 AX6000) is no longer being supported after 5/1/26, and this could lead to security issues. I guess first of all, is this as serious as it sounds, and how urgently do I need to address it? And assuming it means I need a new router, what should I get? I'm not terribly computer savvy to begin with and find everything to do with wifi to be an impossibly confusing nightmare of acronyms, none of which mean anything to me. A search for \"best routers for apartments 2026\" etc leads to a list of options, each of those supposedly best options all also have reddit threads of people complaining that they're terrible actually, leaving me even more lost. The nuts and bolts are such: the router will live in my office because that's where the wire enters the building. The apartment is well under 1000sqft. The devices using it would be 2 NAS drives plugged into it directly since those also live in the office, and then via the wifi signal, probably 4 laptops (one of which might have a few torrents going), 2 phones, a music streamer and a tv (mostly Plex etc, no gaming or anything more intensive than that). Since most of the things using the wifi are not in the office where the router lives, I need it to work well through typical walls and furniture (not concrete or anything, just wood and plaster etc), and be something I won't have to replace or really even think about again for a while. That doesn't sound like an especially tall order but I literally know nothing, so thanks for your router suggestions. Oh, also it would be great if it were in the $100-150 range, if possible, I don't know if that's too restrictive to get something of quality, but that's really the most I can afford right now. ***Update:*** Thanks to everyone for the comments, I am glad to hear that I'm not in immediate danger regarding security issues. The wording of the email makes it sound more ominous. Based on what I mentioned that I'd be replacing, is this a situation where just getting anything more \"current\" will be meaningful upgrade because things have improved overall, or do people think I'd not even register the difference and so not worth the trouble / cost?",
+      "replies": [],
+      "issues": [
+        "performance_speed"
+      ],
+      "tag": "reddit",
+      "product_model": "AX6000",
+      "sentiment": "mixed",
+      "category_confidence": "medium",
+      "scraped_at": "2026-04-21T22:53:07.361477Z"
+    },
+    {
+      "title": "Netgear router \"end of service email\" how serious is this and now what?",
+      "url": "https://www.reddit.com/r/HomeNetworking/comments/1s9ntwi/netgear_router_end_of_service_email_how_serious/odq2b4m",
+      "author": "BriefTomatillo985",
+      "date": "2026-04-01T16:44:40+00:00",
+      "views": 0,
+      "likes": 11,
+      "comments": 0,
+      "solved": false,
+      "preview": "If you're willing to consider 3rd party open source firmware, OpenWrt should be compatible with that router and will give you security updates for many many years to come. [\\[OpenWrt Wiki\\] Netgear RAX120v2 (Nighthawk AX12)](https://openwrt.org/inbox/toh/netgear/netgear_rax120_nighthawk_ax12)",
+      "body": "If you're willing to consider 3rd party open source firmware, OpenWrt should be compatible with that router and will give you security updates for many many years to come. [\\[OpenWrt Wiki\\] Netgear RAX120v2 (Nighthawk AX12)](https://openwrt.org/inbox/toh/netgear/netgear_rax120_nighthawk_ax12)",
+      "replies": [],
+      "issues": [
+        "software_firmware"
+      ],
+      "tag": "reddit",
+      "product_model": "AX6000",
+      "sentiment": "neutral",
+      "category_confidence": "medium",
+      "scraped_at": "2026-04-21T22:53:07.361480Z"
+    },
+    {
+      "title": "Netgear router \"end of service email\" how serious is this and now what?",
+      "url": "https://www.reddit.com/r/HomeNetworking/comments/1s9ntwi/netgear_router_end_of_service_email_how_serious/odso0hc",
+      "author": "Certain_Repeat_753",
+      "date": "2026-04-02T00:21:44+00:00",
+      "views": 0,
+      "likes": 1,
+      "comments": 0,
+      "solved": false,
+      "preview": "Any security concerns if the Netgear is used as an access point? It'll be placed behind the router, where it'll handle the security.",
+      "body": "Any security concerns if the Netgear is used as an access point? It'll be placed behind the router, where it'll handle the security.",
+      "replies": [],
+      "issues": [
+        "other"
+      ],
+      "tag": "reddit",
+      "product_model": "AX6000",
+      "sentiment": "neutral",
+      "category_confidence": "low",
+      "scraped_at": "2026-04-21T22:53:07.361483Z"
+    },
+    {
+      "title": "Netgear or Tplink for my next router. Thoughts?",
+      "url": "https://www.reddit.com/r/HomeNetworking/comments/1qjy4gy/netgear_or_tplink_for_my_next_router_thoughts",
+      "author": "Azriall",
+      "date": "2026-01-22T15:51:56+00:00",
+      "views": 0,
+      "likes": 1,
+      "comments": 0,
+      "solved": false,
+      "preview": "Hi guys, I currently have a Asus ax86u-pro and i've had it for the year and half, its poor. I had a netgear r7000 nighthawk for 10+ years before it died, and I got this router as it had good reviews. It hates my IoT devices like alexa and ring, or even my fridge, they drop off all the time. I've spo",
+      "body": "Hi guys, I currently have a Asus ax86u-pro and i've had it for the year and half, its poor. I had a netgear r7000 nighthawk for 10+ years before it died, and I got this router as it had good reviews. It hates my IoT devices like alexa and ring, or even my fridge, they drop off all the time. I've spoken to people and research settings etc. Lately I now have ports failing in speed from 1000/1000 to 100/100 to 10/10, the other day I had a repeating error 3 times a second that forced a cpu bottleneck and reboot. My old Netgear just worked, and I could connect to the wifi from much further away. I live in a two bedroom house so range isn't a issue. But my door bell which is my furthest point says no wifi. So I'm finally planning to switch back to Netgear or TPlink, can anyone offer there advice, I'm looking at the TPlink BE550/BE700 or the Netgear RS500 at the moment. For context my kids have there own PC's plus mine and the ps5, I also have a synology NAS and a Home Server so we can be data heavy.",
+      "replies": [],
+      "issues": [
+        "compatibility_interoperability"
+      ],
+      "tag": "reddit",
+      "product_model": "BE550",
+      "sentiment": "positive",
+      "category_confidence": "high",
+      "scraped_at": "2026-04-21T22:53:07.361486Z"
+    },
+    {
+      "title": "Netgear or Tplink for my next router. Thoughts?",
+      "url": "https://www.reddit.com/r/HomeNetworking/comments/1qjy4gy/netgear_or_tplink_for_my_next_router_thoughts/o13ugel",
+      "author": "motific",
+      "date": "2026-01-22T19:53:18+00:00",
+      "views": 0,
+      "likes": 3,
+      "comments": 0,
+      "solved": false,
+      "preview": "The Asus shouldn’t be a bad box, it sounds like you got a lemon though. Of the two I’d take the Netgear but they are just trading off a reputation from the distant past these days, the current crop of “nighthawk” boxes like the rs500 are style over substance for what they are. If you ever find yours",
+      "body": "The Asus shouldn’t be a bad box, it sounds like you got a lemon though. Of the two I’d take the Netgear but they are just trading off a reputation from the distant past these days, the current crop of “nighthawk” boxes like the rs500 are style over substance for what they are. If you ever find yourself with a TP-Link box, sell it or send it to the recycling centre. Don’t even plug it in, they aren’t worth the electricity. Ubiquiti, or Ruckus are better options. I have a set of Zyxels that have rock solid signals even at a distance on my farm.",
+      "replies": [],
+      "issues": [
+        "other"
+      ],
+      "tag": "reddit",
+      "product_model": "RS500",
+      "sentiment": "positive",
+      "category_confidence": "low",
+      "scraped_at": "2026-04-21T22:53:07.361491Z"
+    },
+    {
+      "title": "Netgear or Tplink for my next router. Thoughts?",
+      "url": "https://www.reddit.com/r/HomeNetworking/comments/1qjy4gy/netgear_or_tplink_for_my_next_router_thoughts/o14llcq",
+      "author": "whoooocaaarreees",
+      "date": "2026-01-22T22:01:40+00:00",
+      "views": 0,
+      "likes": 2,
+      "comments": 0,
+      "solved": false,
+      "preview": ">netgear or tp-link I don’t like either, are you opposed to other suggestions?",
+      "body": ">netgear or tp-link I don’t like either, are you opposed to other suggestions?",
+      "replies": [],
+      "issues": [
+        "other"
+      ],
+      "tag": "reddit",
+      "product_model": "BE550",
+      "sentiment": "neutral",
+      "category_confidence": "none",
+      "scraped_at": "2026-04-21T22:53:07.361494Z"
+    },
+    {
+      "title": "Netgear or Tplink for my next router. Thoughts?",
+      "url": "https://www.reddit.com/r/HomeNetworking/comments/1qjy4gy/netgear_or_tplink_for_my_next_router_thoughts/o14fsby",
+      "author": "simplyeniga",
+      "date": "2026-01-22T21:33:29+00:00",
+      "views": 0,
+      "likes": 1,
+      "comments": 0,
+      "solved": false,
+      "preview": "You might want to have someone look at your Asus. I've got family members on that model and it's been great plus good range. Of the 2 you listed, I'll pick Netgear . Lots of people jumping on Unifi this days. If you've got open to wire additional ethernet ports then you can consider switching over t",
+      "body": "You might want to have someone look at your Asus. I've got family members on that model and it's been great plus good range. Of the 2 you listed, I'll pick Netgear . Lots of people jumping on Unifi this days. If you've got open to wire additional ethernet ports then you can consider switching over to Unifi, however if you're going to depend on wireless backhaul then Unifi don't have the best of WiFi coverage and would require an additional AP but they work well with IoT devices. WiFi 7 routers have been known to have issues with IoT devices and you'll want to create an IoT network with 2.4ghz dedicated to that.",
+      "replies": [],
+      "issues": [
+        "performance_speed"
+      ],
+      "tag": "reddit",
+      "product_model": "BE550",
+      "sentiment": "positive",
+      "category_confidence": "medium",
+      "scraped_at": "2026-04-21T22:53:07.361497Z"
+    },
+    {
+      "title": "Netgear or Tplink for my next router. Thoughts?",
+      "url": "https://www.reddit.com/r/HomeNetworking/comments/1qjy4gy/netgear_or_tplink_for_my_next_router_thoughts/o14ibl8",
+      "author": "v81",
+      "date": "2026-01-22T21:45:47+00:00",
+      "views": 0,
+      "likes": 1,
+      "comments": 0,
+      "solved": false,
+      "preview": "Have a look at the GL.iNet Flint 2 or 3 Excellent bang for buck. Runs a modified openWRT Has AdGuard home ready to go. Has good QoS with a plugin install. Comments on other suggestions.. Unifi is ok, but not great bang for buck. OPNsense isn't for beginners. TPlink can be hit and miss. Netgear seems",
+      "body": "Have a look at the GL.iNet Flint 2 or 3 Excellent bang for buck. Runs a modified openWRT Has AdGuard home ready to go. Has good QoS with a plugin install. Comments on other suggestions.. Unifi is ok, but not great bang for buck. OPNsense isn't for beginners. TPlink can be hit and miss. Netgear seems to do the minimum required. Asus are either low tier or gamer-ish. They are all probably serviceable units, but GL.iNet have started to cement a rep of high performance and great feature set for $",
+      "replies": [],
+      "issues": [
+        "software_firmware"
+      ],
+      "tag": "reddit",
+      "product_model": "BE550",
+      "sentiment": "positive",
+      "category_confidence": "medium",
+      "scraped_at": "2026-04-21T22:53:07.361500Z"
+    },
+    {
+      "title": "Netgear or Tplink for my next router. Thoughts?",
+      "url": "https://www.reddit.com/r/HomeNetworking/comments/1qjy4gy/netgear_or_tplink_for_my_next_router_thoughts/o17e9e3",
+      "author": "sunrisebreeze",
+      "date": "2026-01-23T08:28:10+00:00",
+      "views": 0,
+      "likes": 1,
+      "comments": 0,
+      "solved": false,
+      "preview": "Sorry to hear the ASUS isn’t working out. I have an ASUS XT8 mesh system and had a similar issue with 2.4ghz IoT devices dropping off the network & reconnecting. I fixed it by switching the router config for the 2.4ghz WiFi network to use a fixed channel (1) instead of AUTO selecting the channel. Si",
+      "body": "Sorry to hear the ASUS isn’t working out. I have an ASUS XT8 mesh system and had a similar issue with 2.4ghz IoT devices dropping off the network & reconnecting. I fixed it by switching the router config for the 2.4ghz WiFi network to use a fixed channel (1) instead of AUTO selecting the channel. Since making that change 3+ months ago no device drops! If you move away from ASUS to TP-Link or Netgear, you won’t get the deep configuration capability and full security features (for free) with the router purchase, which ASUS gives the customer. Yes, I’m biased, I own an ASUS. But like you I used a Netgear R7000 before the ASUS. And funny story, I still use the R7000 as a wired access point in my network, as some of my older WiFi devices won’t work with WiFi 6. They love the WiFi 5 R7000 though, so I set up a sweet little WiFi network for them! If you are still interested in Netgear, rather than the RS500 how about the RS280S? It gives you an additional 2.5GB LAN port that the RS500 is missing. Both are tri-band WiFi 7 and both have a 2.5GB WAN port. And the RS280S is $179 instead of the $356 cost of the RS500 (Amazon prices). The RS500 may be more important to you if you have a larger home (it covers up to 3,000 sq ft; RS280S, up to 2,500 sq ft). You didn’t state how big your residence is so not sure how much space you need to cover with WiFi. If you are willing to consider ASUS again, there aren’t any affordable (in my opinion) tri-band WiFi 7 routers. They have the RT-BE92U but it may be buggy/have issues, so I don’t feel confident suggesting that for you. But if you are OK with dual band WiFi 7, the RT-BE82U has 2.5GB WAN, all 4 2.5GB LAN ports, and covers up to 2,500 square feet for $169 (Amazon).",
+      "replies": [],
+      "issues": [
+        "compatibility_interoperability"
+      ],
+      "tag": "reddit",
+      "product_model": "R7000",
+      "sentiment": "positive",
+      "category_confidence": "high",
+      "scraped_at": "2026-04-21T22:53:07.361503Z"
+    },
+    {
+      "title": "Netgear is the first company to receive conditional approval from the FCC for consumer routers",
+      "url": "https://www.reddit.com/r/HomeNetworking/comments/1sljq0r/netgear_is_the_first_company_to_receive",
+      "author": "SensuousChocolate",
+      "date": "2026-04-14T19:59:10+00:00",
+      "views": 0,
+      "likes": 129,
+      "comments": 0,
+      "solved": false,
+      "preview": "Received this email from Netgear today: “To our Valued Customers: We're pleased to share that NETGEAR is the first retail consumer router company to receive conditional approval from the Federal Communications Commission (FCC) as a trusted consumer router company. We hope this recognition gives you ",
+      "body": "Received this email from Netgear today: “To our Valued Customers: We're pleased to share that NETGEAR is the first retail consumer router company to receive conditional approval from the Federal Communications Commission (FCC) as a trusted consumer router company. We hope this recognition gives you added peace of mind — knowing that the network powering your home meets rigorous standards. For context, in March 2026, the FCC called for stronger safety and security standards for consumer routers based upon a risk assessment issued by the federal government. This aligns with our security-first approach, and we believe the steps the FCC are taking will help ensure the security of your digital front door and home networking products. As a U.S. founded and headquartered company, NETGEAR is aligned with the vision for a more secure digital future for our customers. For the last thirty years, we have been, and continue to be, committed to leading the consumer router category for the United States and setting the bar for quality, performance, innovation and security. Your trust means everything to us, and we remain committed to delivering the excellence that your home network deserves. More information: To learn more about what this approval means – and how we are continuing to take proactive steps to help people upgrade safely and connect with confidence, we invite you to visit our FAQ page. To see our latest products and solutions, please visit NETGEAR product and solutions overview . Thank you for trusting NETGEAR. Sincerely, CJ Prober, NETGEAR CEO” ——————————————————————————— The exact models that have received conditional approval include: Netgear, Inc.'s Nighthawk consumer mesh, mobile and standalone routers (R, RAX, RAXE, RS, MK, MR, M and MH series), Orbi consumer mesh, mobile and standalone routers (RBK, RBE, RBR, RBRE, LBR, LBK and CBK series), cable gateways (CAX series) and cable modems (CM series) Approval only valid from: April 14, 2026 to October 1, 2027",
+      "replies": [],
+      "issues": [
+        "performance_speed"
+      ],
+      "tag": "reddit",
+      "product_model": "MARCH2026",
+      "sentiment": "neutral",
+      "category_confidence": "medium",
+      "scraped_at": "2026-04-21T22:53:07.361506Z"
+    },
+    {
+      "title": "Netgear is the first company to receive conditional approval from the FCC for consumer routers",
+      "url": "https://www.reddit.com/r/HomeNetworking/comments/1sljq0r/netgear_is_the_first_company_to_receive/og74aec",
+      "author": "SensuousChocolate",
+      "date": "2026-04-14T20:07:05+00:00",
+      "views": 0,
+      "likes": 88,
+      "comments": 0,
+      "solved": false,
+      "preview": "So I guess routers don’t need to be made in the US provided you get an exemption from the FCC? How many of them are they gonna give out… The last thing we need is a Netgear monopoly on consumer routers.",
+      "body": "So I guess routers don’t need to be made in the US provided you get an exemption from the FCC? How many of them are they gonna give out… The last thing we need is a Netgear monopoly on consumer routers.",
+      "replies": [],
+      "issues": [
+        "other"
+      ],
+      "tag": "reddit",
+      "product_model": "MARCH2026",
+      "sentiment": "neutral",
+      "category_confidence": "low",
+      "scraped_at": "2026-04-21T22:53:07.361509Z"
+    },
+    {
+      "title": "Netgear is the first company to receive conditional approval from the FCC for consumer routers",
+      "url": "https://www.reddit.com/r/HomeNetworking/comments/1sljq0r/netgear_is_the_first_company_to_receive/og75ltz",
+      "author": "Entire_Teaching1989",
+      "date": "2026-04-14T20:12:51+00:00",
+      "views": 0,
+      "likes": 77,
+      "comments": 0,
+      "solved": false,
+      "preview": "So, Netgear routers all have govt backdoors installed in them. Dont buy Netgear routers.",
+      "body": "So, Netgear routers all have govt backdoors installed in them. Dont buy Netgear routers.",
+      "replies": [],
+      "issues": [
+        "other"
+      ],
+      "tag": "reddit",
+      "product_model": "MARCH2026",
+      "sentiment": "neutral",
+      "category_confidence": "low",
+      "scraped_at": "2026-04-21T22:53:07.361512Z"
+    },
+    {
+      "title": "Netgear is the first company to receive conditional approval from the FCC for consumer routers",
+      "url": "https://www.reddit.com/r/HomeNetworking/comments/1sljq0r/netgear_is_the_first_company_to_receive/og7530u",
+      "author": "Somhlth",
+      "date": "2026-04-14T20:10:33+00:00",
+      "views": 0,
+      "likes": 36,
+      "comments": 0,
+      "solved": false,
+      "preview": "Approval from the FCC. Hmm. That means something quite different in 2026 than it did every single year prior.",
+      "body": "Approval from the FCC. Hmm. That means something quite different in 2026 than it did every single year prior.",
+      "replies": [],
+      "issues": [
+        "software_firmware"
+      ],
+      "tag": "reddit",
+      "product_model": "IN2026",
+      "sentiment": "neutral",
+      "category_confidence": "medium",
+      "scraped_at": "2026-04-21T22:53:07.361515Z"
+    },
+    {
+      "title": "Netgear is the first company to receive conditional approval from the FCC for consumer routers",
+      "url": "https://www.reddit.com/r/HomeNetworking/comments/1sljq0r/netgear_is_the_first_company_to_receive/og8urh8",
+      "author": "goretsky",
+      "date": "2026-04-15T01:26:29+00:00",
+      "views": 0,
+      "likes": 7,
+      "comments": 0,
+      "solved": false,
+      "preview": "Hello, An interesting take on Netgear and the FCC's router ban: https://old.reddit.com/r/pwnhub/comments/1s2thgj/the_fcc_router_ban_following_up_on_a_post_here/ Regards, Aryeh Goretsky",
+      "body": "Hello, An interesting take on Netgear and the FCC's router ban: https://old.reddit.com/r/pwnhub/comments/1s2thgj/the_fcc_router_ban_following_up_on_a_post_here/ Regards, Aryeh Goretsky",
+      "replies": [],
+      "issues": [
+        "other"
+      ],
+      "tag": "reddit",
+      "product_model": "MARCH2026",
+      "sentiment": "neutral",
+      "category_confidence": "low",
+      "scraped_at": "2026-04-21T22:53:07.361517Z"
+    },
+    {
+      "title": "Netgear is the first company to receive conditional approval from the FCC for consumer routers",
+      "url": "https://www.reddit.com/r/HomeNetworking/comments/1sljq0r/netgear_is_the_first_company_to_receive/og74vu5",
+      "author": "AshuraBaron",
+      "date": "2026-04-14T20:09:41+00:00",
+      "views": 0,
+      "likes": 14,
+      "comments": 0,
+      "solved": false,
+      "preview": "For some reason I thought Netgear was a foreign company. I expect TP Link to send their own bribe money and get \"certified\". Has to be the most transparent admin in history.",
+      "body": "For some reason I thought Netgear was a foreign company. I expect TP Link to send their own bribe money and get \"certified\". Has to be the most transparent admin in history.",
+      "replies": [],
+      "issues": [
+        "other"
+      ],
+      "tag": "reddit",
+      "product_model": "MARCH2026",
+      "sentiment": "neutral",
+      "category_confidence": "low",
+      "scraped_at": "2026-04-21T22:53:07.361522Z"
+    },
+    {
+      "title": "Netgear is the first company to receive conditional approval from the FCC for consumer routers",
+      "url": "https://www.reddit.com/r/HomeNetworking/comments/1sljq0r/netgear_is_the_first_company_to_receive/og7jy1n",
+      "author": "Powerful_Froyo8423",
+      "date": "2026-04-14T21:16:47+00:00",
+      "views": 0,
+      "likes": 21,
+      "comments": 0,
+      "solved": false,
+      "preview": "Sadly in 2026 this can only mean 3 things: a) They paid the bribe b) They put backdoors in the firmware c) Both Considering all the surveillance measures they put in place in general, I'd guess c, but I can't imagine this wouldn't be coming out as soon as people get their hands on them.",
+      "body": "Sadly in 2026 this can only mean 3 things: a) They paid the bribe b) They put backdoors in the firmware c) Both Considering all the surveillance measures they put in place in general, I'd guess c, but I can't imagine this wouldn't be coming out as soon as people get their hands on them.",
+      "replies": [],
+      "issues": [
+        "other"
+      ],
+      "tag": "reddit",
+      "product_model": "IN2026",
+      "sentiment": "neutral",
+      "category_confidence": "low",
+      "scraped_at": "2026-04-21T22:53:07.361525Z"
+    }
+  ]
+}

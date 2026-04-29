@@ -1,0 +1,157 @@
+.card {
+  background: #f4f6fa;
+  border: 1px solid #d8dee8;
+  border-radius: 10px;
+  padding: 5px;
+  display: flex;
+  flex-direction: column;
+  overflow: visible;
+  min-height: 0;
+  height: 100%;
+}
+
+.cardTitle {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: #4a6f8f;
+  margin-bottom: 6px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.badge {
+  background: rgba(74, 111, 143, 0.12);
+  color: #4a6f8f;
+  border-radius: 10px;
+  padding: 2px 8px;
+  font-size: 10px;
+  letter-spacing: 0;
+}
+
+/* Aligned with VolumeChart source chips */
+.filterRow {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+  margin: 0 0 6px;
+}
+
+.fchip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #ffffff;
+  border: 1px solid #d8dee8;
+  border-radius: 6px;
+  padding: 5px 11px;
+  min-height: 28px;
+  font-size: 11px;
+  font-weight: 600;
+  font-family: inherit;
+  cursor: pointer;
+  color: #5c6b80;
+  transition: border-color 0.15s, background 0.15s, color 0.15s;
+  user-select: none;
+  text-align: center;
+  line-height: 1.2;
+}
+
+.fchipStack {
+  min-height: 40px;
+  padding: 4px 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.fchipLine {
+  display: block;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  max-width: 7.5em;
+  line-height: 1.15;
+}
+
+.fchipCount {
+  display: block;
+  font-size: 16px;
+  font-weight: 800;
+  color: #1a2332;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+.fchipStack.fchipActive .fchipCount {
+  color: #4a6f8f;
+}
+
+.fchip:hover {
+  border-color: #4a6f8f;
+  color: #1a2332;
+}
+
+.fchipActive {
+  background: rgba(74, 111, 143, 0.12);
+  border-color: #4a6f8f;
+  color: #4a6f8f;
+}
+
+.fchipStack.fchipActive {
+  color: #5c6b80;
+}
+
+.chartArea {
+  flex: 1;
+  min-height: 150px;
+  min-width: 0;
+  width: 100%;
+  max-height: 200px;
+}
+
+.chartEmpty {
+  height: 100%;
+  min-height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  color: #5c6b80;
+}
+
+.tooltip {
+  background: #ffffff;
+  border: 1px solid #d8dee8;
+  border-radius: 6px;
+  padding: 10px 14px;
+  font-size: 12px;
+  color: #1a2332;
+  box-shadow: 0 4px 14px rgba(15, 22, 36, 0.08);
+}
+
+.tooltipLabel {
+  color: #5c6b80;
+  margin-bottom: 6px;
+  font-size: 11px;
+}
+
+.tooltipRow {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 2px;
+}
+
+.tooltipSwatch {
+  width: 8px;
+  height: 8px;
+  border-radius: 2px;
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+.tooltipKey { color: #5c6b80; }
+.tooltipVal { font-weight: 700; color: #1a2332; }

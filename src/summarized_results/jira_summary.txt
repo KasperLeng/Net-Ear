@@ -1,0 +1,641 @@
+====================================================================
+  mAIchael — Jira M6 Ticket Analysis
+  3002 tickets   analyzed 2026-04-22
+====================================================================
+
+SEVERITY BREAKDOWN
+────────────────────────────────────────────────────────────────────
+  Priority                Total    Open  Closed   Stale
+  ────────                ─────    ────  ──────   ─────
+  P0 — Showstopper           33       6      27       6
+  P1 — Blocker              274      30     244      30
+  P2 — Critical             732     122     610     120
+  P3 — Major                937     219     718     219
+  P4 — Minor               1026     102     924     102
+
+STATUS BREAKDOWN PER SEVERITY
+────────────────────────────────────────────────────────────────────
+  P0:
+      27  Closed
+       2  Triage
+       2  Ready To Verify
+       1  For Review
+       1  New
+  P1:
+     244  Closed
+      15  Triage
+       5  New
+       3  Open
+       3  To Be Fixed
+       2  For Review
+       1  Fixed
+       1  Ready To Verify
+  P2:
+     610  Closed
+      50  Triage
+      29  New
+      22  Open
+       7  For Review
+       5  Need Info
+       4  To Be Fixed
+       3  Fixed
+       2  Ready To Verify
+  P3:
+     718  Closed
+      94  New
+      77  Triage
+      19  Open
+      17  For Review
+       4  To Be Fixed
+       3  Fixed
+       3  Need Info
+       2  Ready To Verify
+  P4:
+     924  Closed
+      69  New
+      11  Open
+       9  Triage
+       8  For Review
+       4  Ready To Verify
+       1  To Be Fixed
+
+OPEN TICKETS BY AGE
+────────────────────────────────────────────────────────────────────
+  0–7 days            1  (0%)
+  31–90 days         10  (2%)
+  91–180 days        10  (2%)
+  181–365 days       62  (13%)
+  365+ days         396  (83%)
+
+OPEN TICKETS BY AGE AND PRIORITY
+────────────────────────────────────────────────────────────────────
+  Bucket               P0     P1     P2     P3     P4
+  ───────────────────────────────────────────────────
+  0–7 days              0      0      1      0      0
+  8–30 days             0      0      0      0      0
+  31–90 days            0      0      4      5      1
+  91–180 days           0      0      6      2      2
+  181–365 days          2     14     27     15      4
+  365+ days             4     16     84    197     95
+
+ISSUE CLUSTERS (similar bugs grouped by topic)
+────────────────────────────────────────────────────────────────────
+  Cluster                              Total   Open  Stale   P0-P2
+  ───────                              ─────   ────  ─────   ─────
+  Firmware / FOTA                        845    109    109     221
+  WiFi / hotspot                         780    115    114     284
+  5G / LTE connectivity                  674    104    103     280
+  Boot / reboot / crash                  221     42     42      89
+  Other                                  145     26     26      47
+  Mobile app / UI                        111     36     36      38
+  Ethernet / passthrough                  75     24     24      22
+  APN / SIM / carrier                     74      6      6      32
+  Battery / power                         54     11     11      19
+  VPN / security                           9      4      4       2
+  Stability / disconnection                6      1      1       1
+  IPv6 / networking                        4      1      1       0
+  Cradle / dongle                          3      0      0       3
+  Throughput / speed                       1      0      0       1
+
+TOP OPEN TICKETS PER CLUSTER
+────────────────────────────────────────────────────────────────────
+
+  [Firmware / FOTA]
+    M6-2861      [P0] Ready To Verify  created 2025-03-20  397d ago *STALE*
+                  MH3110-111EUS: JSC MCP with DC2419 failed at T1, issue due t
+    M6-2789      [P0] For Review       created 2024-11-07  530d ago *STALE*
+                  CI build server temporarily can't get write access to /pkg/s
+    M6-2709      [P0] New              created 2024-06-13  677d ago *STALE*
+                  WebUpdater updates failing on a significant percentage of de
+    M6-2989      [P1] Triage           created 2025-08-25  239d ago *STALE*
+                  [MR6110-111AUS] FAILOVER_IPV4_PTARGETS-0 mismatch introduced
+    M6-2982      [P1] Triage           created 2025-08-06  258d ago *STALE*
+                  [WebUI][EU-RED][AUM-1-2] Remove unnecessary Guest access to 
+    M6-2979      [P1] Open             created 2025-07-24  270d ago *STALE*
+                  Fail to get future update in offload mode with ipv6
+    M6-2972      [P1] Triage           created 2025-07-16  279d ago *STALE*
+                  Please update these IMEIs with the latest FW 12.01.71.00 onc
+    M6-2966      [P1] Triage           created 2025-06-30  295d ago *STALE*
+                  FW support for updated login throttling through UI
+    M6-2965      [P1] Triage           created 2025-06-30  295d ago *STALE*
+                  [EU-RED] SUM2 Force HTTPS download from acupdatesdl download
+    M6-2953      [P1] Triage           created 2025-06-12  313d ago *STALE*
+                  Create new PRI packages from NTGX65_12.01.68.00 for the SKUs
+
+  [WiFi / hotspot]
+    M6-2774      [P1] For Review       created 2024-10-11  556d ago *STALE*
+                  MHS SSID configurations not pushing to MHS
+    M6-2734      [P1] Ready To Verify  created 2024-09-10  588d ago *STALE*
+                  [HDATA] Fix the Hide WiFi from home screen feature to work p
+    M6-3022      [P2] Triage           created 2026-01-27  83d ago *STALE*
+                  WiFi Offload - unable to join network that includes an apost
+    M6-3014      [P2] Triage           created 2025-11-18  154d ago *STALE*
+                  Clients' internet connection dropped during Stability++
+    M6-3013      [P2] Triage           created 2025-11-14  158d ago *STALE*
+                  Wifi Client lost internet connection at medium interval 
+    M6-3012      [P2] Triage           created 2025-11-12  160d ago *STALE*
+                  Unable to edit the SSID on MH3150
+    M6-3003      [P2] Triage           created 2025-10-07  196d ago *STALE*
+                  All devices connected via Wi-Fi to M3 lose Internet connecti
+    M6-2998      [P2] Triage           created 2025-09-18  215d ago *STALE*
+                  5 GHz network is not visible to client devices, when dual ba
+    M6-2988      [P2] For Review       created 2025-08-25  239d ago *STALE*
+                  [MR6220G-111NAS/MR6400-111EUS] WLAN_TX_POWER does not persis
+    M6-2976      [P2] Fixed            created 2025-07-21  274d ago *STALE*
+                  Power menu can not be brought up if interrupted by alerts
+
+  [5G / LTE connectivity]
+    M6-3001      [P0] Triage           created 2025-10-01  202d ago *STALE*
+                  [EU-RED][AUM-5-2] Non-factory default passwords set by the u
+    M6-2948      [P1] Triage           created 2025-06-11  314d ago *STALE*
+                  Login prompt displays "SIM PIN Locked" and "SIM Blocked"
+    M6-2934      [P1] Triage           created 2025-05-23  333d ago *STALE*
+                  [MR6110][Insight] PRI Password gives Invalid Login error ins
+    M6-2917      [P1] To Be Fixed      created 2025-05-12  344d ago *STALE*
+                  failover backhaul wan change to LTE but very slow
+    M6-2875      [P1] To Be Fixed      created 2025-04-04  381d ago *STALE*
+                  CLONE - M3/M6 Unusual boot up sequence shown on screen of MH
+    M6-2778      [P1] Triage           created 2024-10-17  551d ago *STALE*
+                  Insight Filter Type and Block Domains under Managed Restrict
+    M6-2693      [P1] New              created 2024-04-15  736d ago *STALE*
+                  L1Kchainroot SSL certificate is expiring 9/22/2024
+    M6-1748      [P1] New              created 2023-03-02  1146d ago *STALE*
+                  Integrate Ethernet dongle driver and NBO support for PD char
+    M6-1747      [P1] New              created 2023-03-02  1146d ago *STALE*
+                  NBO support with PD and QC4 chargers through Ethernet Adapte
+    M6-3047      [P2] Triage           created 2026-04-14  7d ago
+                  VPN connection drop and device overheating
+
+  [Boot / reboot / crash]
+    M6-2981      [P0] Triage           created 2025-08-05  259d ago *STALE*
+                  [EU-RED][SCM] Remove nonsecure TLS cipher suites and adopt b
+    M6-2985      [P1] For Review       created 2025-08-11  253d ago *STALE*
+                  [CradleDongle] Enabling IPT causes "dx failover.enabled" to 
+    M6-2692      [P1] Triage           created 2024-04-12  739d ago *STALE*
+                  Modem crash when booting up having Belkin USB-C-to-Ethernet 
+    M6-3002      [P2] Need Info        created 2025-10-03  199d ago *STALE*
+                  M6 fails to obtain information for gps coordinates
+    M6-2896      [P2] Triage           created 2025-04-17  369d ago *STALE*
+                  [CradleDongle] Crash: TZ -  - 0x00000005   (AOP_RPM_ERR_FATA
+    M6-2864      [P2] Triage           created 2025-03-21  395d ago *STALE*
+                  [M3] Misaligned texts in Factory reset In Progress bootloade
+    M6-2851      [P2] Open             created 2025-03-12  405d ago *STALE*
+                  Move device passwords and PINs to secure storage
+    M6-2833      [P2] Triage           created 2025-01-29  447d ago *STALE*
+                  [M3-EU] SMS Full alert pops up when SMS storage may not be f
+    M6-2714      [P2] New              created 2024-06-19  670d ago *STALE*
+                  M6 got stuck in searching mode for over 10 minutes after ent
+    M6-2633      [P2] New              created 2024-01-08  834d ago *STALE*
+                  [Email Capture] Change PRI to use MHS User-Agent after OneCl
+
+  [Other]
+    M6-2842      [P0] Ready To Verify  created 2025-02-18  427d ago *STALE*
+                  [M3][M3-111EUS][MH3110-111EUS] disable roaming by default in
+    M6-3042      [P2] Triage           created 2026-02-23  57d ago *STALE*
+                  [M6/M3] swiabort with "erAbort at lxtask.c LINE: 1270, DATA:
+    M6-2999      [P2] Triage           created 2025-10-01  202d ago *STALE*
+                  [EU-RED] adb find Keyword 'PRIVATE KEY' in specific filename
+    M6-2911      [P2] Triage           created 2025-05-07  349d ago *STALE*
+                  create a MR6520GSA-111PAS FW, using Novotech special PRI .99
+    M6-2854      [P2] Open             created 2025-03-12  405d ago *STALE*
+                  DOS Protection
+    M6-2742      [P2] New              created 2024-09-23  574d ago *STALE*
+                  M3 UX for BETA kick off
+    M6-2711      [P2] New              created 2024-06-17  672d ago *STALE*
+                  country code shown as "000" in Tableau
+    M6-2702      [P2] For Review       created 2024-06-05  685d ago *STALE*
+                  M3 FW package 
+    M6-2584      [P2] New              created 2023-10-26  908d ago *STALE*
+                  Rakuten - IOT EPIC
+    M6-2820      [P3] For Review       created 2024-12-16  491d ago *STALE*
+                  Integrate 20241204_M6_LE12_PostCS8_V1.22
+
+  [Mobile app / UI]
+    M6-2943      [P1] Triage           created 2025-06-06  318d ago *STALE*
+                  Error sending RA data for MR6500-1TLAUS SKU
+    M6-2935      [P1] Open             created 2025-05-26  330d ago *STALE*
+                  The MR6110-111AUS screen requires a 12-digit password, but t
+    M6-2762      [P1] Triage           created 2024-10-02  566d ago *STALE*
+                  AT&T Mandatory CR up to August 2024 for M6
+    M6-2661      [P1] New              created 2024-02-04  806d ago *STALE*
+                  Add support for Singapore CLS Level1 security compliance req
+    M6-3015      [P2] Triage           created 2025-11-25  146d ago *STALE*
+                  Remove Opt in/Opt out related screens and pages from LCD and
+    M6-3000      [P2] Triage           created 2025-10-01  202d ago *STALE*
+                  Https support on Web Interface
+    M6-2983      [P2] Triage           created 2025-08-06  258d ago *STALE*
+                  [WebUI][EU-RED] Remove Introspection.html page for productio
+    M6-2912      [P2] Triage           created 2025-05-07  349d ago *STALE*
+                  M6-EU, APS, NAS - SA enable/disable options
+    M6-2719      [P2] Open             created 2024-08-02  627d ago *STALE*
+                  MHS RA requirements - Phase 5 
+    M6-2716      [P2] New              created 2024-07-03  657d ago *STALE*
+                  Web UI for M3 
+
+  [Ethernet / passthrough]
+    M6-2883      [P2] Triage           created 2025-04-15  370d ago *STALE*
+                  [CradleDongle] LAN still active when device is in Standby mo
+    M6-2880      [P2] Triage           created 2025-04-11  375d ago *STALE*
+                  Detection of ethernet offload connection is slow
+    M6-2731      [P2] New              created 2024-08-22  607d ago *STALE*
+                  Dongle Auto-Detection with Failover Feature
+    M6-2677      [P2] Triage           created 2024-03-12  770d ago *STALE*
+                  CLONE - Rule for blocking local IP from accessing WWAN inter
+    M6-3038      [P3] Triage           created 2026-02-02  77d ago *STALE*
+                  CLONE - [ATT] [Insight] [WEB] Missing LCD Pin lock control f
+    M6-2904      [P3] Triage           created 2025-04-24  362d ago *STALE*
+                  [CradleDongle] M3 with Dongle ethernet DMZ enabled, DL TCP T
+    M6-2903      [P3] Triage           created 2025-04-24  362d ago *STALE*
+                  [CradleDongle] M3 with Dongle ethernet port port forwarding 
+    M6-2902      [P3] Triage           created 2025-04-24  362d ago *STALE*
+                  [CradleDongle] M3 with Dongle  ethernet port IPT TCP through
+    M6-2859      [P3] Triage           created 2025-03-18  398d ago *STALE*
+                  Public ip address assigned by carrier does not appear in ipc
+    M6-2848      [P3] New              created 2025-03-03  414d ago *STALE*
+                  [M6] Incorrect IP address assigned when using the dongle wit
+
+  [APN / SIM / carrier]
+    M6-3041      [P2] Ready To Verify  created 2026-02-13  66d ago *STALE*
+                  Bump SVN to 20 for M6 ATT MR
+    M6-2567      [P2] New              created 2023-10-19  915d ago *STALE*
+                   APN verification to include a data connectivity test
+    M6-991       [P2] For Review       created 2022-09-21  1308d ago *STALE*
+                  Fix new roaming logic to support retail SIM
+    M6-2621      [P3] Ready To Verify  created 2023-12-07  866d ago *STALE*
+                  [Telstra][Data Usage] Timezone is parsed incorrectly for bil
+    M6-2589      [P3] For Review       created 2023-11-01  901d ago *STALE*
+                  UP Agent phase 3
+    M6-2084      [P4] New              created 2023-04-24  1092d ago *STALE*
+                  Check restricted apn list during auto apn selection from dat
+
+  [Battery / power]
+    M6-2625      [P2] For Review       created 2024-01-02  840d ago *STALE*
+                  RA thermal data
+    M6-2895      [P3] Triage           created 2025-04-17  369d ago *STALE*
+                  [CradleDongle] Battery low alert not showing when dongle no 
+    M6-2831      [P3] Open             created 2025-01-23  452d ago *STALE*
+                  M3 Increase PD VBUS from 5V to 7V
+    M6-2728      [P3] New              created 2024-08-07  622d ago *STALE*
+                  RA missing amount/percentage of devices exceeding thermal th
+    M6-2679      [P3] Triage           created 2024-03-14  768d ago *STALE*
+                  RA, ThermalDuration value is reduced upon entering/leaving o
+    M6-2639      [P3] New              created 2024-01-09  833d ago *STALE*
+                  Battery UX improvements
+    M6-2094      [P3] New              created 2023-04-26  1091d ago *STALE*
+                  Charging current periodically and momentary drop down to 300
+    M6-2039      [P3] Triage           created 2023-04-17  1100d ago *STALE*
+                  BatChgState is toggling between 0 and 1
+    M6-2038      [P3] Fixed            created 2023-04-17  1100d ago *STALE*
+                  DX battery has two temperature state parameters which could 
+    M6-1881      [P3] New              created 2023-03-31  1117d ago *STALE*
+                  [STC] [M6] customers complaining that Battery drain so fast 
+
+  [VPN / security]
+    M6-2732      [P2] New              created 2024-09-05  593d ago *STALE*
+                  M3 Disable UART/debug ports in MH3150
+    M6-205       [P3] New              created 2022-01-31  1541d ago *STALE*
+                  Security Centrifuge: Multiple expired certificates 
+    M6-203       [P3] Triage           created 2022-01-31  1541d ago *STALE*
+                  Security Centrifuge: 3 Private Keys found
+    M6-2765      [P4] For Review       created 2024-10-04  563d ago *STALE*
+                  Disable UART terminal
+
+  [Stability / disconnection]
+    M6-2723      [P4] New              created 2024-08-07  622d ago *STALE*
+                  RA missing disconnect history
+
+  [IPv6 / networking]
+    M6-2565      [P3] Triage           created 2023-10-17  916d ago *STALE*
+                  AT&T found issue during nationwide WEA test
+
+STALE OPEN TICKETS (no update in 30+ days, worst 50)
+────────────────────────────────────────────────────────────────────
+  Key           P  Status            Created     Days Open  Days Stale
+  ───           ─  ──────            ───────     ─────────  ──────────
+  M6-1474      P4  New               2022-12-29       1208        1208
+                   Scheduler -  ping fails after adding and removing multiple rul
+  M6-1509      P4  New               2023-01-17       1189        1189
+                   Add user or device initiated update of SSL certificate stores
+  M6-1546      P4  New               2023-02-01       1175        1175
+                   Improve NV backup at factory
+  M6-1547      P4  New               2023-02-01       1174        1174
+                   Redundant code in lcdbl
+  M6-1772      P4  New               2023-03-03       1144        1144
+                   Adding back up FOTA mechanism
+  M6-1825      P4  New               2023-03-14       1133        1133
+                   [Verizon] Add support for AT+VZWAPNE
+  M6-1831      P3  New               2023-03-16       1132        1132
+                   [M5] [M6] option to enable ping responses on wwan interface
+  M6-2039      P3  Triage            2023-04-17       1100        1100
+                   BatChgState is toggling between 0 and 1
+  M6-1891      P3  New               2023-04-05       1112        1100
+                   summary of UI and translation issue from MR6150-100EUS BETA te
+  M6-1864      P4  New               2023-03-23       1125        1100
+                   Traveler - [IR-087] UI got frozen after reboot for couple of s
+  M6-1722      P3  Triage            2023-02-28       1147        1100
+                   Traveler - [IR-016] Typing too quickly on TouchUI drops input
+  M6-2060      P4  New               2023-04-19       1098        1098
+                   Remove date & time info from LCD Display of MR6110-111EUS
+  M6-2084      P4  New               2023-04-24       1092        1092
+                   Check restricted apn list during auto apn selection from datab
+  M6-2098      P4  New               2023-04-26       1091        1091
+                   SMS error code for model.json
+  M6-2094      P3  New               2023-04-26       1091        1091
+                   Charging current periodically and momentary drop down to 300mA
+  M6-2108      P4  New               2023-04-28       1089        1089
+                   MR6110-111EUS, enable SCS 15KHz for n38 @ 20 MHz for O2UK
+  M6-1608      P3  New               2023-02-09       1167        1086
+                   TP-Link TX401 10bE NIC loses data link with M6 in 1Gbps mode
+  M6-2050      P3  New               2023-04-17       1099        1079
+                   JEITA zone 3 to 4 transition threshold is not consistently mea
+  M6-1605      P3  Triage            2023-02-09       1167        1077
+                   6GHz link speed drop 
+  M6-2129      P3  New               2023-05-05       1082        1075
+                   Custom profile is not saved correctly when active
+  M6-1974      P3  New               2023-04-07       1110        1071
+                   Ripple - [IR-073] Wrong or not right data consumption indicati
+  M6-2187      P3  New               2023-05-26       1061        1061
+                   showing roaming 4G LTE on AT&T network
+  M6-2193      P2  New               2023-05-29       1057        1055
+                   ensure DFS channel are not selected as part of ACS algo 
+  M6-2207      P4  New               2023-06-06       1050        1050
+                   Using external antenna can cause antenna connectors broken fro
+  M6-2299      P4  New               2023-06-26       1029        1029
+                   GaugeMaintenance will override reduceStress algorithm
+  M6-2395      P3  New               2023-07-18       1007        1006
+                   Aspire - [IR-094] Dropout from WIFI network.
+  M6-2234      P4  New               2023-06-16       1040        1006
+                   Missing Notification for wwan.connection
+  M6-2038      P3  Fixed             2023-04-17       1100        1006
+                   DX battery has two temperature state parameters which could be
+  M6-2068      P3  New               2023-04-20       1097        1005
+                   Ripple - [IR-133] Missing Wifi+Cellular configuration on LCD
+  M6-2184      P3  New               2023-05-25       1062        1001
+                   Request to when possible add Dannish language support in LCD a
+  M6-1863      P4  New               2023-03-23       1125        1000
+                   Ethernet connection sometimes negotiate at 100Mbps when using 
+  M6-1846      P4  New               2023-03-21       1127        1000
+                   Str: erAbort at lxtask.c LINE: 1030, DATA: 3c, lxsendeventipru
+  M6-2434      P3  For Review        2023-07-26       1000         999
+                   Create package for MR6400-111EUS cloning MR6450 last  firmware
+  M6-2100      P4  New               2023-04-26       1090         998
+                   Traveler - [IR-102] Battery not charging correctly
+  M6-2040      P3  Triage            2023-04-17       1100         998
+                   In Zone 3, battery discharge does not stop at 4V, continues to
+  M6-1997      P3  Triage            2023-04-11       1106         998
+                   Incorrect battery precharge timer.  It should be 48 minutes, b
+  M6-1682      P4  New               2023-02-23       1153         998
+                   Battery current fluctuates between charging/discharging/not-ch
+  M6-2456      P3  New               2023-08-01        994         994
+                   Remove the restart when device is powered up with no battery w
+  M6-2450      P3  New               2023-08-01        994         994
+                   MR6500-100APS Product suggestions
+  M6-2393      P3  Triage            2023-07-18       1008         994
+                   MR6450-100EUS Crash after WU to 12.01.31.00 (MODEM - sdr735v2_
+  M6-2271      P3  Triage            2023-06-22       1034         993
+                   Device crashed with ":1 EX:kernel:0x1:ps:0xcf:PC=0xbfe0e430:LR
+  M6-2202      P4  New               2023-06-03       1053         993
+                   Traveler - [IR-123] Orange triangle warning on Lock Screen
+  M6-1517      P3  Triage            2023-01-19       1187         993
+                   [ATT] [FOTA] Critical priority download does not automatically
+  M6-1999      P3  New               2023-04-11       1106         992
+                   Ripple - [IR-093] Mobile App - Difficult menu for the android 
+  M6-1799      P3  New               2023-03-09       1139         992
+                   Ooredoo: UECAP CA/ENDC Missing Combos
+  M6-2185      P3  New               2023-05-25       1062         990
+                   customer reported data disconnection issue once every hour
+  M6-2466      P2  For Review        2023-08-09        986         986
+                   [MR6400-111EUS] Enable SA and have an option in the RAT select
+  M6-2463      P3  Triage            2023-08-08        987         985
+                   Ethernet Crashes with Aquantia 10G adapter
+  M6-1776      P3  New               2023-03-04       1144         983
+                   Traveler - [IR-052] LCD turns off while reading sms and touchi
+  M6-2468      P3  Triage            2023-08-09        986         979
+                   AutoAPN fail for enhancedphone APN due to roaming
+
+OLDEST OPEN TICKETS (top 25 by creation date)
+────────────────────────────────────────────────────────────────────
+  Key           P  Created     Days Open  Summary
+  ───           ─  ───────     ─────────  ───────
+  M6-142       P3  2021-12-21       1582  Create DX group Wlan.WlanAdv
+  M6-205       P3  2022-01-31       1541  Security Centrifuge: Multiple expired certificat
+  M6-203       P3  2022-01-31       1541  Security Centrifuge: 3 Private Keys found
+  M6-263       P3  2022-02-14       1526  Power Manager FW changes (part 2), adding suppor
+  M6-271       P3  2022-02-15       1525  Telstra Issue #30345: [NITZ] Device fails to upd
+  M6-301       P3  2022-02-23       1517  Directories do not have correct permissions
+  M6-316       P4  2022-02-25       1516  Add SA band control for FirstNet
+  M6-323       P4  2022-02-25       1515  Not directed to WebUI outside of schedule rule 
+  M6-370       P4  2022-03-04       1508  USB interface still have internet access after s
+  M6-381       P4  2022-03-07       1506  Sync with xdm server to clear fail/successful FO
+  M6-379       P4  2022-03-07       1506  Disallow FOTA Check for Update if device is send
+  M6-428       P4  2022-03-17       1496  LCD and Web UI needs to be updated to show "chec
+  M6-429       P4  2022-03-17       1495  FOTA package install from device-initiated FOTA 
+  M6-440       P3  2022-03-21       1492  After 48 hours in stability test, battery chargi
+  M6-446       P4  2022-03-22       1490  Unable to ping IPv6 when the DUT is using ETH of
+  M6-452       P3  2022-03-23       1489  Power Manager - tracking ATT tester request to p
+  M6-482       P4  2022-03-29       1483  Additional selinux policies (Mar 29)
+  M6-537       P4  2022-04-12       1469  DX wwan.bandregioncurrent is incorrect when usin
+  M6-562       P4  2022-04-21       1460  Add IPv6 support to Telstra data usage queries t
+  M6-570       P4  2022-04-26       1455  On IPV6 PDP or IPV4V6 PDP cannot access webui us
+  M6-618       P3  2022-05-26       1426  Swiapp crash during Anritsu LTE CA combo testing
+  M6-624       P3  2022-05-27       1425  Swiapp crash during repetitive scheduler overnig
+  M6-648       P3  2022-06-02       1418  When device is on IPv6 only and connected to wif
+  M6-657       P3  2022-06-07       1414  Device does not restart after restoring backup f
+  M6-672       P3  2022-06-13       1408  Device can't go into Standby Mode with Ethernet 
+
+LARGEST DUPLICATE GROUPS (top 15)
+────────────────────────────────────────────────────────────────────
+
+  Group 1 — 15 tickets (0 open)
+    M6-2215      [P4] Closed        
+                  Aspire - [IR-001] M6 Pro continually reboots, connects to 5G
+    M6-2216      [P4] Closed        
+                  Aspire - [IR-002] Update on issue already submitted
+    M6-2217      [P4] Closed        
+                  Aspire - [IR-003] Boot loop with Sim card inserted
+    M6-2218      [P4] Closed        
+                  Aspire - [IR-004] Device has firmware 12.01.23.00 PRI 00.06 
+    M6-2219      [P4] Closed        
+                  Aspire - [IR-005] PRI Version 00.06 - Wont Boot - Boot Loop
+    M6-2221      [P4] Closed        
+                  Aspire - [IR-007] Random - "Wifi Resetting" Message & UI Loc
+    M6-2222      [P4] Closed        
+                  Aspire - [IR-008] Random - Power Off & Boot Loop
+    M6-2223      [P4] Closed        
+                  Aspire - [IR-009] Unit required reset
+    M6-2224      [P4] Closed        
+                  Aspire - [IR-010] Unable to boot
+    M6-2225      [P4] Closed        
+                  Aspire - [IR-011] M6 keeps power cycling after NETGEAR and 5
+    M6-2228      [P4] Closed        
+                  Aspire - [IR-014] Multiple Unexpected Reboots
+    M6-2232      [P2] Closed        
+                  Aspire - [IR-017] Boot loop (5G <-> NETGEAR)
+    M6-2257      [P2] Closed        
+                  Aspire - [IR-034] PRI firmware incorrect to begin testing
+    M6-2262      [P2] Closed        
+                  Aspire - [IR-038] after pressing Power and holding for 2 sec
+    M6-2266      [P2] Closed        
+                  Aspire - [IR-042] Wrong PRI
+
+  Group 2 — 7 tickets (2 open)
+    M6-1120      [P2] Closed        
+                  SliderII - [IR-084] Ethernet to mobile data failover not wor
+    M6-1124      [P2] To Be Fixed    [OPEN]
+                  SliderII - [IR-087] Wifi to mobile data failover not working
+    M6-1372      [P2] New            [OPEN]
+                  Failover support using offloading feature
+    M6-1444      [P2] Closed        
+                  Critical fixes for failover on M6
+    M6-1661      [P4] Closed        
+                  SliderII - [IR-280] Offload wifi/eth doesn't fall back to LT
+    M6-1782      [P3] Closed        
+                  Traveler - [IR-057] Ethernet Failover to 5G did not work
+    M6-2341      [P2] Closed        
+                  Aspire - [IR-080] Failover to 5G when offloading not functio
+
+  Group 3 — 6 tickets (0 open)
+    M6-1333      [P3] Closed        
+                  SliderII - [IR-240] M6 high temperature
+    M6-1538      [P2] Closed        
+                  [Telstra][MR6500] Device Disconnects showing APN needs to be
+    M6-1667      [P2] Closed        
+                  Stingray - [IR-056] The modem shows searching for a connecti
+    M6-1824      [P1] Closed        
+                  [M6] [Zain]  M6  device goes searching and need reboot to re
+    M6-2365      [P3] Closed        
+                  Traveler - [IR-135] Hot-Connection Drop
+    M6-2497      [P1] Closed        
+                  APN error 1028 / 512 due to overheating ( QTI# 6780496)
+
+  Group 4 — 5 tickets (0 open)
+    M6-2201      [P3] Closed        
+                  While DUT attached to LTE+n258 or SA [n78+n258] Telstra envi
+    M6-2260      [P2] Closed        
+                  Aspire - [IR-037] Unable to connect to 5G
+    M6-2267      [P3] Closed        
+                  Aspire - [IR-043] 5G Registration
+    M6-2279      [P2] Closed        
+                  Aspire - [IR-048] M6 Pro doesn't connect to 5G in areas with
+    M6-2281      [P2] Closed        
+                  Aspire - [IR-050] The device is unable to connect to a 5G ne
+
+  Group 5 — 5 tickets (0 open)
+    M6-2030      [P2] Closed        
+                  Ripple - [IR-110] device too hot
+    M6-2033      [P2] Closed        
+                  Ripple - [IR-113] Significant heat : top unit at screen leve
+    M6-2044      [P2] Closed        
+                  Ripple - [IR-121] Device hot and for a while did not was abl
+    M6-2090      [P3] Closed        
+                  Ripple - [IR-143] M6 gets hot in Backbag
+    M6-2103      [P3] Closed        
+                  Ripple - [IR-144] Overheating Battery Performance Mode (Lan+
+
+  Group 6 — 5 tickets (0 open)
+    M6-2018      [P4] Closed        
+                  Ripple - [IR-104] Missing number in information text
+    M6-2034      [P3] Closed        
+                  Ripple - [IR-114] Poor translation or use of Swedish languag
+    M6-2042      [P4] Closed        
+                  Ripple - [IR-119] Translation error
+    M6-2078      [P4] Closed        
+                  Ripple - [IR-137] FRENCH: English text in Data
+    M6-2088      [P3] Closed        
+                  Ripple - [IR-142] FRENCH / De liaison ??
+
+  Group 7 — 5 tickets (0 open)
+    M6-1937      [P4] Closed        
+                  Ripple - [IR-044] Intermittent reboot 
+    M6-1987      [P2] Closed        
+                  Ripple - [IR-084] GCC crash reported by 2 users 
+    M6-1989      [P4] Closed        
+                  Ripple - [IR-086] Reboot and overheat after a day on the way
+    M6-2067      [P4] Closed        
+                  Ripple - [IR-132] Unexpected reboot
+    M6-717       [P3] Closed        
+                  GCC Reset Status 0x03
+
+  Group 8 — 5 tickets (0 open)
+    M6-1521      [P1] Closed        
+                  Wi-Fi 6Ghz SSID not seen on Samsung Phone
+    M6-1666      [P1] Closed        
+                  Stingray - [IR-055], WiFi 6E connection failure with certain
+    M6-1689      [P4] Closed        
+                  [Telstra][MR6500] WiFi6e not picked up by some WiFi6e client
+    M6-1704      [P1] Closed        
+                  [Telstra][MR6500] WiFi6e SSID not picked up at all by Apple 
+    M6-1866      [P2] Closed        
+                  Macbook Pro M2 Pro cannot find M6's 6Ghz Wi-Fi network
+
+  Group 9 — 4 tickets (1 open)
+    M6-2370      [P2] Closed        
+                  disconnections issue occasionally during Verizon SIM activat
+    M6-2413      [P3] Closed        
+                  StingrayII - [IR-005] Disconnected 
+    M6-2443      [P2] Closed        
+                  StingrayII - [IR-009] Network unstable and page not loading
+    M6-2677      [P2] Triage         [OPEN]
+                  CLONE - Rule for blocking local IP from accessing WWAN inter
+
+  Group 10 — 4 tickets (0 open)
+    M6-2405      [P1] Closed        
+                  Wi-Fi clients disconnected after 7 days (unable to reconnect
+    M6-2446      [P2] Closed        
+                  SIGSEGV crash when receiving class 0 sms
+    M6-2448      [P1] Closed        
+                  Client devices unable to connect to MR6500 WiFi after multi 
+    M6-2496      [P1] Closed        
+                  Client is being disconnected from 5G and or 2G WiFi and not 
+
+  Group 11 — 4 tickets (0 open)
+    M6-1713      [P3] Closed        
+                  Traveler - [IR-007] Android App not compatible with newer An
+    M6-2230      [P3] Closed        
+                  Aspire - [IR-015] Unable to download Netgear Mobile app to A
+    M6-2256      [P3] Closed        
+                  Aspire - [IR-033] mobile app is not installable on galaxy ul
+    M6-2400      [P3] Closed        
+                  Aspire - [IR-099] android app needs to be updated to support
+
+  Group 12 — 4 tickets (0 open)
+    M6-2007      [P2] Closed        
+                  Ripple - [IR-098] Battery is fast empty
+    M6-2009      [P3] Closed        
+                  Ripple - [IR-100] Battery loads extremely slow
+    M6-2029      [P2] Closed        
+                  Ripple - [IR-109] Charging is very slow - only about 40% dur
+    M6-2031      [P4] Closed        
+                  Ripple - [IR-111] Charge really slow or bogus
+
+  Group 13 — 4 tickets (0 open)
+    M6-1899      [P4] Closed        
+                  Ripple - [IR-006] French language selected but QWERTY keyboa
+    M6-1917      [P4] Closed        
+                  Ripple - [IR-024] Keyboard is still in qwerty during setup e
+    M6-1934      [P4] Closed        
+                  Ripple - [IR-041] On screen keyboard does not use German QWE
+    M6-1988      [P4] Closed        
+                  Ripple - [IR-085] QWERTY keyboard for french setup: need AZE
+
+  Group 14 — 4 tickets (0 open)
+    M6-817       [P2] Closed        
+                  Slider - [IR-015] unable to get power off menu
+    M6-917       [P2] Closed        
+                  Slider - [IR-092] Top Button Will Not Power Off Device
+    M6-935       [P4] Closed        
+                  Slider - [IR-102] power button works intermittently to resta
+    M6-945       [P4] Closed        
+                  Slider - [IR-109] Restart Menu Wouldn't Load
+
+  Group 15 — 4 tickets (0 open)
+    M6-120       [P1] Closed        
+                  Unit crash while using WiFi during battery life test (Str: s
+    M6-20        [P1] Closed        
+                  Device crashes with repeatedly rebooting (Str: sys_m_smsm_mp
+    M6-87        [P1] Closed        
+                  WLAN_HSP Crash - Kernel panic - not syncing: subsys-restart:
+    M6-97        [P2] Closed        
+                  Wlan crashed during downloading big size file (WLAN_HSP Cras
+
+====================================================================

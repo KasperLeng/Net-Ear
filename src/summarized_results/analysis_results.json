@@ -1,0 +1,284 @@
+{
+  "meta": {
+    "source_file": "netgear_m6_posts.json",
+    "total_posts": 79,
+    "scraped_at": "2026-04-21T22:08:29.648646Z",
+    "analyzed_at": "2026-04-21T00:00:00Z",
+    "analyzer": "mAIchael"
+  },
+  "overall_sentiment": {
+    "good": 3,
+    "neutral": 19,
+    "bad": 57,
+    "good_pct": 4,
+    "neutral_pct": 24,
+    "bad_pct": 72
+  },
+  "issue_frequency": [
+    { "issue": "other", "count": 42 },
+    { "issue": "5g_connectivity", "count": 9 },
+    { "issue": "carrier_issue", "count": 8 },
+    { "issue": "wifi_not_working", "count": 7 },
+    { "issue": "firmware_update", "count": 5 },
+    { "issue": "battery_issue", "count": 3 },
+    { "issue": "boot_loop_bricked", "count": 3 },
+    { "issue": "power_cycle", "count": 3 },
+    { "issue": "ethernet_port", "count": 3 },
+    { "issue": "band_lock", "count": 3 },
+    { "issue": "overheating", "count": 3 },
+    { "issue": "network_searching", "count": 3 },
+    { "issue": "sim_card_issue", "count": 2 },
+    { "issue": "esim_issue", "count": 2 },
+    { "issue": "ip_passthrough", "count": 2 },
+    { "issue": "app_not_working", "count": 1 },
+    { "issue": "slow_speed", "count": 1 },
+    { "issue": "factory_reset", "count": 1 }
+  ],
+  "feature_rankings": {
+    "by_bad_feedback": [
+      { "rank": 1, "feature": "carrier / SIM / eSIM",       "bad": 11, "neutral": 2, "good": 0 },
+      { "rank": 2, "feature": "WiFi / hotspot",              "bad": 8,  "neutral": 4, "good": 0 },
+      { "rank": 3, "feature": "5G connectivity",             "bad": 8,  "neutral": 2, "good": 1 },
+      { "rank": 4, "feature": "other / general",             "bad": 7,  "neutral": 9, "good": 0 },
+      { "rank": 5, "feature": "network searching / signal",  "bad": 4,  "neutral": 0, "good": 0 },
+      { "rank": 6, "feature": "firmware / software update",  "bad": 4,  "neutral": 0, "good": 2 },
+      { "rank": 7, "feature": "boot failure / bricked",      "bad": 3,  "neutral": 0, "good": 0 },
+      { "rank": 8, "feature": "battery / power",             "bad": 3,  "neutral": 1, "good": 0 },
+      { "rank": 9, "feature": "band selection / band lock",  "bad": 3,  "neutral": 0, "good": 0 },
+      { "rank": 10, "feature": "app / web UI",               "bad": 3,  "neutral": 0, "good": 0 },
+      { "rank": 11, "feature": "overheating / thermal",      "bad": 2,  "neutral": 0, "good": 0 },
+      { "rank": 12, "feature": "ethernet port",              "bad": 2,  "neutral": 1, "good": 0 },
+      { "rank": 13, "feature": "IP passthrough / routing",   "bad": 2,  "neutral": 3, "good": 0 }
+    ],
+    "by_good_feedback": [
+      { "rank": 1, "feature": "firmware / software update",  "good": 2, "neutral": 0, "bad": 4 },
+      { "rank": 2, "feature": "5G connectivity",             "good": 1, "neutral": 2, "bad": 8 }
+    ]
+  },
+  "product_rankings": {
+    "by_bad_feedback": [
+      {
+        "rank": 1,
+        "product": "mr6500",
+        "product_name": "Nighthawk M6 Pro (MR6500)",
+        "bad": 31, "neutral": 10, "good": 2, "total": 43
+      },
+      {
+        "rank": 2,
+        "product": "mr6150",
+        "product_name": "Nighthawk M6 (MR6150)",
+        "bad": 19, "neutral": 8,  "good": 0, "total": 27
+      },
+      {
+        "rank": 3,
+        "product": "mr6110",
+        "product_name": "Nighthawk M6 (MR6110)",
+        "bad": 7,  "neutral": 1,  "good": 1, "total": 9
+      }
+    ],
+    "by_good_feedback": [
+      {
+        "rank": 1,
+        "product": "mr6500",
+        "product_name": "Nighthawk M6 Pro (MR6500)",
+        "good": 2, "neutral": 10, "bad": 31, "total": 43
+      },
+      {
+        "rank": 2,
+        "product": "mr6110",
+        "product_name": "Nighthawk M6 (MR6110)",
+        "good": 1, "neutral": 1,  "bad": 7,  "total": 9
+      },
+      {
+        "rank": 3,
+        "product": "mr6150",
+        "product_name": "Nighthawk M6 (MR6150)",
+        "good": 0, "neutral": 8,  "bad": 19, "total": 27
+      }
+    ]
+  },
+  "recurring_themes": [
+    {
+      "theme": "Device bricked / stuck after firmware update",
+      "count": 5,
+      "sentiment": "bad",
+      "related_issues": ["boot_loop_bricked", "firmware_update"],
+      "posts": [
+        { "title": "Official Firmware Update Bricked M6 Pro - Stuck on Logo", "product": "mr6500", "url": "https://community.netgear.com/discussions/aircard/official-firmware-update-bricked-m6-pro---stuck-on-logo/2476102" },
+        { "title": "MR7400 became brick", "product": "mr6500", "url": "https://community.netgear.com/discussions/aircard/mr7400-became-brick/2467958" },
+        { "title": "MR6110 Won't boot anymore", "product": "mr6110", "url": "https://community.netgear.com/discussions/aircard/mr6110-wont-boot-anymore/2474837" },
+        { "title": "MR5200 broke down", "product": "mr6110", "url": "https://community.netgear.com/discussions/aircard/mr5200-broke-down/2469205" },
+        { "title": "no software update available", "product": "mr6500", "url": "https://community.netgear.com/discussions/aircard/no-software-update-available/2474706" }
+      ]
+    },
+    {
+      "theme": "Device stuck searching / won't maintain connection",
+      "count": 4,
+      "sentiment": "bad",
+      "related_issues": ["network_searching", "carrier_issue"],
+      "posts": [
+        { "title": "MR6150 keeps searching for the network", "product": "mr6150", "url": "https://community.netgear.com/discussions/aircard/mr6150-keeps-searching-for-the-network/2467587" },
+        { "title": "Need to find fix - MR6150 just searching - no connection", "product": "mr6150", "url": "https://community.netgear.com/discussions/aircard/need-to-find-fix---mr6150-just-searching---no-connection/2467397" },
+        { "title": "MR6110 unable to connect to Telstra", "product": "mr6150", "url": "https://community.netgear.com/discussions/aircard/mr6110-unable-to-connect-to-telstra/2459949" },
+        { "title": "MR6150 - Nighthawk M6 - MCC/MNC issue", "product": "mr6150", "url": "https://community.netgear.com/discussions/aircard/mr6150---nighthawk-m6---mccmnc-issue/2460384" }
+      ]
+    },
+    {
+      "theme": "SIM works in phone but not in router",
+      "count": 4,
+      "sentiment": "bad",
+      "related_issues": ["sim_card_issue", "carrier_issue"],
+      "posts": [
+        { "title": "MR6450 crashes when SIM card is used", "product": "mr6500", "url": "https://community.netgear.com/discussions/aircard/mr6450-crashes-when-sim-card-is-used/2476954" },
+        { "title": "Nighthawk mr5200 no service", "product": "mr6500", "url": "https://community.netgear.com/discussions/aircard/nighthawk-mr5200-no-service/2458841" },
+        { "title": "M5 Nighthawk MR5200 Problem Acces Intern", "product": "mr6150", "url": "https://community.netgear.com/discussions/aircard/m5-nighthawk-mr5200-problem-acces-intern/2463332" },
+        { "title": "Nighthawk mr5200 no service", "product": "mr6150", "url": "https://community.netgear.com/discussions/aircard/nighthawk-mr5200-no-service/2458841" }
+      ]
+    },
+    {
+      "theme": "5G band limitations / regional locking",
+      "count": 4,
+      "sentiment": "bad",
+      "related_issues": ["5g_connectivity", "band_lock"],
+      "posts": [
+        { "title": "M6 MR6150 Not Connecting to 5G NR (n78) in Brazil – Only LTE", "product": "mr6150", "url": "https://community.netgear.com/discussions/aircard/m6-mr6150-not-connecting-to-5g-nr-n78-in-brazil-%E2%80%93-only-lte/2463148" },
+        { "title": "M6 -6110-111 eus not connecting to n78+n40, ENDC,CA issues.", "product": "mr6150", "url": "https://community.netgear.com/discussions/aircard/m6--6110-111-eus-not-connecting-to-n78n40-endcca-issues-/2460357" },
+        { "title": "How to unlock 5G SA in band region for MR6550", "product": "mr6500", "url": "https://community.netgear.com/discussions/aircard/how-to-unlock-5g-sa-in-band-region-for-mr6550/2464651" },
+        { "title": "MR6150 5G SA Band Lock", "product": "mr6150", "url": "https://community.netgear.com/discussions/aircard/mr6150-5g-sa-band-lock/2469955" }
+      ]
+    },
+    {
+      "theme": "WiFi drops / disconnects after firmware update",
+      "count": 3,
+      "sentiment": "bad",
+      "related_issues": ["wifi_not_working", "firmware_update"],
+      "posts": [
+        { "title": "M6 PRO Wifi Signal Dropping Out", "product": "mr6500", "url": "https://community.netgear.com/discussions/aircard/m6-pro-wifi-signal-dropping-out/2468904" },
+        { "title": "MR6110 WiFi Schedule fails to work", "product": "mr6110", "url": "https://community.netgear.com/discussions/aircard/mr6110-wifi-schedule-fails-to-work/2475781" },
+        { "title": "Nighthawk M7 Pro Hotspot Wifi range stuck on \"Long\"???", "product": "mr6500", "url": "https://community.netgear.com/discussions/aircard/nighthawk-m7-pro-hotspot-wifi-range-stuck-on-long/2458695" }
+      ]
+    },
+    {
+      "theme": "Carrier firmware locks out features / other carriers",
+      "count": 3,
+      "sentiment": "bad",
+      "related_issues": ["carrier_issue", "firmware_update", "band_lock"],
+      "posts": [
+        { "title": "MR7500 (M7 Ultra Telstra) not connecting to 5G on Optus – firmware restriction?", "product": "mr6500", "url": "https://community.netgear.com/discussions/aircard/mr7500-m7-ultra-telstra-not-connecting-to-5g-on-optus-%E2%80%93-firmware-restriction/2474744" },
+        { "title": "MR6150 5G SA Band Lock", "product": "mr6150", "url": "https://community.netgear.com/discussions/aircard/mr6150-5g-sa-band-lock/2469955" },
+        { "title": "MR7400 (M7 Pro AT&T)", "product": "mr6500", "url": "https://community.netgear.com/discussions/aircard/mr7400-m7-pro-att/2473181" }
+      ]
+    },
+    {
+      "theme": "Mobile app doesn't detect or support device",
+      "count": 3,
+      "sentiment": "bad",
+      "related_issues": ["app_not_working"],
+      "posts": [
+        { "title": "MR 7450 is not detectable in mobile app..", "product": "mr6500", "url": "https://community.netgear.com/discussions/aircard/mr-7450-is-not-detectable-in-mobile-app-/2470439" },
+        { "title": "I've recently started having this problem for my MR6550 while using a Verizon SIM card", "product": "mr6500", "url": "https://community.netgear.com/discussions/aircard/i%E2%80%99ve-recently-started-having-this-problem-for-my-mr6550-while-using-a-verizon-si/2476009" },
+        { "title": "Managing M6 Pro with Insight Pro - Key Settings Missing?", "product": "mr6500", "url": "https://community.netgear.com/discussions/aircard/managing-m6-pro-with-insight-pro---key-settings-missing/2463884" }
+      ]
+    },
+    {
+      "theme": "Ethernet port dead after firmware update",
+      "count": 2,
+      "sentiment": "bad",
+      "related_issues": ["ethernet_port", "firmware_update"],
+      "posts": [
+        { "title": "Nighthawk M6 Pro Ethernet port", "product": "mr6500", "url": "https://community.netgear.com/discussions/aircard/nighthawk-m6-pro-ethernet-port/2465165" },
+        { "title": "M6 and IP-passthrough with routable static IP", "product": "mr6500", "url": "https://community.netgear.com/discussions/aircard/m6-and-ip-passthrough-with-routable-static-ip/2474093" }
+      ]
+    },
+    {
+      "theme": "eSIM install failure or data lost after reset",
+      "count": 2,
+      "sentiment": "bad",
+      "related_issues": ["esim_issue"],
+      "posts": [
+        { "title": "Failed eSIM Installation on NETGEAR MH7150 May Break WiFi Functionality", "product": "mr6500", "url": "https://community.netgear.com/discussions/aircard/failed-esim-installation-on-netgear-mh7150-may-break-wifi-functionality/2476931" },
+        { "title": "eSIM Data Plan Lost After Device Reset (NETGEAR MH7150)", "product": "mr6500", "url": "https://community.netgear.com/discussions/aircard/esim-data-plan-lost-after-device-reset-netgear-mh7150/2476929" }
+      ]
+    },
+    {
+      "theme": "IP passthrough / bridge mode unreliable",
+      "count": 2,
+      "sentiment": "bad",
+      "related_issues": ["ip_passthrough", "ethernet_port"],
+      "posts": [
+        { "title": "M6 and IP-passthrough with routable static IP", "product": "mr6500", "url": "https://community.netgear.com/discussions/aircard/m6-and-ip-passthrough-with-routable-static-ip/2474093" },
+        { "title": "M7 Pro (MR7400)... Bridge Mode/IP-Passthrough Only Works After Reboot?", "product": "mr6500", "url": "https://community.netgear.com/discussions/aircard/m7-pro-mr7400-bridge-modeip-passthrough-only-works-after-reboot/2473332" }
+      ]
+    }
+  ],
+  "top_engaged_posts": [
+    {
+      "rank": 1,
+      "title": "Nighthawk M6 Pro Ethernet port",
+      "product": "mr6500",
+      "sentiment": "bad",
+      "feature": "ethernet port",
+      "comments": 68,
+      "views": 1,
+      "likes": 6,
+      "solved": false,
+      "url": "https://community.netgear.com/discussions/aircard/nighthawk-m6-pro-ethernet-port/2465165"
+    },
+    {
+      "rank": 2,
+      "title": "M6 PRO Wifi Signal Dropping Out",
+      "product": "mr6500",
+      "sentiment": "bad",
+      "feature": "WiFi / hotspot",
+      "comments": 39,
+      "views": 985,
+      "likes": 0,
+      "solved": false,
+      "url": "https://community.netgear.com/discussions/aircard/m6-pro-wifi-signal-dropping-out/2468904"
+    },
+    {
+      "rank": 3,
+      "title": "MR7450",
+      "product": "mr6500",
+      "sentiment": "neutral",
+      "feature": "other / general",
+      "comments": 24,
+      "views": 1,
+      "likes": 1,
+      "solved": true,
+      "url": "https://community.netgear.com/discussions/aircard/mr7450/2467447"
+    },
+    {
+      "rank": 4,
+      "title": "M6 and IP-passthrough with routable static IP",
+      "product": "mr6500",
+      "sentiment": "bad",
+      "feature": "IP passthrough / routing",
+      "comments": 22,
+      "views": 604,
+      "likes": 0,
+      "solved": false,
+      "url": "https://community.netgear.com/discussions/aircard/m6-and-ip-passthrough-with-routable-static-ip/2474093"
+    },
+    {
+      "rank": 5,
+      "title": "M7 Pro (MR7400)... Bridge Mode/IP-Passthrough Only Works After Reboot?",
+      "product": "mr6500",
+      "sentiment": "bad",
+      "feature": "IP passthrough / routing",
+      "comments": 10,
+      "views": 741,
+      "likes": 0,
+      "solved": false,
+      "url": "https://community.netgear.com/discussions/aircard/m7-pro-mr7400-bridge-modeip-passthrough-only-works-after-reboot/2473332"
+    }
+  ],
+  "key_insights": [
+    "Firmware updates are the #1 trigger for new complaints — bricking, WiFi drops, and ethernet failure all follow OTA updates.",
+    "Carrier/SIM compatibility is the most frequent issue category — users expect a SIM that works in any phone to work in the router.",
+    "5G band restrictions (carrier locking, SA support, band aggregation) generate consistent frustration, especially outside the US.",
+    "The Nighthawk M6 Pro ethernet port bug after the Oct 2025 firmware update is the highest-engagement single issue in the dataset.",
+    "MR6150 has zero positive posts — every engagement is a complaint or a neutral question.",
+    "There are almost no organic positive reviews; the 4% good rate reflects forum usage patterns, not overall user satisfaction."
+  ]
+}

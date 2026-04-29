@@ -1,0 +1,193 @@
+.scroll {
+  flex: 1;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-height: 0;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid #d8dee8;
+  border-radius: 10px;
+  overflow: hidden;
+  flex-shrink: 0;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.card:hover {
+  border-color: #b8c4d4;
+}
+
+.card.selected {
+  border-color: #4a6f8f;
+  box-shadow: 0 0 0 1px rgba(74, 111, 143, 0.25);
+}
+
+.cardTop {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 8px 12px 0;
+  font-size: 11px;
+}
+
+.sourceBadge {
+  background: rgba(74, 111, 143, 0.12);
+  color: #4a6f8f;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 6px;
+}
+
+.modelBadge {
+  background: #eef1f7;
+  color: #2c3e50;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 6px;
+  text-transform: uppercase;
+  font-size: 10px;
+  letter-spacing: 0.04em;
+}
+
+.solvedBadge {
+  background: #e8f5e9;
+  color: #2e7d32;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 6px;
+  font-size: 10px;
+}
+
+.openLink {
+  margin-left: auto;
+  font-weight: 600;
+  color: #4a6f8f;
+  text-decoration: none;
+  padding: 2px 4px;
+  border-radius: 4px;
+}
+
+.openLink:hover {
+  text-decoration: underline;
+  background: rgba(74, 111, 143, 0.08);
+}
+
+.selectBtn {
+  display: block;
+  width: 100%;
+  text-align: left;
+  font: inherit;
+  background: none;
+  border: none;
+  padding: 4px 12px 12px;
+  cursor: pointer;
+  color: inherit;
+}
+
+.selectBtn:focus-visible {
+  outline-offset: -2px;
+}
+
+.title {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: #1a2332;
+  line-height: 1.35;
+  margin-bottom: 6px;
+}
+
+.preview {
+  display: block;
+  font-size: 12px;
+  color: #5c6b80;
+  line-height: 1.45;
+  margin-bottom: 8px;
+}
+
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  color: #5c6b80;
+}
+
+.createTicketBtn {
+  font: inherit;
+  font-size: 11px;
+  font-weight: 600;
+  color: #4a6f8f;
+  background: rgba(74, 111, 143, 0.08);
+  border: 1px solid rgba(74, 111, 143, 0.25);
+  border-radius: 6px;
+  padding: 2px 8px;
+  cursor: pointer;
+  transition: background 0.15s;
+  white-space: nowrap;
+}
+
+.createTicketBtn:hover {
+  background: rgba(74, 111, 143, 0.18);
+}
+
+.contextMenu {
+  position: fixed;
+  z-index: 999;
+  background: #ffffff;
+  border: 1px solid #d8dee8;
+  border-radius: 8px;
+  box-shadow: 0 4px 16px rgba(26, 35, 50, 0.14);
+  padding: 4px;
+  min-width: 160px;
+}
+
+.contextMenuItem {
+  display: block;
+  width: 100%;
+  text-align: left;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  color: #1a2332;
+  background: none;
+  border: none;
+  border-radius: 6px;
+  padding: 7px 12px;
+  cursor: pointer;
+}
+
+.contextMenuItem:hover {
+  background: rgba(74, 111, 143, 0.08);
+  color: #4a6f8f;
+}
+
+.emptyWrap {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px 12px;
+  min-height: 120px;
+}
+
+.emptyTitle {
+  font-size: 15px;
+  font-weight: 600;
+  color: #1a2332;
+  margin-bottom: 8px;
+}
+
+.emptyBody {
+  font-size: 13px;
+  color: #5c6b80;
+  line-height: 1.5;
+  max-width: 260px;
+}

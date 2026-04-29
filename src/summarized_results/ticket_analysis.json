@@ -1,0 +1,4893 @@
+{
+  "meta": {
+    "total_tickets": 3002,
+    "analyzed_at": "2026-04-22T00:09:04.903626+00:00"
+  },
+  "severity_breakdown": {
+    "P0": {
+      "priority_label": "Showstopper (P0)",
+      "total": 33,
+      "open": 6,
+      "closed": 27,
+      "stale": 6,
+      "status_breakdown": {
+        "Closed": 27,
+        "Triage": 2,
+        "Ready To Verify": 2,
+        "For Review": 1,
+        "New": 1
+      }
+    },
+    "P1": {
+      "priority_label": "Blocker (P1)",
+      "total": 274,
+      "open": 30,
+      "closed": 244,
+      "stale": 30,
+      "status_breakdown": {
+        "Closed": 244,
+        "Triage": 15,
+        "New": 5,
+        "Open": 3,
+        "To Be Fixed": 3,
+        "For Review": 2,
+        "Fixed": 1,
+        "Ready To Verify": 1
+      }
+    },
+    "P2": {
+      "priority_label": "Critical (P2)",
+      "total": 732,
+      "open": 122,
+      "closed": 610,
+      "stale": 120,
+      "status_breakdown": {
+        "Closed": 610,
+        "Triage": 50,
+        "New": 29,
+        "Open": 22,
+        "For Review": 7,
+        "Need Info": 5,
+        "To Be Fixed": 4,
+        "Fixed": 3,
+        "Ready To Verify": 2
+      }
+    },
+    "P3": {
+      "priority_label": "Major (P3)",
+      "total": 937,
+      "open": 219,
+      "closed": 718,
+      "stale": 219,
+      "status_breakdown": {
+        "Closed": 718,
+        "New": 94,
+        "Triage": 77,
+        "Open": 19,
+        "For Review": 17,
+        "To Be Fixed": 4,
+        "Fixed": 3,
+        "Need Info": 3,
+        "Ready To Verify": 2
+      }
+    },
+    "P4": {
+      "priority_label": "Minor (P4)",
+      "total": 1026,
+      "open": 102,
+      "closed": 924,
+      "stale": 102,
+      "status_breakdown": {
+        "Closed": 924,
+        "New": 69,
+        "Open": 11,
+        "Triage": 9,
+        "For Review": 8,
+        "Ready To Verify": 4,
+        "To Be Fixed": 1
+      }
+    }
+  },
+  "age_distribution": {
+    "open_tickets_by_age": {
+      "365+ days": 396,
+      "181–365 days": 62,
+      "31–90 days": 10,
+      "91–180 days": 10,
+      "0–7 days": 1
+    },
+    "open_tickets_by_age_and_priority": {
+      "P0": {
+        "365+ days": 4,
+        "181–365 days": 2
+      },
+      "P1": {
+        "365+ days": 16,
+        "181–365 days": 14
+      },
+      "P2": {
+        "365+ days": 84,
+        "181–365 days": 27,
+        "91–180 days": 6,
+        "31–90 days": 4,
+        "0–7 days": 1
+      },
+      "P3": {
+        "365+ days": 197,
+        "181–365 days": 15,
+        "31–90 days": 5,
+        "91–180 days": 2
+      },
+      "P4": {
+        "365+ days": 95,
+        "181–365 days": 4,
+        "91–180 days": 2,
+        "31–90 days": 1
+      }
+    }
+  },
+  "stale_open_tickets": [
+    {
+      "key": "M6-1474",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-1474",
+      "summary": "Scheduler -  ping fails after adding and removing multiple rules",
+      "priority": "P4",
+      "status": "New",
+      "assignee": "Unassigned",
+      "created": "2022-12-29T17:09:51.443-0800",
+      "updated": "2022-12-29T17:13:36.778-0800",
+      "days_since_created": 1208,
+      "days_since_updated": 1208,
+      "cluster": "Ethernet / passthrough"
+    },
+    {
+      "key": "M6-1509",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-1509",
+      "summary": "Add user or device initiated update of SSL certificate stores",
+      "priority": "P4",
+      "status": "New",
+      "assignee": "Unassigned",
+      "created": "2023-01-17T15:08:22.150-0800",
+      "updated": "2023-01-17T15:08:22.150-0800",
+      "days_since_created": 1189,
+      "days_since_updated": 1189,
+      "cluster": "Firmware / FOTA"
+    },
+    {
+      "key": "M6-1546",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-1546",
+      "summary": "Improve NV backup at factory",
+      "priority": "P4",
+      "status": "New",
+      "assignee": "Unassigned",
+      "created": "2023-02-01T14:35:20.861-0800",
+      "updated": "2023-02-01T14:35:20.861-0800",
+      "days_since_created": 1175,
+      "days_since_updated": 1175,
+      "cluster": "Other"
+    },
+    {
+      "key": "M6-1547",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-1547",
+      "summary": "Redundant code in lcdbl",
+      "priority": "P4",
+      "status": "New",
+      "assignee": "Sean Tam",
+      "created": "2023-02-01T14:54:50.688-0800",
+      "updated": "2023-02-01T14:54:50.688-0800",
+      "days_since_created": 1174,
+      "days_since_updated": 1174,
+      "cluster": "Battery / power"
+    },
+    {
+      "key": "M6-1772",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-1772",
+      "summary": "Adding back up FOTA mechanism",
+      "priority": "P4",
+      "status": "New",
+      "assignee": "Unassigned",
+      "created": "2023-03-03T16:21:26.649-0800",
+      "updated": "2023-03-03T16:21:26.649-0800",
+      "days_since_created": 1144,
+      "days_since_updated": 1144,
+      "cluster": "Firmware / FOTA"
+    },
+    {
+      "key": "M6-1825",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-1825",
+      "summary": "[Verizon] Add support for AT+VZWAPNE",
+      "priority": "P4",
+      "status": "New",
+      "assignee": "Unassigned",
+      "created": "2023-03-14T18:55:18.936-0700",
+      "updated": "2023-03-14T18:55:18.936-0700",
+      "days_since_created": 1133,
+      "days_since_updated": 1133,
+      "cluster": "5G / LTE connectivity"
+    },
+    {
+      "key": "M6-1831",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-1831",
+      "summary": "[M5] [M6] option to enable ping responses on wwan interface",
+      "priority": "P3",
+      "status": "New",
+      "assignee": "Unassigned",
+      "created": "2023-03-16T10:25:09.363-0700",
+      "updated": "2023-03-16T10:25:09.363-0700",
+      "days_since_created": 1132,
+      "days_since_updated": 1132,
+      "cluster": "Firmware / FOTA"
+    },
+    {
+      "key": "M6-2039",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-2039",
+      "summary": "BatChgState is toggling between 0 and 1",
+      "priority": "P3",
+      "status": "Triage",
+      "assignee": "Wilson Ng",
+      "created": "2023-04-17T10:19:17.308-0700",
+      "updated": "2023-04-17T10:37:49.133-0700",
+      "days_since_created": 1100,
+      "days_since_updated": 1100,
+      "cluster": "Battery / power"
+    },
+    {
+      "key": "M6-1891",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-1891",
+      "summary": "summary of UI and translation issue from MR6150-100EUS BETA testing",
+      "priority": "P3",
+      "status": "New",
+      "assignee": "Unassigned",
+      "created": "2023-04-05T10:01:31.578-0700",
+      "updated": "2023-04-17T15:41:12.344-0700",
+      "days_since_created": 1112,
+      "days_since_updated": 1100,
+      "cluster": "Ethernet / passthrough"
+    },
+    {
+      "key": "M6-1864",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-1864",
+      "summary": "Traveler - [IR-087] UI got frozen after reboot for couple of seconds",
+      "priority": "P4",
+      "status": "New",
+      "assignee": "Unassigned",
+      "created": "2023-03-23T15:30:53.193-0700",
+      "updated": "2023-04-17T12:33:27.702-0700",
+      "days_since_created": 1125,
+      "days_since_updated": 1100,
+      "cluster": "Firmware / FOTA"
+    },
+    {
+      "key": "M6-1722",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-1722",
+      "summary": "Traveler - [IR-016] Typing too quickly on TouchUI drops input",
+      "priority": "P3",
+      "status": "Triage",
+      "assignee": "Pauline Ng",
+      "created": "2023-02-28T23:41:28.792-0800",
+      "updated": "2023-04-17T12:33:13.731-0700",
+      "days_since_created": 1147,
+      "days_since_updated": 1100,
+      "cluster": "WiFi / hotspot"
+    },
+    {
+      "key": "M6-2060",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-2060",
+      "summary": "Remove date & time info from LCD Display of MR6110-111EUS",
+      "priority": "P4",
+      "status": "New",
+      "assignee": "Unassigned",
+      "created": "2023-04-19T06:33:23.108-0700",
+      "updated": "2023-04-19T06:33:23.108-0700",
+      "days_since_created": 1098,
+      "days_since_updated": 1098,
+      "cluster": "Boot / reboot / crash"
+    },
+    {
+      "key": "M6-2084",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-2084",
+      "summary": "Check restricted apn list during auto apn selection from database",
+      "priority": "P4",
+      "status": "New",
+      "assignee": "Unassigned",
+      "created": "2023-04-24T16:09:05.023-0700",
+      "updated": "2023-04-24T16:09:05.023-0700",
+      "days_since_created": 1092,
+      "days_since_updated": 1092,
+      "cluster": "APN / SIM / carrier"
+    },
+    {
+      "key": "M6-2098",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-2098",
+      "summary": "SMS error code for model.json",
+      "priority": "P4",
+      "status": "New",
+      "assignee": "Unassigned",
+      "created": "2023-04-26T15:45:46.524-0700",
+      "updated": "2023-04-26T15:45:46.524-0700",
+      "days_since_created": 1091,
+      "days_since_updated": 1091,
+      "cluster": "5G / LTE connectivity"
+    },
+    {
+      "key": "M6-2094",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-2094",
+      "summary": "Charging current periodically and momentary drop down to 300mA",
+      "priority": "P3",
+      "status": "New",
+      "assignee": "Pauline Ng",
+      "created": "2023-04-26T11:31:02.861-0700",
+      "updated": "2023-04-26T12:28:38.150-0700",
+      "days_since_created": 1091,
+      "days_since_updated": 1091,
+      "cluster": "Battery / power"
+    },
+    {
+      "key": "M6-2108",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-2108",
+      "summary": "MR6110-111EUS, enable SCS 15KHz for n38 @ 20 MHz for O2UK",
+      "priority": "P4",
+      "status": "New",
+      "assignee": "Unassigned",
+      "created": "2023-04-28T09:44:25.888-0700",
+      "updated": "2023-04-28T09:44:25.888-0700",
+      "days_since_created": 1089,
+      "days_since_updated": 1089,
+      "cluster": "Other"
+    },
+    {
+      "key": "M6-1608",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-1608",
+      "summary": "TP-Link TX401 10bE NIC loses data link with M6 in 1Gbps mode",
+      "priority": "P3",
+      "status": "New",
+      "assignee": "Unassigned",
+      "created": "2023-02-09T14:31:23.125-0800",
+      "updated": "2023-05-01T15:09:52.681-0700",
+      "days_since_created": 1167,
+      "days_since_updated": 1086,
+      "cluster": "WiFi / hotspot"
+    },
+    {
+      "key": "M6-2050",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-2050",
+      "summary": "JEITA zone 3 to 4 transition threshold is not consistently measured as 53degC",
+      "priority": "P3",
+      "status": "New",
+      "assignee": "Wilson Ng",
+      "created": "2023-04-17T17:18:01.422-0700",
+      "updated": "2023-05-08T10:43:25.937-0700",
+      "days_since_created": 1099,
+      "days_since_updated": 1079,
+      "cluster": "Boot / reboot / crash"
+    },
+    {
+      "key": "M6-1605",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-1605",
+      "summary": "6GHz link speed drop ",
+      "priority": "P3",
+      "status": "Triage",
+      "assignee": "Xu (Leo) Lu",
+      "created": "2023-02-09T11:35:04.239-0800",
+      "updated": "2023-05-10T13:48:07.241-0700",
+      "days_since_created": 1167,
+      "days_since_updated": 1077,
+      "cluster": "WiFi / hotspot"
+    },
+    {
+      "key": "M6-2129",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-2129",
+      "summary": "Custom profile is not saved correctly when active",
+      "priority": "P3",
+      "status": "New",
+      "assignee": "Unassigned",
+      "created": "2023-05-05T12:08:27.145-0700",
+      "updated": "2023-05-12T09:24:30.789-0700",
+      "days_since_created": 1082,
+      "days_since_updated": 1075,
+      "cluster": "Firmware / FOTA"
+    },
+    {
+      "key": "M6-1974",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-1974",
+      "summary": "Ripple - [IR-073] Wrong or not right data consumption indication",
+      "priority": "P3",
+      "status": "New",
+      "assignee": "Unassigned",
+      "created": "2023-04-07T15:21:43.398-0700",
+      "updated": "2023-05-16T12:08:39.043-0700",
+      "days_since_created": 1110,
+      "days_since_updated": 1071,
+      "cluster": "Firmware / FOTA"
+    },
+    {
+      "key": "M6-2187",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-2187",
+      "summary": "showing roaming 4G LTE on AT&T network",
+      "priority": "P3",
+      "status": "New",
+      "assignee": "Unassigned",
+      "created": "2023-05-26T15:48:07.504-0700",
+      "updated": "2023-05-26T15:48:07.504-0700",
+      "days_since_created": 1061,
+      "days_since_updated": 1061,
+      "cluster": "5G / LTE connectivity"
+    },
+    {
+      "key": "M6-2193",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-2193",
+      "summary": "ensure DFS channel are not selected as part of ACS algo ",
+      "priority": "P2",
+      "status": "New",
+      "assignee": "Yu (Amy) Han",
+      "created": "2023-05-29T21:58:14.653-0700",
+      "updated": "2023-06-01T13:18:27.388-0700",
+      "days_since_created": 1057,
+      "days_since_updated": 1055,
+      "cluster": "WiFi / hotspot"
+    },
+    {
+      "key": "M6-2207",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-2207",
+      "summary": "Using external antenna can cause antenna connectors broken from PCB",
+      "priority": "P4",
+      "status": "New",
+      "assignee": "Unassigned",
+      "created": "2023-06-06T14:32:59.260-0700",
+      "updated": "2023-06-06T14:53:46.038-0700",
+      "days_since_created": 1050,
+      "days_since_updated": 1050,
+      "cluster": "WiFi / hotspot"
+    },
+    {
+      "key": "M6-2299",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-2299",
+      "summary": "GaugeMaintenance will override reduceStress algorithm",
+      "priority": "P4",
+      "status": "New",
+      "assignee": "Unassigned",
+      "created": "2023-06-26T16:46:19.905-0700",
+      "updated": "2023-06-26T17:04:29.688-0700",
+      "days_since_created": 1029,
+      "days_since_updated": 1029,
+      "cluster": "Firmware / FOTA"
+    },
+    {
+      "key": "M6-2395",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-2395",
+      "summary": "Aspire - [IR-094] Dropout from WIFI network.",
+      "priority": "P3",
+      "status": "New",
+      "assignee": "Unassigned",
+      "created": "2023-07-18T18:53:29.610-0700",
+      "updated": "2023-07-19T18:23:03.734-0700",
+      "days_since_created": 1007,
+      "days_since_updated": 1006,
+      "cluster": "WiFi / hotspot"
+    },
+    {
+      "key": "M6-2234",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-2234",
+      "summary": "Missing Notification for wwan.connection",
+      "priority": "P4",
+      "status": "New",
+      "assignee": "Unassigned",
+      "created": "2023-06-16T09:02:27.199-0700",
+      "updated": "2023-07-20T11:28:52.281-0700",
+      "days_since_created": 1040,
+      "days_since_updated": 1006,
+      "cluster": "Ethernet / passthrough"
+    },
+    {
+      "key": "M6-2038",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-2038",
+      "summary": "DX battery has two temperature state parameters which could be confusing",
+      "priority": "P3",
+      "status": "Fixed",
+      "assignee": "Wilson Ng",
+      "created": "2023-04-17T10:17:03.919-0700",
+      "updated": "2023-07-20T11:29:14.815-0700",
+      "days_since_created": 1100,
+      "days_since_updated": 1006,
+      "cluster": "Battery / power"
+    },
+    {
+      "key": "M6-2068",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-2068",
+      "summary": "Ripple - [IR-133] Missing Wifi+Cellular configuration on LCD",
+      "priority": "P3",
+      "status": "New",
+      "assignee": "Unassigned",
+      "created": "2023-04-20T12:21:48.773-0700",
+      "updated": "2023-07-21T10:32:52.661-0700",
+      "days_since_created": 1097,
+      "days_since_updated": 1005,
+      "cluster": "WiFi / hotspot"
+    },
+    {
+      "key": "M6-2184",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-2184",
+      "summary": "Request to when possible add Dannish language support in LCD and WUI",
+      "priority": "P3",
+      "status": "New",
+      "assignee": "Unassigned",
+      "created": "2023-05-25T09:46:09.927-0700",
+      "updated": "2023-07-25T10:40:20.724-0700",
+      "days_since_created": 1062,
+      "days_since_updated": 1001,
+      "cluster": "Mobile app / UI"
+    },
+    {
+      "key": "M6-1863",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-1863",
+      "summary": "Ethernet connection sometimes negotiate at 100Mbps when using Anker USB-C hub",
+      "priority": "P4",
+      "status": "New",
+      "assignee": "Unassigned",
+      "created": "2023-03-23T13:37:05.932-0700",
+      "updated": "2023-07-26T13:22:59.631-0700",
+      "days_since_created": 1125,
+      "days_since_updated": 1000,
+      "cluster": "5G / LTE connectivity"
+    },
+    {
+      "key": "M6-1846",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-1846",
+      "summary": "Str: erAbort at lxtask.c LINE: 1030, DATA: 3c, lxsendeventiprule: no\\nFmt: swiapp unexpected signal SIGABRT, address 0x21e, FW Version: NT",
+      "priority": "P4",
+      "status": "New",
+      "assignee": "Unassigned",
+      "created": "2023-03-21T10:34:31.878-0700",
+      "updated": "2023-07-26T13:35:35.265-0700",
+      "days_since_created": 1127,
+      "days_since_updated": 1000,
+      "cluster": "Boot / reboot / crash"
+    },
+    {
+      "key": "M6-2434",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-2434",
+      "summary": "Create package for MR6400-111EUS cloning MR6450 last  firmware and settings ",
+      "priority": "P3",
+      "status": "For Review",
+      "assignee": "Duncan Kjellbotn",
+      "created": "2023-07-26T11:25:51.666-0700",
+      "updated": "2023-07-27T11:17:58.482-0700",
+      "days_since_created": 1000,
+      "days_since_updated": 999,
+      "cluster": "Firmware / FOTA"
+    },
+    {
+      "key": "M6-2100",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-2100",
+      "summary": "Traveler - [IR-102] Battery not charging correctly",
+      "priority": "P4",
+      "status": "New",
+      "assignee": "Unassigned",
+      "created": "2023-04-26T21:28:05.984-0700",
+      "updated": "2023-07-28T12:41:16.596-0700",
+      "days_since_created": 1090,
+      "days_since_updated": 998,
+      "cluster": "Firmware / FOTA"
+    },
+    {
+      "key": "M6-2040",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-2040",
+      "summary": "In Zone 3, battery discharge does not stop at 4V, continues to 3.9V instead",
+      "priority": "P3",
+      "status": "Triage",
+      "assignee": "Wilson Ng",
+      "created": "2023-04-17T10:25:43.018-0700",
+      "updated": "2023-07-28T12:37:58.707-0700",
+      "days_since_created": 1100,
+      "days_since_updated": 998,
+      "cluster": "Ethernet / passthrough"
+    },
+    {
+      "key": "M6-1997",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-1997",
+      "summary": "Incorrect battery precharge timer.  It should be 48 minutes, but it's measured to be 45 mins",
+      "priority": "P3",
+      "status": "Triage",
+      "assignee": "Unassigned",
+      "created": "2023-04-11T11:09:56.794-0700",
+      "updated": "2023-07-28T12:38:05.086-0700",
+      "days_since_created": 1106,
+      "days_since_updated": 998,
+      "cluster": "Boot / reboot / crash"
+    },
+    {
+      "key": "M6-1682",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-1682",
+      "summary": "Battery current fluctuates between charging/discharging/not-charging when battery voltage is above 3.8V",
+      "priority": "P4",
+      "status": "New",
+      "assignee": "Wilson Ng",
+      "created": "2023-02-23T09:56:26.437-0800",
+      "updated": "2023-07-28T12:40:00.529-0700",
+      "days_since_created": 1153,
+      "days_since_updated": 998,
+      "cluster": "Boot / reboot / crash"
+    },
+    {
+      "key": "M6-2456",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-2456",
+      "summary": "Remove the restart when device is powered up with no battery with the righ PA",
+      "priority": "P3",
+      "status": "New",
+      "assignee": "Unassigned",
+      "created": "2023-08-01T15:49:05.791-0700",
+      "updated": "2023-08-01T15:49:05.791-0700",
+      "days_since_created": 994,
+      "days_since_updated": 994,
+      "cluster": "5G / LTE connectivity"
+    },
+    {
+      "key": "M6-2450",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-2450",
+      "summary": "MR6500-100APS Product suggestions",
+      "priority": "P3",
+      "status": "New",
+      "assignee": "Unassigned",
+      "created": "2023-08-01T14:52:51.769-0700",
+      "updated": "2023-08-01T14:59:17.627-0700",
+      "days_since_created": 994,
+      "days_since_updated": 994,
+      "cluster": "Other"
+    },
+    {
+      "key": "M6-2393",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-2393",
+      "summary": "MR6450-100EUS Crash after WU to 12.01.31.00 (MODEM - sdr735v2_proc_hal.c:901   RFLM SDRTxIU1:0 Crash:T:0xDFEB26 PC:0x17E1E ExcptnId:0x83000004)",
+      "priority": "P3",
+      "status": "Triage",
+      "assignee": "Jianfeng (Jeff) Shen",
+      "created": "2023-07-18T12:59:26.013-0700",
+      "updated": "2023-08-01T01:40:13.436-0700",
+      "days_since_created": 1008,
+      "days_since_updated": 994,
+      "cluster": "Boot / reboot / crash"
+    },
+    {
+      "key": "M6-2271",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-2271",
+      "summary": "Device crashed with \":1 EX:kernel:0x1:ps:0xcf:PC=0xbfe0e430:LR=0xc0f05d58:BADVA=0x0:CAUSE=0x7103:SSR=0x19f0071\"",
+      "priority": "P3",
+      "status": "Triage",
+      "assignee": "Jianfeng (Jeff) Shen",
+      "created": "2023-06-22T13:50:40.359-0700",
+      "updated": "2023-08-01T23:09:53.443-0700",
+      "days_since_created": 1034,
+      "days_since_updated": 993,
+      "cluster": "Boot / reboot / crash"
+    },
+    {
+      "key": "M6-2202",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-2202",
+      "summary": "Traveler - [IR-123] Orange triangle warning on Lock Screen",
+      "priority": "P4",
+      "status": "New",
+      "assignee": "Unassigned",
+      "created": "2023-06-03T12:44:51.446-0700",
+      "updated": "2023-08-02T14:49:44.645-0700",
+      "days_since_created": 1053,
+      "days_since_updated": 993,
+      "cluster": "Firmware / FOTA"
+    },
+    {
+      "key": "M6-1517",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-1517",
+      "summary": "[ATT] [FOTA] Critical priority download does not automatically start downloading",
+      "priority": "P3",
+      "status": "Triage",
+      "assignee": "Unassigned",
+      "created": "2023-01-19T16:40:59.390-0800",
+      "updated": "2023-08-01T16:51:22.458-0700",
+      "days_since_created": 1187,
+      "days_since_updated": 993,
+      "cluster": "Firmware / FOTA"
+    },
+    {
+      "key": "M6-1999",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-1999",
+      "summary": "Ripple - [IR-093] Mobile App - Difficult menu for the android app",
+      "priority": "P3",
+      "status": "New",
+      "assignee": "Razieh (Tammy) Nekouasl",
+      "created": "2023-04-11T15:21:59.004-0700",
+      "updated": "2023-08-03T13:19:07.248-0700",
+      "days_since_created": 1106,
+      "days_since_updated": 992,
+      "cluster": "Firmware / FOTA"
+    },
+    {
+      "key": "M6-1799",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-1799",
+      "summary": "Ooredoo: UECAP CA/ENDC Missing Combos",
+      "priority": "P3",
+      "status": "New",
+      "assignee": "Teddy Soetanto",
+      "created": "2023-03-09T10:54:34.477-0800",
+      "updated": "2023-08-03T14:12:12.901-0700",
+      "days_since_created": 1139,
+      "days_since_updated": 992,
+      "cluster": "5G / LTE connectivity"
+    },
+    {
+      "key": "M6-2185",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-2185",
+      "summary": "customer reported data disconnection issue once every hour",
+      "priority": "P3",
+      "status": "New",
+      "assignee": "Unassigned",
+      "created": "2023-05-25T10:42:46.717-0700",
+      "updated": "2023-08-04T16:02:08.030-0700",
+      "days_since_created": 1062,
+      "days_since_updated": 990,
+      "cluster": "Firmware / FOTA"
+    },
+    {
+      "key": "M6-2466",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-2466",
+      "summary": "[MR6400-111EUS] Enable SA and have an option in the RAT selection to force to it, ",
+      "priority": "P2",
+      "status": "For Review",
+      "assignee": "Duncan Kjellbotn",
+      "created": "2023-08-09T09:32:08.091-0700",
+      "updated": "2023-08-09T11:46:16.792-0700",
+      "days_since_created": 986,
+      "days_since_updated": 986,
+      "cluster": "5G / LTE connectivity"
+    },
+    {
+      "key": "M6-2463",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-2463",
+      "summary": "Ethernet Crashes with Aquantia 10G adapter",
+      "priority": "P3",
+      "status": "Triage",
+      "assignee": "Jianfeng (Jeff) Shen",
+      "created": "2023-08-08T10:30:00.279-0700",
+      "updated": "2023-08-10T12:06:09.384-0700",
+      "days_since_created": 987,
+      "days_since_updated": 985,
+      "cluster": "Firmware / FOTA"
+    },
+    {
+      "key": "M6-1776",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-1776",
+      "summary": "Traveler - [IR-052] LCD turns off while reading sms and touching the screen",
+      "priority": "P3",
+      "status": "New",
+      "assignee": "Unassigned",
+      "created": "2023-03-04T14:31:27.373-0800",
+      "updated": "2023-08-11T16:49:51.113-0700",
+      "days_since_created": 1144,
+      "days_since_updated": 983,
+      "cluster": "Firmware / FOTA"
+    },
+    {
+      "key": "M6-2468",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-2468",
+      "summary": "AutoAPN fail for enhancedphone APN due to roaming",
+      "priority": "P3",
+      "status": "Triage",
+      "assignee": "Yunlan Gu",
+      "created": "2023-08-09T11:30:29.472-0700",
+      "updated": "2023-08-15T17:24:13.925-0700",
+      "days_since_created": 986,
+      "days_since_updated": 979,
+      "cluster": "5G / LTE connectivity"
+    },
+    {
+      "key": "M6-2111",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-2111",
+      "summary": "Ripple - [IR-147] WiFi offload unstable",
+      "priority": "P3",
+      "status": "Triage",
+      "assignee": "Sean Tam",
+      "created": "2023-04-28T12:21:58.370-0700",
+      "updated": "2023-08-30T11:35:25.441-0700",
+      "days_since_created": 1089,
+      "days_since_updated": 965,
+      "cluster": "WiFi / hotspot"
+    },
+    {
+      "key": "M6-1630",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-1630",
+      "summary": "[Telstra][MR6500] Could we please check if the WiFi bandwidth selections are working because it seems limited selections available.",
+      "priority": "P4",
+      "status": "For Review",
+      "assignee": "Unassigned",
+      "created": "2023-02-12T16:15:01.097-0800",
+      "updated": "2023-09-05T06:25:35.623-0700",
+      "days_since_created": 1163,
+      "days_since_updated": 959,
+      "cluster": "WiFi / hotspot"
+    },
+    {
+      "key": "M6-2500",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-2500",
+      "summary": "QAcafe HTTPS connections and WebSocket Ping failing",
+      "priority": "P3",
+      "status": "New",
+      "assignee": "Unassigned",
+      "created": "2023-08-24T14:18:58.144-0700",
+      "updated": "2023-09-13T15:47:14.252-0700",
+      "days_since_created": 971,
+      "days_since_updated": 951,
+      "cluster": "Mobile app / UI"
+    },
+    {
+      "key": "M6-2514",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-2514",
+      "summary": "UPProgramM6 - [IR-003] Unclear error message in \"Mobile\" app",
+      "priority": "P3",
+      "status": "Triage",
+      "assignee": "Michael Ling",
+      "created": "2023-09-06T02:39:05.217-0700",
+      "updated": "2023-09-13T17:02:35.362-0700",
+      "days_since_created": 958,
+      "days_since_updated": 950,
+      "cluster": "WiFi / hotspot"
+    },
+    {
+      "key": "M6-2513",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-2513",
+      "summary": "UPProgramM6 - [IR-002] Battery charging times",
+      "priority": "P3",
+      "status": "Triage",
+      "assignee": "Unassigned",
+      "created": "2023-09-06T02:39:00.427-0700",
+      "updated": "2023-09-13T19:47:24.044-0700",
+      "days_since_created": 958,
+      "days_since_updated": 950,
+      "cluster": "Firmware / FOTA"
+    },
+    {
+      "key": "M6-2498",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-2498",
+      "summary": "Swiapp crash (SIGSEGV) during repetitive APN switching test",
+      "priority": "P3",
+      "status": "Triage",
+      "assignee": "Xu (Leo) Lu",
+      "created": "2023-08-23T13:35:24.927-0700",
+      "updated": "2023-09-14T11:18:19.192-0700",
+      "days_since_created": 972,
+      "days_since_updated": 950,
+      "cluster": "Firmware / FOTA"
+    },
+    {
+      "key": "M6-2408",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-2408",
+      "summary": "check certificate and clean up expired one ",
+      "priority": "P3",
+      "status": "Open",
+      "assignee": "Yu (Amy) Han",
+      "created": "2023-07-19T14:46:48.298-0700",
+      "updated": "2023-09-15T18:43:02.807-0700",
+      "days_since_created": 1007,
+      "days_since_updated": 948,
+      "cluster": "Firmware / FOTA"
+    },
+    {
+      "key": "M6-1878",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-1878",
+      "summary": "revert [M6-1571]  Post-CS9 from qct 1.2",
+      "priority": "P4",
+      "status": "Open",
+      "assignee": "Unassigned",
+      "created": "2023-03-30T09:45:38.852-0700",
+      "updated": "2023-09-15T16:55:44.131-0700",
+      "days_since_created": 1118,
+      "days_since_updated": 948,
+      "cluster": "Other"
+    },
+    {
+      "key": "M6-2459",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-2459",
+      "summary": "Incorrect client IP when client use static IP ",
+      "priority": "P3",
+      "status": "Triage",
+      "assignee": "Xu (Leo) Lu",
+      "created": "2023-08-03T10:59:09.901-0700",
+      "updated": "2023-09-18T10:26:45.113-0700",
+      "days_since_created": 992,
+      "days_since_updated": 946,
+      "cluster": "WiFi / hotspot"
+    },
+    {
+      "key": "M6-1832",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-1832",
+      "summary": "Webupdater 7-day check for updates should be checked after midnight (local time)",
+      "priority": "P4",
+      "status": "New",
+      "assignee": "Unassigned",
+      "created": "2023-03-16T11:37:57.690-0700",
+      "updated": "2023-09-18T14:49:59.977-0700",
+      "days_since_created": 1132,
+      "days_since_updated": 946,
+      "cluster": "Firmware / FOTA"
+    },
+    {
+      "key": "M6-2523",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-2523",
+      "summary": "M6 APS and Telstra crashed on 400Mhz BW FR2 bands (n257 and n258) - MODEM - nr5g_ml1_common_band.c:1264   RFM_DEV::ERROR:Incorrect BW provided 144",
+      "priority": "P3",
+      "status": "Triage",
+      "assignee": "Jianfeng (Jeff) Shen",
+      "created": "2023-09-12T14:30:24.200-0700",
+      "updated": "2023-09-19T12:04:40.995-0700",
+      "days_since_created": 952,
+      "days_since_updated": 945,
+      "cluster": "5G / LTE connectivity"
+    },
+    {
+      "key": "M6-2489",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-2489",
+      "summary": "modem Crash: sys_m_smsm_mpss.c:284 err fatal notification received from TZ",
+      "priority": "P3",
+      "status": "New",
+      "assignee": "Unassigned",
+      "created": "2023-08-18T17:05:33.609-0700",
+      "updated": "2023-09-19T10:45:31.395-0700",
+      "days_since_created": 976,
+      "days_since_updated": 945,
+      "cluster": "5G / LTE connectivity"
+    },
+    {
+      "key": "M6-2099",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-2099",
+      "summary": "UECAP test with STC sim 419-04 no band is reported in nr or endc uecap info",
+      "priority": "P4",
+      "status": "New",
+      "assignee": "Unassigned",
+      "created": "2023-04-26T16:11:14.500-0700",
+      "updated": "2023-09-18T17:59:42.270-0700",
+      "days_since_created": 1090,
+      "days_since_updated": 945,
+      "cluster": "5G / LTE connectivity"
+    },
+    {
+      "key": "M6-1707",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-1707",
+      "summary": "Traveler - [IR-001] The username listed behind the router is confusing, and there is NO password",
+      "priority": "P3",
+      "status": "Triage",
+      "assignee": "Arodi Dalpathadu",
+      "created": "2023-02-28T23:39:26.264-0800",
+      "updated": "2023-09-20T17:17:02.384-0700",
+      "days_since_created": 1147,
+      "days_since_updated": 943,
+      "cluster": "WiFi / hotspot"
+    },
+    {
+      "key": "M6-2544",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-2544",
+      "summary": "M6 All - LCD thermal mitigation messaging improvements",
+      "priority": "P2",
+      "status": "New",
+      "assignee": "Michael Ling",
+      "created": "2023-09-27T17:36:13.891-0700",
+      "updated": "2023-09-28T00:32:10.170-0700",
+      "days_since_created": 936,
+      "days_since_updated": 936,
+      "cluster": "WiFi / hotspot"
+    },
+    {
+      "key": "M6-2541",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-2541",
+      "summary": "Device Crash during GTV: WLAN_HOST Crash -  WMA_DELETE_STA_REQ timed out, triggering recovery",
+      "priority": "P3",
+      "status": "Need Info",
+      "assignee": "Teddy Soetanto",
+      "created": "2023-09-27T13:26:32.312-0700",
+      "updated": "2023-09-28T09:53:38.871-0700",
+      "days_since_created": 937,
+      "days_since_updated": 936,
+      "cluster": "WiFi / hotspot"
+    },
+    {
+      "key": "M6-2548",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-2548",
+      "summary": "MR6450 Crash in the field: MODEM - lte_LL1_vpe_schdr_dl.c:2408   ** Truncated args: TDI_DBG: OWNER BIT NOT FLIPPED from demap for CA0, subfn 8, pp_idx: 0, dmp_ic|cc:0x   in part A",
+      "priority": "P3",
+      "status": "Triage",
+      "assignee": "Xiao Wu",
+      "created": "2023-09-29T14:10:53.810-0700",
+      "updated": "2023-10-04T15:29:52.972-0700",
+      "days_since_created": 935,
+      "days_since_updated": 930,
+      "cluster": "5G / LTE connectivity"
+    },
+    {
+      "key": "M6-2487",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-2487",
+      "summary": "Security: Not all TCP ports scanned from Zenmap on Ethernet offloading are filtered ports",
+      "priority": "P3",
+      "status": "To Be Fixed",
+      "assignee": "Sam Dai",
+      "created": "2023-08-18T10:34:51.814-0700",
+      "updated": "2023-10-04T13:56:39.538-0700",
+      "days_since_created": 977,
+      "days_since_updated": 930,
+      "cluster": "WiFi / hotspot"
+    },
+    {
+      "key": "M6-2384",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-2384",
+      "summary": "[FOTA] Replace linux socket function select() with poll()",
+      "priority": "P3",
+      "status": "New",
+      "assignee": "Unassigned",
+      "created": "2023-07-13T16:08:48.816-0700",
+      "updated": "2023-10-04T15:45:22.316-0700",
+      "days_since_created": 1012,
+      "days_since_updated": 930,
+      "cluster": "5G / LTE connectivity"
+    },
+    {
+      "key": "M6-2382",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-2382",
+      "summary": "[FOTA] Increase HTTP buffer size to speed up slow FOTA downloads",
+      "priority": "P3",
+      "status": "New",
+      "assignee": "Unassigned",
+      "created": "2023-07-12T18:41:03.524-0700",
+      "updated": "2023-10-04T15:47:14.440-0700",
+      "days_since_created": 1013,
+      "days_since_updated": 930,
+      "cluster": "5G / LTE connectivity"
+    },
+    {
+      "key": "M6-2334",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-2334",
+      "summary": "2.4GHz WiFi periodic throughput drops",
+      "priority": "P3",
+      "status": "Triage",
+      "assignee": "Xu (Leo) Lu",
+      "created": "2023-06-29T17:35:39.469-0700",
+      "updated": "2023-10-04T17:39:10.762-0700",
+      "days_since_created": 1026,
+      "days_since_updated": 929,
+      "cluster": "WiFi / hotspot"
+    },
+    {
+      "key": "M6-1458",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-1458",
+      "summary": "Telnet port 5502 for GPS issue",
+      "priority": "P4",
+      "status": "New",
+      "assignee": "Pauline Ng",
+      "created": "2022-12-16T18:48:02.520-0800",
+      "updated": "2023-10-04T21:57:18.905-0700",
+      "days_since_created": 1221,
+      "days_since_updated": 929,
+      "cluster": "Boot / reboot / crash"
+    },
+    {
+      "key": "M6-1457",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-1457",
+      "summary": "IPSEC pass through with multiple LAN clients using same VPN server ",
+      "priority": "P4",
+      "status": "New",
+      "assignee": "Unassigned",
+      "created": "2022-12-16T13:49:56.497-0800",
+      "updated": "2023-10-04T21:58:58.775-0700",
+      "days_since_created": 1222,
+      "days_since_updated": 929,
+      "cluster": "Mobile app / UI"
+    },
+    {
+      "key": "M6-1442",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-1442",
+      "summary": "DSFTargetLib.lib applied file from [M6-1357] , not from PostCs8",
+      "priority": "P4",
+      "status": "New",
+      "assignee": "Unassigned",
+      "created": "2022-12-14T16:19:32.477-0800",
+      "updated": "2023-10-04T21:56:39.322-0700",
+      "days_since_created": 1223,
+      "days_since_updated": 929,
+      "cluster": "Firmware / FOTA"
+    },
+    {
+      "key": "M6-1434",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-1434",
+      "summary": "[M5, M6] Disable MU-MIMO and OFDMA on MR5200 when using the device in Germany",
+      "priority": "P2",
+      "status": "New",
+      "assignee": "Unassigned",
+      "created": "2022-12-12T10:19:57.162-0800",
+      "updated": "2023-10-04T21:56:54.226-0700",
+      "days_since_created": 1226,
+      "days_since_updated": 929,
+      "cluster": "WiFi / hotspot"
+    },
+    {
+      "key": "M6-1433",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-1433",
+      "summary": "NVUP/NV Backup calling remote DX read/write before DX framework is ready",
+      "priority": "P3",
+      "status": "New",
+      "assignee": "Unassigned",
+      "created": "2022-12-09T17:53:05.589-0800",
+      "updated": "2023-10-04T21:58:37.950-0700",
+      "days_since_created": 1228,
+      "days_since_updated": 929,
+      "cluster": "5G / LTE connectivity"
+    },
+    {
+      "key": "M6-1426",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-1426",
+      "summary": "cdrouter_ssdp_1: test stuck and not responded",
+      "priority": "P4",
+      "status": "New",
+      "assignee": "Unassigned",
+      "created": "2022-12-07T17:08:19.411-0800",
+      "updated": "2023-10-04T21:59:12.403-0700",
+      "days_since_created": 1230,
+      "days_since_updated": 929,
+      "cluster": "Firmware / FOTA"
+    },
+    {
+      "key": "M6-1416",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-1416",
+      "summary": "M6-1404 Limit USB reverse current (i.e., when M6 is used to charge a cellphone) to 500mA",
+      "priority": "P4",
+      "status": "New",
+      "assignee": "Unassigned",
+      "created": "2022-12-05T09:17:06.694-0800",
+      "updated": "2023-10-04T21:57:36.666-0700",
+      "days_since_created": 1233,
+      "days_since_updated": 929,
+      "cluster": "Firmware / FOTA"
+    },
+    {
+      "key": "M6-1414",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-1414",
+      "summary": "device driver enumeration cause yellow bang",
+      "priority": "P4",
+      "status": "New",
+      "assignee": "Unassigned",
+      "created": "2022-12-02T09:23:23.162-0800",
+      "updated": "2023-10-04T21:59:32.445-0700",
+      "days_since_created": 1236,
+      "days_since_updated": 929,
+      "cluster": "Firmware / FOTA"
+    },
+    {
+      "key": "M6-1399",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-1399",
+      "summary": "Get audit2allow tool to work on Ubuntu 18 linux box",
+      "priority": "P3",
+      "status": "New",
+      "assignee": "Unassigned",
+      "created": "2022-11-24T13:22:25.538-0800",
+      "updated": "2023-10-04T21:58:37.776-0700",
+      "days_since_created": 1244,
+      "days_since_updated": 929,
+      "cluster": "Mobile app / UI"
+    },
+    {
+      "key": "M6-1394",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-1394",
+      "summary": "First inter-processor DX/NV write may fail on system start up",
+      "priority": "P3",
+      "status": "New",
+      "assignee": "Jim Wong",
+      "created": "2022-11-23T19:46:10.421-0800",
+      "updated": "2023-10-04T21:57:19.253-0700",
+      "days_since_created": 1244,
+      "days_since_updated": 929,
+      "cluster": "Mobile app / UI"
+    },
+    {
+      "key": "M6-1389",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-1389",
+      "summary": "New AVC Denials",
+      "priority": "P4",
+      "status": "New",
+      "assignee": "Unassigned",
+      "created": "2022-11-22T14:31:13.847-0800",
+      "updated": "2023-10-04T21:58:44.080-0700",
+      "days_since_created": 1246,
+      "days_since_updated": 929,
+      "cluster": "Firmware / FOTA"
+    },
+    {
+      "key": "M6-1356",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-1356",
+      "summary": "Telnet port 5510 fails after repetitive cfun 0/1",
+      "priority": "P3",
+      "status": "Triage",
+      "assignee": "Pauline Ng",
+      "created": "2022-11-07T10:53:57.326-0800",
+      "updated": "2023-10-04T21:58:30.028-0700",
+      "days_since_created": 1261,
+      "days_since_updated": 929,
+      "cluster": "Ethernet / passthrough"
+    },
+    {
+      "key": "M6-1331",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-1331",
+      "summary": "M6 STC: UECap mismatches",
+      "priority": "P4",
+      "status": "New",
+      "assignee": "Michael Ling",
+      "created": "2022-10-31T14:03:28.342-0700",
+      "updated": "2023-10-04T21:58:41.442-0700",
+      "days_since_created": 1268,
+      "days_since_updated": 929,
+      "cluster": "5G / LTE connectivity"
+    },
+    {
+      "key": "M6-1304",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-1304",
+      "summary": "Issue with QMI notification for SMS full of ATT skus",
+      "priority": "P3",
+      "status": "Triage",
+      "assignee": "Robert (Rob) Tyson",
+      "created": "2022-10-27T13:42:46.222-0700",
+      "updated": "2023-10-04T21:57:18.688-0700",
+      "days_since_created": 1272,
+      "days_since_updated": 929,
+      "cluster": "5G / LTE connectivity"
+    },
+    {
+      "key": "M6-1274",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-1274",
+      "summary": "NV backup files needs to be packed",
+      "priority": "P4",
+      "status": "New",
+      "assignee": "Michael Ling",
+      "created": "2022-10-24T14:36:22.467-0700",
+      "updated": "2023-10-04T21:58:44.269-0700",
+      "days_since_created": 1275,
+      "days_since_updated": 929,
+      "cluster": "Other"
+    },
+    {
+      "key": "M6-1254",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-1254",
+      "summary": "dnsmasq uses user \"nobody\"",
+      "priority": "P4",
+      "status": "Triage",
+      "assignee": "Xu (Leo) Lu",
+      "created": "2022-10-21T09:03:31.636-0700",
+      "updated": "2023-10-04T21:59:11.837-0700",
+      "days_since_created": 1278,
+      "days_since_updated": 929,
+      "cluster": "Mobile app / UI"
+    },
+    {
+      "key": "M6-1204",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-1204",
+      "summary": "Skip eroption check for NBO",
+      "priority": "P4",
+      "status": "Triage",
+      "assignee": "Unassigned",
+      "created": "2022-10-14T14:30:03.572-0700",
+      "updated": "2023-10-04T21:58:41.077-0700",
+      "days_since_created": 1285,
+      "days_since_updated": 929,
+      "cluster": "5G / LTE connectivity"
+    },
+    {
+      "key": "M6-1203",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-1203",
+      "summary": "Need string printed on LCD to indicate crash dump downloading state",
+      "priority": "P4",
+      "status": "Triage",
+      "assignee": "Unassigned",
+      "created": "2022-10-14T14:28:35.870-0700",
+      "updated": "2023-10-04T21:58:17.714-0700",
+      "days_since_created": 1285,
+      "days_since_updated": 929,
+      "cluster": "Boot / reboot / crash"
+    },
+    {
+      "key": "M6-1198",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-1198",
+      "summary": "Wifi offloading : scan list disappears after entering wrong password",
+      "priority": "P3",
+      "status": "Triage",
+      "assignee": "Xu (Leo) Lu",
+      "created": "2022-10-13T14:49:13.162-0700",
+      "updated": "2023-10-04T21:56:17.999-0700",
+      "days_since_created": 1286,
+      "days_since_updated": 929,
+      "cluster": "WiFi / hotspot"
+    },
+    {
+      "key": "M6-1026",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-1026",
+      "summary": "[Feedback from Patrick Lo] - Optimal device placement",
+      "priority": "P2",
+      "status": "New",
+      "assignee": "Arodi Dalpathadu",
+      "created": "2022-10-03T18:29:49.002-0700",
+      "updated": "2023-10-04T21:56:36.875-0700",
+      "days_since_created": 1295,
+      "days_since_updated": 929,
+      "cluster": "WiFi / hotspot"
+    },
+    {
+      "key": "M6-972",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-972",
+      "summary": "WebUI should show different cells with same name, but different RAT",
+      "priority": "P3",
+      "status": "New",
+      "assignee": "Jianfeng (Jeff) Shen",
+      "created": "2022-09-09T19:25:20.364-0700",
+      "updated": "2023-10-04T21:56:05.161-0700",
+      "days_since_created": 1319,
+      "days_since_updated": 929,
+      "cluster": "5G / LTE connectivity"
+    },
+    {
+      "key": "M6-769",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-769",
+      "summary": "Clean up gnutls for security issues found in M6-757",
+      "priority": "P4",
+      "status": "To Be Fixed",
+      "assignee": "Byeongguk Kwak",
+      "created": "2022-07-20T15:45:19.078-0700",
+      "updated": "2023-10-04T21:59:15.904-0700",
+      "days_since_created": 1371,
+      "days_since_updated": 929,
+      "cluster": "Firmware / FOTA"
+    },
+    {
+      "key": "M6-768",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-768",
+      "summary": "Create GPS TCP PORT Configuration feature to allow end user to change the GPS TCP broadcast port.  ",
+      "priority": "P4",
+      "status": "New",
+      "assignee": "Michael Ling",
+      "created": "2022-07-20T14:27:20.194-0700",
+      "updated": "2023-10-04T21:59:35.320-0700",
+      "days_since_created": 1371,
+      "days_since_updated": 929,
+      "cluster": "WiFi / hotspot"
+    },
+    {
+      "key": "M6-764",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-764",
+      "summary": "cdrouter_firewall_508: outbound packets are still forwarded when source address is not a prefix of the interior network (QA Cafe)",
+      "priority": "P3",
+      "status": "Triage",
+      "assignee": "Moiz Lokhandwala",
+      "created": "2022-07-19T15:27:43.887-0700",
+      "updated": "2023-10-04T21:58:21.358-0700",
+      "days_since_created": 1372,
+      "days_since_updated": 929,
+      "cluster": "WiFi / hotspot"
+    },
+    {
+      "key": "M6-748",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-748",
+      "summary": "Add higher WiFi power level support (same as we are implementing in the retail SKU)",
+      "priority": "P3",
+      "status": "New",
+      "assignee": "Michael Ling",
+      "created": "2022-07-11T15:30:02.198-0700",
+      "updated": "2023-10-04T21:59:20.539-0700",
+      "days_since_created": 1380,
+      "days_since_updated": 929,
+      "cluster": "WiFi / hotspot"
+    },
+    {
+      "key": "M6-720",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-720",
+      "summary": "Device fail to establish connection with IPSEC gateway (over 10 wifi clients)",
+      "priority": "P4",
+      "status": "Triage",
+      "assignee": "Jim Wong",
+      "created": "2022-06-29T10:23:30.175-0700",
+      "updated": "2023-10-04T21:59:35.858-0700",
+      "days_since_created": 1392,
+      "days_since_updated": 929,
+      "cluster": "WiFi / hotspot"
+    },
+    {
+      "key": "M6-696",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-696",
+      "summary": "[Optus][MR6110] Show more 5G RF details in LCD and WebUI",
+      "priority": "P4",
+      "status": "New",
+      "assignee": "Michael Ling",
+      "created": "2022-06-19T22:22:27.221-0700",
+      "updated": "2023-10-04T21:56:28.065-0700",
+      "days_since_created": 1401,
+      "days_since_updated": 929,
+      "cluster": "5G / LTE connectivity"
+    },
+    {
+      "key": "M6-690",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-690",
+      "summary": "Review Netgear apss code to see if there is some script  not working",
+      "priority": "P4",
+      "status": "New",
+      "assignee": "Unassigned",
+      "created": "2022-06-17T22:38:46.178-0700",
+      "updated": "2023-10-04T21:58:40.719-0700",
+      "days_since_created": 1403,
+      "days_since_updated": 929,
+      "cluster": "Ethernet / passthrough"
+    },
+    {
+      "key": "M6-682",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-682",
+      "summary": "Armor support on NA retail",
+      "priority": "P4",
+      "status": "New",
+      "assignee": "Unassigned",
+      "created": "2022-06-15T09:25:02.241-0700",
+      "updated": "2023-10-04T21:58:27.340-0700",
+      "days_since_created": 1406,
+      "days_since_updated": 929,
+      "cluster": "WiFi / hotspot"
+    }
+  ],
+  "oldest_open_tickets": [
+    {
+      "key": "M6-142",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-142",
+      "summary": "Create DX group Wlan.WlanAdv",
+      "priority": "P3",
+      "status": "New",
+      "assignee": "Unassigned",
+      "created": "2021-12-21T11:42:38.545-0800",
+      "updated": "2023-10-26T08:34:53.033-0700",
+      "days_since_created": 1582,
+      "days_since_updated": 908,
+      "cluster": "WiFi / hotspot"
+    },
+    {
+      "key": "M6-205",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-205",
+      "summary": "Security Centrifuge: Multiple expired certificates ",
+      "priority": "P3",
+      "status": "New",
+      "assignee": "Michael Ling",
+      "created": "2022-01-31T10:15:25.124-0800",
+      "updated": "2023-10-04T22:04:54.800-0700",
+      "days_since_created": 1541,
+      "days_since_updated": 929,
+      "cluster": "VPN / security"
+    },
+    {
+      "key": "M6-203",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-203",
+      "summary": "Security Centrifuge: 3 Private Keys found",
+      "priority": "P3",
+      "status": "Triage",
+      "assignee": "Unassigned",
+      "created": "2022-01-31T10:05:56.409-0800",
+      "updated": "2023-10-04T22:05:22.649-0700",
+      "days_since_created": 1541,
+      "days_since_updated": 929,
+      "cluster": "VPN / security"
+    },
+    {
+      "key": "M6-263",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-263",
+      "summary": "Power Manager FW changes (part 2), adding support for custom profiles",
+      "priority": "P3",
+      "status": "New",
+      "assignee": "Xiao Wu",
+      "created": "2022-02-14T14:57:51.010-0800",
+      "updated": "2023-10-04T22:05:22.454-0700",
+      "days_since_created": 1526,
+      "days_since_updated": 929,
+      "cluster": "Boot / reboot / crash"
+    },
+    {
+      "key": "M6-271",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-271",
+      "summary": "Telstra Issue #30345: [NITZ] Device fails to update the time as per day light savings.",
+      "priority": "P3",
+      "status": "Triage",
+      "assignee": "Unassigned",
+      "created": "2022-02-15T19:24:04.144-0800",
+      "updated": "2024-03-21T17:28:39.433-0700",
+      "days_since_created": 1525,
+      "days_since_updated": 760,
+      "cluster": "Firmware / FOTA"
+    },
+    {
+      "key": "M6-301",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-301",
+      "summary": "Directories do not have correct permissions",
+      "priority": "P3",
+      "status": "For Review",
+      "assignee": "Unassigned",
+      "created": "2022-02-23T15:48:19.755-0800",
+      "updated": "2026-01-20T07:49:02.611-0800",
+      "days_since_created": 1517,
+      "days_since_updated": 91,
+      "cluster": "Boot / reboot / crash"
+    },
+    {
+      "key": "M6-316",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-316",
+      "summary": "Add SA band control for FirstNet",
+      "priority": "P4",
+      "status": "New",
+      "assignee": "Unassigned",
+      "created": "2022-02-25T09:51:25.299-0800",
+      "updated": "2023-10-04T22:04:49.663-0700",
+      "days_since_created": 1516,
+      "days_since_updated": 929,
+      "cluster": "5G / LTE connectivity"
+    },
+    {
+      "key": "M6-323",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-323",
+      "summary": "Not directed to WebUI outside of schedule rule ",
+      "priority": "P4",
+      "status": "New",
+      "assignee": "Michael Ling",
+      "created": "2022-02-25T17:54:32.802-0800",
+      "updated": "2023-10-04T22:04:37.650-0700",
+      "days_since_created": 1515,
+      "days_since_updated": 929,
+      "cluster": "Mobile app / UI"
+    },
+    {
+      "key": "M6-370",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-370",
+      "summary": "USB interface still have internet access after set to charge only",
+      "priority": "P4",
+      "status": "New",
+      "assignee": "Michael Ling",
+      "created": "2022-03-04T16:46:35.592-0800",
+      "updated": "2023-10-04T22:04:55.233-0700",
+      "days_since_created": 1508,
+      "days_since_updated": 929,
+      "cluster": "Mobile app / UI"
+    },
+    {
+      "key": "M6-381",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-381",
+      "summary": "Sync with xdm server to clear fail/successful FOTA sessions",
+      "priority": "P4",
+      "status": "New",
+      "assignee": "Jim Wong",
+      "created": "2022-03-07T12:18:22.078-0800",
+      "updated": "2023-10-04T22:04:40.836-0700",
+      "days_since_created": 1506,
+      "days_since_updated": 929,
+      "cluster": "Firmware / FOTA"
+    },
+    {
+      "key": "M6-379",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-379",
+      "summary": "Disallow FOTA Check for Update if device is sending a status update message (both WU and FOTA)",
+      "priority": "P4",
+      "status": "New",
+      "assignee": "Jim Wong",
+      "created": "2022-03-07T11:19:12.443-0800",
+      "updated": "2023-10-04T22:04:59.225-0700",
+      "days_since_created": 1506,
+      "days_since_updated": 929,
+      "cluster": "Firmware / FOTA"
+    },
+    {
+      "key": "M6-428",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-428",
+      "summary": "LCD and Web UI needs to be updated to show \"check for update not ready\" at start up",
+      "priority": "P4",
+      "status": "New",
+      "assignee": "Unassigned",
+      "created": "2022-03-17T14:20:01.399-0700",
+      "updated": "2023-10-04T22:05:37.206-0700",
+      "days_since_created": 1496,
+      "days_since_updated": 929,
+      "cluster": "Firmware / FOTA"
+    },
+    {
+      "key": "M6-429",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-429",
+      "summary": "FOTA package install from device-initiated FOTA could delay the Check for Update button for 10 minutes on next start up",
+      "priority": "P4",
+      "status": "New",
+      "assignee": "Unassigned",
+      "created": "2022-03-17T18:21:56.493-0700",
+      "updated": "2023-10-04T22:05:05.297-0700",
+      "days_since_created": 1495,
+      "days_since_updated": 929,
+      "cluster": "Firmware / FOTA"
+    },
+    {
+      "key": "M6-440",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-440",
+      "summary": "After 48 hours in stability test, battery charging source = NONE",
+      "priority": "P3",
+      "status": "Triage",
+      "assignee": "Michael Ling",
+      "created": "2022-03-21T14:47:23.587-0700",
+      "updated": "2023-10-04T22:04:26.457-0700",
+      "days_since_created": 1492,
+      "days_since_updated": 929,
+      "cluster": "WiFi / hotspot"
+    },
+    {
+      "key": "M6-446",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-446",
+      "summary": "Unable to ping IPv6 when the DUT is using ETH offloading",
+      "priority": "P4",
+      "status": "Open",
+      "assignee": "Unassigned",
+      "created": "2022-03-22T16:53:49.023-0700",
+      "updated": "2023-10-04T22:05:45.265-0700",
+      "days_since_created": 1490,
+      "days_since_updated": 929,
+      "cluster": "WiFi / hotspot"
+    },
+    {
+      "key": "M6-452",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-452",
+      "summary": "Power Manager - tracking ATT tester request to provide custom profile",
+      "priority": "P3",
+      "status": "New",
+      "assignee": "Unassigned",
+      "created": "2022-03-23T18:57:50.299-0700",
+      "updated": "2023-10-04T22:05:53.352-0700",
+      "days_since_created": 1489,
+      "days_since_updated": 929,
+      "cluster": "Firmware / FOTA"
+    },
+    {
+      "key": "M6-482",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-482",
+      "summary": "Additional selinux policies (Mar 29)",
+      "priority": "P4",
+      "status": "New",
+      "assignee": "Jim Wong",
+      "created": "2022-03-29T23:36:07.019-0700",
+      "updated": "2023-10-04T21:58:09.147-0700",
+      "days_since_created": 1483,
+      "days_since_updated": 929,
+      "cluster": "Other"
+    },
+    {
+      "key": "M6-537",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-537",
+      "summary": "DX wwan.bandregioncurrent is incorrect when using FirstNet SIM",
+      "priority": "P4",
+      "status": "New",
+      "assignee": "Jim Wong",
+      "created": "2022-04-12T23:58:58.172-0700",
+      "updated": "2023-10-04T21:56:20.266-0700",
+      "days_since_created": 1469,
+      "days_since_updated": 929,
+      "cluster": "5G / LTE connectivity"
+    },
+    {
+      "key": "M6-562",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-562",
+      "summary": "Add IPv6 support to Telstra data usage queries to MDUM ",
+      "priority": "P4",
+      "status": "New",
+      "assignee": "Moiz Lokhandwala",
+      "created": "2022-04-21T17:20:30.384-0700",
+      "updated": "2025-05-30T03:20:53.480-0700",
+      "days_since_created": 1460,
+      "days_since_updated": 326,
+      "cluster": "Firmware / FOTA"
+    },
+    {
+      "key": "M6-570",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-570",
+      "summary": "On IPV6 PDP or IPV4V6 PDP cannot access webui using hostname",
+      "priority": "P4",
+      "status": "Open",
+      "assignee": "Unassigned",
+      "created": "2022-04-26T16:28:38.719-0700",
+      "updated": "2023-10-04T21:55:59.976-0700",
+      "days_since_created": 1455,
+      "days_since_updated": 929,
+      "cluster": "Boot / reboot / crash"
+    },
+    {
+      "key": "M6-618",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-618",
+      "summary": "Swiapp crash during Anritsu LTE CA combo testing ",
+      "priority": "P3",
+      "status": "New",
+      "assignee": "Sean Tam",
+      "created": "2022-05-26T11:58:28.701-0700",
+      "updated": "2023-10-04T21:58:20.109-0700",
+      "days_since_created": 1426,
+      "days_since_updated": 929,
+      "cluster": "5G / LTE connectivity"
+    },
+    {
+      "key": "M6-624",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-624",
+      "summary": "Swiapp crash during repetitive scheduler overnight test (--Abort--IPC open (b) failed)",
+      "priority": "P3",
+      "status": "Triage",
+      "assignee": "Jianfeng (Jeff) Shen",
+      "created": "2022-05-27T10:39:58.662-0700",
+      "updated": "2024-03-14T16:21:52.156-0700",
+      "days_since_created": 1425,
+      "days_since_updated": 767,
+      "cluster": "Boot / reboot / crash"
+    },
+    {
+      "key": "M6-648",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-648",
+      "summary": "When device is on IPv6 only and connected to wifi extender, client cannot access internet through ETH from wifi extender",
+      "priority": "P3",
+      "status": "Triage",
+      "assignee": "Yunlan Gu",
+      "created": "2022-06-02T16:30:34.031-0700",
+      "updated": "2023-10-04T21:56:27.872-0700",
+      "days_since_created": 1418,
+      "days_since_updated": 929,
+      "cluster": "WiFi / hotspot"
+    },
+    {
+      "key": "M6-657",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-657",
+      "summary": "Device does not restart after restoring backup file when doing it repetitively",
+      "priority": "P3",
+      "status": "Triage",
+      "assignee": "Jim Wong",
+      "created": "2022-06-07T10:14:27.983-0700",
+      "updated": "2023-10-04T21:56:35.678-0700",
+      "days_since_created": 1414,
+      "days_since_updated": 929,
+      "cluster": "Boot / reboot / crash"
+    },
+    {
+      "key": "M6-672",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-672",
+      "summary": "Device can't go into Standby Mode with Ethernet enabled",
+      "priority": "P3",
+      "status": "New",
+      "assignee": "Michael Ling",
+      "created": "2022-06-13T13:05:28.924-0700",
+      "updated": "2023-10-04T21:58:43.301-0700",
+      "days_since_created": 1408,
+      "days_since_updated": 929,
+      "cluster": "Ethernet / passthrough"
+    },
+    {
+      "key": "M6-682",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-682",
+      "summary": "Armor support on NA retail",
+      "priority": "P4",
+      "status": "New",
+      "assignee": "Unassigned",
+      "created": "2022-06-15T09:25:02.241-0700",
+      "updated": "2023-10-04T21:58:27.340-0700",
+      "days_since_created": 1406,
+      "days_since_updated": 929,
+      "cluster": "WiFi / hotspot"
+    },
+    {
+      "key": "M6-680",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-680",
+      "summary": "Changing the toggle button for some of the feature (Ethernet, airplane mode)",
+      "priority": "P3",
+      "status": "New",
+      "assignee": "Unassigned",
+      "created": "2022-06-15T09:19:47.258-0700",
+      "updated": "2023-10-04T21:58:48.180-0700",
+      "days_since_created": 1406,
+      "days_since_updated": 929,
+      "cluster": "Boot / reboot / crash"
+    },
+    {
+      "key": "M6-676",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-676",
+      "summary": "device gets stuck with AT&T animation logo during boot up after power manager profile change",
+      "priority": "P3",
+      "status": "Triage",
+      "assignee": "Razieh (Tammy) Nekouasl",
+      "created": "2022-06-15T00:34:41.722-0700",
+      "updated": "2023-10-04T21:59:16.545-0700",
+      "days_since_created": 1406,
+      "days_since_updated": 929,
+      "cluster": "Boot / reboot / crash"
+    },
+    {
+      "key": "M6-690",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-690",
+      "summary": "Review Netgear apss code to see if there is some script  not working",
+      "priority": "P4",
+      "status": "New",
+      "assignee": "Unassigned",
+      "created": "2022-06-17T22:38:46.178-0700",
+      "updated": "2023-10-04T21:58:40.719-0700",
+      "days_since_created": 1403,
+      "days_since_updated": 929,
+      "cluster": "Ethernet / passthrough"
+    },
+    {
+      "key": "M6-696",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-696",
+      "summary": "[Optus][MR6110] Show more 5G RF details in LCD and WebUI",
+      "priority": "P4",
+      "status": "New",
+      "assignee": "Michael Ling",
+      "created": "2022-06-19T22:22:27.221-0700",
+      "updated": "2023-10-04T21:56:28.065-0700",
+      "days_since_created": 1401,
+      "days_since_updated": 929,
+      "cluster": "5G / LTE connectivity"
+    },
+    {
+      "key": "M6-720",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-720",
+      "summary": "Device fail to establish connection with IPSEC gateway (over 10 wifi clients)",
+      "priority": "P4",
+      "status": "Triage",
+      "assignee": "Jim Wong",
+      "created": "2022-06-29T10:23:30.175-0700",
+      "updated": "2023-10-04T21:59:35.858-0700",
+      "days_since_created": 1392,
+      "days_since_updated": 929,
+      "cluster": "WiFi / hotspot"
+    },
+    {
+      "key": "M6-748",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-748",
+      "summary": "Add higher WiFi power level support (same as we are implementing in the retail SKU)",
+      "priority": "P3",
+      "status": "New",
+      "assignee": "Michael Ling",
+      "created": "2022-07-11T15:30:02.198-0700",
+      "updated": "2023-10-04T21:59:20.539-0700",
+      "days_since_created": 1380,
+      "days_since_updated": 929,
+      "cluster": "WiFi / hotspot"
+    },
+    {
+      "key": "M6-745",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-745",
+      "summary": "remove WiFi QR code when WiFi Display (SSID and passphrase) is turned off",
+      "priority": "P3",
+      "status": "New",
+      "assignee": "Michael Ling",
+      "created": "2022-07-11T15:16:58.025-0700",
+      "updated": "2026-01-22T15:11:52.993-0800",
+      "days_since_created": 1380,
+      "days_since_updated": 88,
+      "cluster": "WiFi / hotspot"
+    },
+    {
+      "key": "M6-757",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-757",
+      "summary": "July 12 - Security Centrifuge: Multiple critical (score > 9) CVEs ",
+      "priority": "P2",
+      "status": "Open",
+      "assignee": "Michael Ling",
+      "created": "2022-07-14T17:11:43.748-0700",
+      "updated": "2024-04-22T11:34:18.543-0700",
+      "days_since_created": 1376,
+      "days_since_updated": 729,
+      "cluster": "Firmware / FOTA"
+    },
+    {
+      "key": "M6-764",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-764",
+      "summary": "cdrouter_firewall_508: outbound packets are still forwarded when source address is not a prefix of the interior network (QA Cafe)",
+      "priority": "P3",
+      "status": "Triage",
+      "assignee": "Moiz Lokhandwala",
+      "created": "2022-07-19T15:27:43.887-0700",
+      "updated": "2023-10-04T21:58:21.358-0700",
+      "days_since_created": 1372,
+      "days_since_updated": 929,
+      "cluster": "WiFi / hotspot"
+    },
+    {
+      "key": "M6-769",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-769",
+      "summary": "Clean up gnutls for security issues found in M6-757",
+      "priority": "P4",
+      "status": "To Be Fixed",
+      "assignee": "Byeongguk Kwak",
+      "created": "2022-07-20T15:45:19.078-0700",
+      "updated": "2023-10-04T21:59:15.904-0700",
+      "days_since_created": 1371,
+      "days_since_updated": 929,
+      "cluster": "Firmware / FOTA"
+    },
+    {
+      "key": "M6-768",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-768",
+      "summary": "Create GPS TCP PORT Configuration feature to allow end user to change the GPS TCP broadcast port.  ",
+      "priority": "P4",
+      "status": "New",
+      "assignee": "Michael Ling",
+      "created": "2022-07-20T14:27:20.194-0700",
+      "updated": "2023-10-04T21:59:35.320-0700",
+      "days_since_created": 1371,
+      "days_since_updated": 929,
+      "cluster": "WiFi / hotspot"
+    },
+    {
+      "key": "M6-838",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-838",
+      "summary": "Slider - [IR-036] IP Address Changed",
+      "priority": "P3",
+      "status": "For Review",
+      "assignee": "Sandy Chu",
+      "created": "2022-08-09T08:24:01.893-0700",
+      "updated": "2025-05-28T08:36:19.926-0700",
+      "days_since_created": 1351,
+      "days_since_updated": 328,
+      "cluster": "5G / LTE connectivity"
+    },
+    {
+      "key": "M6-972",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-972",
+      "summary": "WebUI should show different cells with same name, but different RAT",
+      "priority": "P3",
+      "status": "New",
+      "assignee": "Jianfeng (Jeff) Shen",
+      "created": "2022-09-09T19:25:20.364-0700",
+      "updated": "2023-10-04T21:56:05.161-0700",
+      "days_since_created": 1319,
+      "days_since_updated": 929,
+      "cluster": "5G / LTE connectivity"
+    },
+    {
+      "key": "M6-991",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-991",
+      "summary": "Fix new roaming logic to support retail SIM",
+      "priority": "P2",
+      "status": "For Review",
+      "assignee": "Xiao Wu",
+      "created": "2022-09-21T14:21:38.391-0700",
+      "updated": "2023-12-07T10:21:48.990-0800",
+      "days_since_created": 1308,
+      "days_since_updated": 866,
+      "cluster": "APN / SIM / carrier"
+    },
+    {
+      "key": "M6-1008",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-1008",
+      "summary": "BB PCS8 FW 10.04.13.x / above higher current during battery life streaming",
+      "priority": "P3",
+      "status": "Triage",
+      "assignee": "Michael Ling",
+      "created": "2022-09-28T10:33:25.205-0700",
+      "updated": "2024-04-22T11:10:20.139-0700",
+      "days_since_created": 1301,
+      "days_since_updated": 729,
+      "cluster": "WiFi / hotspot"
+    },
+    {
+      "key": "M6-1007",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-1007",
+      "summary": "\"5G\" symbol displayed during boot needs additional text",
+      "priority": "P3",
+      "status": "New",
+      "assignee": "Unassigned",
+      "created": "2022-09-27T17:29:08.863-0700",
+      "updated": "2024-03-15T11:24:50.996-0700",
+      "days_since_created": 1301,
+      "days_since_updated": 767,
+      "cluster": "5G / LTE connectivity"
+    },
+    {
+      "key": "M6-1021",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-1021",
+      "summary": "Low USB -> 2.5G ETH UDP tput",
+      "priority": "P3",
+      "status": "Triage",
+      "assignee": "Jim Wong",
+      "created": "2022-09-30T14:57:07.267-0700",
+      "updated": "2024-05-31T11:45:48.030-0700",
+      "days_since_created": 1299,
+      "days_since_updated": 690,
+      "cluster": "5G / LTE connectivity"
+    },
+    {
+      "key": "M6-1026",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-1026",
+      "summary": "[Feedback from Patrick Lo] - Optimal device placement",
+      "priority": "P2",
+      "status": "New",
+      "assignee": "Arodi Dalpathadu",
+      "created": "2022-10-03T18:29:49.002-0700",
+      "updated": "2023-10-04T21:56:36.875-0700",
+      "days_since_created": 1295,
+      "days_since_updated": 929,
+      "cluster": "WiFi / hotspot"
+    },
+    {
+      "key": "M6-1047",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-1047",
+      "summary": "SliderII - [IR-016] Link in Messages is not clickable using Netgear app",
+      "priority": "P3",
+      "status": "Open",
+      "assignee": "Unassigned",
+      "created": "2022-10-05T01:24:35.840-0700",
+      "updated": "2024-03-15T14:34:02.615-0700",
+      "days_since_created": 1294,
+      "days_since_updated": 767,
+      "cluster": "WiFi / hotspot"
+    },
+    {
+      "key": "M6-1046",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-1046",
+      "summary": "SliderII - [IR-015] From Netgear app it is not possible to copy message",
+      "priority": "P3",
+      "status": "Open",
+      "assignee": "Unassigned",
+      "created": "2022-10-05T01:24:28.729-0700",
+      "updated": "2024-03-15T14:25:26.607-0700",
+      "days_since_created": 1294,
+      "days_since_updated": 767,
+      "cluster": "WiFi / hotspot"
+    },
+    {
+      "key": "M6-1124",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-1124",
+      "summary": "SliderII - [IR-087] Wifi to mobile data failover not working",
+      "priority": "P2",
+      "status": "To Be Fixed",
+      "assignee": "Jaydon Alexis",
+      "created": "2022-10-08T18:21:50.492-0700",
+      "updated": "2024-04-22T18:16:56.416-0700",
+      "days_since_created": 1290,
+      "days_since_updated": 728,
+      "cluster": "WiFi / hotspot"
+    },
+    {
+      "key": "M6-1198",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-1198",
+      "summary": "Wifi offloading : scan list disappears after entering wrong password",
+      "priority": "P3",
+      "status": "Triage",
+      "assignee": "Xu (Leo) Lu",
+      "created": "2022-10-13T14:49:13.162-0700",
+      "updated": "2023-10-04T21:56:17.999-0700",
+      "days_since_created": 1286,
+      "days_since_updated": 929,
+      "cluster": "WiFi / hotspot"
+    },
+    {
+      "key": "M6-1204",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-1204",
+      "summary": "Skip eroption check for NBO",
+      "priority": "P4",
+      "status": "Triage",
+      "assignee": "Unassigned",
+      "created": "2022-10-14T14:30:03.572-0700",
+      "updated": "2023-10-04T21:58:41.077-0700",
+      "days_since_created": 1285,
+      "days_since_updated": 929,
+      "cluster": "5G / LTE connectivity"
+    },
+    {
+      "key": "M6-1203",
+      "url": "https://netgearcloud.atlassian.net/browse/M6-1203",
+      "summary": "Need string printed on LCD to indicate crash dump downloading state",
+      "priority": "P4",
+      "status": "Triage",
+      "assignee": "Unassigned",
+      "created": "2022-10-14T14:28:35.870-0700",
+      "updated": "2023-10-04T21:58:17.714-0700",
+      "days_since_created": 1285,
+      "days_since_updated": 929,
+      "cluster": "Boot / reboot / crash"
+    }
+  ],
+  "issue_clusters": [
+    {
+      "cluster": "Firmware / FOTA",
+      "total": 845,
+      "open": 109,
+      "stale": 109,
+      "by_priority": {
+        "P4": 352,
+        "P3": 272,
+        "P2": 148,
+        "P1": 63,
+        "P0": 10
+      },
+      "top_open_tickets": [
+        {
+          "key": "M6-2861",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2861",
+          "summary": "MH3110-111EUS: JSC MCP with DC2419 failed at T1, issue due to ONFI parameter",
+          "priority": "P0",
+          "status": "Ready To Verify",
+          "created": "2025-03-20T13:27:13.314-0700",
+          "updated": "2025-03-31T18:06:25.768-0700",
+          "days_since_created": 397,
+          "is_stale": true
+        },
+        {
+          "key": "M6-2789",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2789",
+          "summary": "CI build server temporarily can't get write access to /pkg/sectools/glue/latest",
+          "priority": "P0",
+          "status": "For Review",
+          "created": "2024-11-07T14:24:04.730-0800",
+          "updated": "2024-12-05T13:28:24.294-0800",
+          "days_since_created": 530,
+          "is_stale": true
+        },
+        {
+          "key": "M6-2709",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2709",
+          "summary": "WebUpdater updates failing on a significant percentage of devices in field",
+          "priority": "P0",
+          "status": "New",
+          "created": "2024-06-13T11:35:09.139-0700",
+          "updated": "2024-10-04T23:41:48.720-0700",
+          "days_since_created": 677,
+          "is_stale": true
+        },
+        {
+          "key": "M6-2989",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2989",
+          "summary": "[MR6110-111AUS] FAILOVER_IPV4_PTARGETS-0 mismatch introduced after WU and FR",
+          "priority": "P1",
+          "status": "Triage",
+          "created": "2025-08-25T14:40:46.981-0700",
+          "updated": "2026-01-20T10:42:52.960-0800",
+          "days_since_created": 239,
+          "is_stale": true
+        },
+        {
+          "key": "M6-2982",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2982",
+          "summary": "[WebUI][EU-RED][AUM-1-2] Remove unnecessary Guest access to web symbols",
+          "priority": "P1",
+          "status": "Triage",
+          "created": "2025-08-06T12:56:41.551-0700",
+          "updated": "2025-08-06T13:43:07.753-0700",
+          "days_since_created": 258,
+          "is_stale": true
+        },
+        {
+          "key": "M6-2979",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2979",
+          "summary": "Fail to get future update in offload mode with ipv6",
+          "priority": "P1",
+          "status": "Open",
+          "created": "2025-07-24T16:21:25.579-0700",
+          "updated": "2026-02-03T10:12:35.699-0800",
+          "days_since_created": 270,
+          "is_stale": true
+        },
+        {
+          "key": "M6-2972",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2972",
+          "summary": "Please update these IMEIs with the latest FW 12.01.71.00 once PRI is created ",
+          "priority": "P1",
+          "status": "Triage",
+          "created": "2025-07-16T14:23:59.778-0700",
+          "updated": "2025-07-17T09:04:19.170-0700",
+          "days_since_created": 279,
+          "is_stale": true
+        },
+        {
+          "key": "M6-2966",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2966",
+          "summary": "FW support for updated login throttling through UI",
+          "priority": "P1",
+          "status": "Triage",
+          "created": "2025-06-30T12:56:40.484-0700",
+          "updated": "2025-08-06T12:58:41.916-0700",
+          "days_since_created": 295,
+          "is_stale": true
+        },
+        {
+          "key": "M6-2965",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2965",
+          "summary": "[EU-RED] SUM2 Force HTTPS download from acupdatesdl download server",
+          "priority": "P1",
+          "status": "Triage",
+          "created": "2025-06-30T12:54:53.433-0700",
+          "updated": "2025-07-02T10:28:53.049-0700",
+          "days_since_created": 295,
+          "is_stale": true
+        },
+        {
+          "key": "M6-2953",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2953",
+          "summary": "Create new PRI packages from NTGX65_12.01.68.00 for the SKUs listed below",
+          "priority": "P1",
+          "status": "Triage",
+          "created": "2025-06-12T12:06:59.983-0700",
+          "updated": "2025-06-13T15:06:54.231-0700",
+          "days_since_created": 313,
+          "is_stale": true
+        }
+      ]
+    },
+    {
+      "cluster": "WiFi / hotspot",
+      "total": 780,
+      "open": 115,
+      "stale": 114,
+      "by_priority": {
+        "P4": 258,
+        "P3": 238,
+        "P2": 215,
+        "P1": 64,
+        "P0": 5
+      },
+      "top_open_tickets": [
+        {
+          "key": "M6-2774",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2774",
+          "summary": "MHS SSID configurations not pushing to MHS",
+          "priority": "P1",
+          "status": "For Review",
+          "created": "2024-10-11T17:34:56.870-0700",
+          "updated": "2026-02-12T10:15:20.174-0800",
+          "days_since_created": 556,
+          "is_stale": true
+        },
+        {
+          "key": "M6-2734",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2734",
+          "summary": "[HDATA] Fix the Hide WiFi from home screen feature to work properly",
+          "priority": "P1",
+          "status": "Ready To Verify",
+          "created": "2024-09-10T09:45:36.815-0700",
+          "updated": "2024-12-20T09:35:02.468-0800",
+          "days_since_created": 588,
+          "is_stale": true
+        },
+        {
+          "key": "M6-3022",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-3022",
+          "summary": "WiFi Offload - unable to join network that includes an apostrophe",
+          "priority": "P2",
+          "status": "Triage",
+          "created": "2026-01-27T17:20:40.458-0800",
+          "updated": "2026-01-28T11:12:25.999-0800",
+          "days_since_created": 83,
+          "is_stale": true
+        },
+        {
+          "key": "M6-3014",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-3014",
+          "summary": "Clients' internet connection dropped during Stability++",
+          "priority": "P2",
+          "status": "Triage",
+          "created": "2025-11-18T10:53:04.170-0800",
+          "updated": "2025-12-01T13:58:24.986-0800",
+          "days_since_created": 154,
+          "is_stale": true
+        },
+        {
+          "key": "M6-3013",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-3013",
+          "summary": "Wifi Client lost internet connection at medium interval ",
+          "priority": "P2",
+          "status": "Triage",
+          "created": "2025-11-14T14:46:23.094-0800",
+          "updated": "2026-03-06T15:36:19.426-0800",
+          "days_since_created": 158,
+          "is_stale": true
+        },
+        {
+          "key": "M6-3012",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-3012",
+          "summary": "Unable to edit the SSID on MH3150",
+          "priority": "P2",
+          "status": "Triage",
+          "created": "2025-11-12T13:32:21.805-0800",
+          "updated": "2026-01-22T14:56:14.080-0800",
+          "days_since_created": 160,
+          "is_stale": true
+        },
+        {
+          "key": "M6-3003",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-3003",
+          "summary": "All devices connected via Wi-Fi to M3 lose Internet connection simultaneously, while LTE and USB tethering remain working",
+          "priority": "P2",
+          "status": "Triage",
+          "created": "2025-10-07T10:37:11.721-0700",
+          "updated": "2025-10-10T09:34:08.489-0700",
+          "days_since_created": 196,
+          "is_stale": true
+        },
+        {
+          "key": "M6-2998",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2998",
+          "summary": "5 GHz network is not visible to client devices, when dual band enabled",
+          "priority": "P2",
+          "status": "Triage",
+          "created": "2025-09-18T10:36:06.589-0700",
+          "updated": "2025-09-22T11:12:35.086-0700",
+          "days_since_created": 215,
+          "is_stale": true
+        },
+        {
+          "key": "M6-2988",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2988",
+          "summary": "[MR6220G-111NAS/MR6400-111EUS] WLAN_TX_POWER does not persist after WU",
+          "priority": "P2",
+          "status": "For Review",
+          "created": "2025-08-25T09:49:26.223-0700",
+          "updated": "2025-11-04T14:10:28.967-0800",
+          "days_since_created": 239,
+          "is_stale": true
+        },
+        {
+          "key": "M6-2976",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2976",
+          "summary": "Power menu can not be brought up if interrupted by alerts",
+          "priority": "P2",
+          "status": "Fixed",
+          "created": "2025-07-21T13:44:50.584-0700",
+          "updated": "2025-07-29T16:56:13.627-0700",
+          "days_since_created": 274,
+          "is_stale": true
+        }
+      ]
+    },
+    {
+      "cluster": "5G / LTE connectivity",
+      "total": 674,
+      "open": 104,
+      "stale": 103,
+      "by_priority": {
+        "P4": 219,
+        "P2": 195,
+        "P3": 175,
+        "P1": 74,
+        "P0": 11
+      },
+      "top_open_tickets": [
+        {
+          "key": "M6-3001",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-3001",
+          "summary": "[EU-RED][AUM-5-2] Non-factory default passwords set by the user during onboarding must gate the device connecting to a network",
+          "priority": "P0",
+          "status": "Triage",
+          "created": "2025-10-01T12:50:44.512-0700",
+          "updated": "2025-10-02T10:02:56.087-0700",
+          "days_since_created": 202,
+          "is_stale": true
+        },
+        {
+          "key": "M6-2948",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2948",
+          "summary": "Login prompt displays \"SIM PIN Locked\" and \"SIM Blocked\"",
+          "priority": "P1",
+          "status": "Triage",
+          "created": "2025-06-11T09:35:06.894-0700",
+          "updated": "2025-06-11T11:08:24.860-0700",
+          "days_since_created": 314,
+          "is_stale": true
+        },
+        {
+          "key": "M6-2934",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2934",
+          "summary": "[MR6110][Insight] PRI Password gives Invalid Login error instead of Owner Mode access",
+          "priority": "P1",
+          "status": "Triage",
+          "created": "2025-05-23T15:02:15.473-0700",
+          "updated": "2026-02-27T11:50:34.268-0800",
+          "days_since_created": 333,
+          "is_stale": true
+        },
+        {
+          "key": "M6-2917",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2917",
+          "summary": "failover backhaul wan change to LTE but very slow",
+          "priority": "P1",
+          "status": "To Be Fixed",
+          "created": "2025-05-12T13:26:41.161-0700",
+          "updated": "2025-07-28T13:15:25.510-0700",
+          "days_since_created": 344,
+          "is_stale": true
+        },
+        {
+          "key": "M6-2875",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2875",
+          "summary": "CLONE - M3/M6 Unusual boot up sequence shown on screen of MHS in NBO with dongle connected",
+          "priority": "P1",
+          "status": "To Be Fixed",
+          "created": "2025-04-04T17:15:31.268-0700",
+          "updated": "2025-05-06T14:02:30.961-0700",
+          "days_since_created": 381,
+          "is_stale": true
+        },
+        {
+          "key": "M6-2778",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2778",
+          "summary": "Insight Filter Type and Block Domains under Managed Restriction do not work",
+          "priority": "P1",
+          "status": "Triage",
+          "created": "2024-10-17T10:31:06.149-0700",
+          "updated": "2026-01-22T15:04:35.923-0800",
+          "days_since_created": 551,
+          "is_stale": true
+        },
+        {
+          "key": "M6-2693",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2693",
+          "summary": "L1Kchainroot SSL certificate is expiring 9/22/2024",
+          "priority": "P1",
+          "status": "New",
+          "created": "2024-04-15T15:41:06.118-0700",
+          "updated": "2024-05-07T12:00:54.997-0700",
+          "days_since_created": 736,
+          "is_stale": true
+        },
+        {
+          "key": "M6-1748",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-1748",
+          "summary": "Integrate Ethernet dongle driver and NBO support for PD chargers",
+          "priority": "P1",
+          "status": "New",
+          "created": "2023-03-02T14:35:57.953-0800",
+          "updated": "2024-11-19T09:41:26.969-0800",
+          "days_since_created": 1146,
+          "is_stale": true
+        },
+        {
+          "key": "M6-1747",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-1747",
+          "summary": "NBO support with PD and QC4 chargers through Ethernet Adapter",
+          "priority": "P1",
+          "status": "New",
+          "created": "2023-03-02T14:28:42.426-0800",
+          "updated": "2024-11-19T09:40:06.092-0800",
+          "days_since_created": 1146,
+          "is_stale": true
+        },
+        {
+          "key": "M6-3047",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-3047",
+          "summary": "VPN connection drop and device overheating",
+          "priority": "P2",
+          "status": "Triage",
+          "created": "2026-04-14T09:20:51.547-0700",
+          "updated": "2026-04-15T14:20:34.227-0700",
+          "days_since_created": 7,
+          "is_stale": false
+        }
+      ]
+    },
+    {
+      "cluster": "Boot / reboot / crash",
+      "total": 221,
+      "open": 42,
+      "stale": 42,
+      "by_priority": {
+        "P3": 70,
+        "P4": 62,
+        "P2": 61,
+        "P1": 25,
+        "P0": 3
+      },
+      "top_open_tickets": [
+        {
+          "key": "M6-2981",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2981",
+          "summary": "[EU-RED][SCM] Remove nonsecure TLS cipher suites and adopt best practice TLS options",
+          "priority": "P0",
+          "status": "Triage",
+          "created": "2025-08-05T09:33:28.928-0700",
+          "updated": "2026-02-25T23:42:15.033-0800",
+          "days_since_created": 259,
+          "is_stale": true
+        },
+        {
+          "key": "M6-2985",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2985",
+          "summary": "[CradleDongle] Enabling IPT causes \"dx failover.enabled\" to be stuck on 0 even after disabling IPT",
+          "priority": "P1",
+          "status": "For Review",
+          "created": "2025-08-11T12:00:13.192-0700",
+          "updated": "2026-01-12T14:23:13.364-0800",
+          "days_since_created": 253,
+          "is_stale": true
+        },
+        {
+          "key": "M6-2692",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2692",
+          "summary": "Modem crash when booting up having Belkin USB-C-to-Ethernet dongle inserted (APPS Crash - Kernel BUG at drivers/iommu/arm-smm SID=0x1a0 [PC at arm_smmu_context_fault+0xc50/0xc54] [LR at arm_smmu_context_fault])",
+          "priority": "P1",
+          "status": "Triage",
+          "created": "2024-04-12T13:54:55.486-0700",
+          "updated": "2025-05-05T10:56:23.912-0700",
+          "days_since_created": 739,
+          "is_stale": true
+        },
+        {
+          "key": "M6-3002",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-3002",
+          "summary": "M6 fails to obtain information for gps coordinates",
+          "priority": "P2",
+          "status": "Need Info",
+          "created": "2025-10-03T17:00:59.158-0700",
+          "updated": "2025-10-09T09:57:19.602-0700",
+          "days_since_created": 199,
+          "is_stale": true
+        },
+        {
+          "key": "M6-2896",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2896",
+          "summary": "[CradleDongle] Crash: TZ -  - 0x00000005   (AOP_RPM_ERR_FATAL) on CPU 0",
+          "priority": "P2",
+          "status": "Triage",
+          "created": "2025-04-17T15:30:49.774-0700",
+          "updated": "2025-04-22T16:25:36.348-0700",
+          "days_since_created": 369,
+          "is_stale": true
+        },
+        {
+          "key": "M6-2864",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2864",
+          "summary": "[M3] Misaligned texts in Factory reset In Progress bootloader screen",
+          "priority": "P2",
+          "status": "Triage",
+          "created": "2025-03-21T16:43:02.976-0700",
+          "updated": "2025-03-26T11:19:14.803-0700",
+          "days_since_created": 395,
+          "is_stale": true
+        },
+        {
+          "key": "M6-2851",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2851",
+          "summary": "Move device passwords and PINs to secure storage",
+          "priority": "P2",
+          "status": "Open",
+          "created": "2025-03-12T12:41:00.243-0700",
+          "updated": "2025-08-05T09:27:16.975-0700",
+          "days_since_created": 405,
+          "is_stale": true
+        },
+        {
+          "key": "M6-2833",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2833",
+          "summary": "[M3-EU] SMS Full alert pops up when SMS storage may not be full",
+          "priority": "P2",
+          "status": "Triage",
+          "created": "2025-01-29T14:44:05.096-0800",
+          "updated": "2025-01-29T21:01:50.092-0800",
+          "days_since_created": 447,
+          "is_stale": true
+        },
+        {
+          "key": "M6-2714",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2714",
+          "summary": "M6 got stuck in searching mode for over 10 minutes after entering and exiting a no service zone QTI case 07281094",
+          "priority": "P2",
+          "status": "New",
+          "created": "2024-06-19T22:33:54.403-0700",
+          "updated": "2024-06-19T22:33:54.403-0700",
+          "days_since_created": 670,
+          "is_stale": true
+        },
+        {
+          "key": "M6-2633",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2633",
+          "summary": "[Email Capture] Change PRI to use MHS User-Agent after OneCloud adds it",
+          "priority": "P2",
+          "status": "New",
+          "created": "2024-01-08T11:12:39.903-0800",
+          "updated": "2024-03-15T11:30:19.591-0700",
+          "days_since_created": 834,
+          "is_stale": true
+        }
+      ]
+    },
+    {
+      "cluster": "Other",
+      "total": 145,
+      "open": 26,
+      "stale": 26,
+      "by_priority": {
+        "P4": 51,
+        "P3": 47,
+        "P2": 37,
+        "P1": 9,
+        "P0": 1
+      },
+      "top_open_tickets": [
+        {
+          "key": "M6-2842",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2842",
+          "summary": "[M3][M3-111EUS][MH3110-111EUS] disable roaming by default in the PRI",
+          "priority": "P0",
+          "status": "Ready To Verify",
+          "created": "2025-02-18T08:20:17.090-0800",
+          "updated": "2025-02-19T11:47:30.331-0800",
+          "days_since_created": 427,
+          "is_stale": true
+        },
+        {
+          "key": "M6-3042",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-3042",
+          "summary": "[M6/M3] swiabort with \"erAbort at lxtask.c LINE: 1270, DATA: 3c, lxsendeventiprule: no mem\"",
+          "priority": "P2",
+          "status": "Triage",
+          "created": "2026-02-23T09:29:43.244-0800",
+          "updated": "2026-03-02T14:02:46.827-0800",
+          "days_since_created": 57,
+          "is_stale": true
+        },
+        {
+          "key": "M6-2999",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2999",
+          "summary": "[EU-RED] adb find Keyword 'PRIVATE KEY' in specific filenames",
+          "priority": "P2",
+          "status": "Triage",
+          "created": "2025-10-01T12:46:54.056-0700",
+          "updated": "2025-10-02T10:01:45.393-0700",
+          "days_since_created": 202,
+          "is_stale": true
+        },
+        {
+          "key": "M6-2911",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2911",
+          "summary": "create a MR6520GSA-111PAS FW, using Novotech special PRI .99 ",
+          "priority": "P2",
+          "status": "Triage",
+          "created": "2025-05-07T14:37:22.224-0700",
+          "updated": "2025-05-30T09:16:34.641-0700",
+          "days_since_created": 349,
+          "is_stale": true
+        },
+        {
+          "key": "M6-2854",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2854",
+          "summary": "DOS Protection",
+          "priority": "P2",
+          "status": "Open",
+          "created": "2025-03-12T13:49:07.026-0700",
+          "updated": "2025-04-04T12:33:13.908-0700",
+          "days_since_created": 405,
+          "is_stale": true
+        },
+        {
+          "key": "M6-2742",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2742",
+          "summary": "M3 UX for BETA kick off",
+          "priority": "P2",
+          "status": "New",
+          "created": "2024-09-23T20:55:58.428-0700",
+          "updated": "2024-09-23T20:55:58.428-0700",
+          "days_since_created": 574,
+          "is_stale": true
+        },
+        {
+          "key": "M6-2711",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2711",
+          "summary": "country code shown as \"000\" in Tableau",
+          "priority": "P2",
+          "status": "New",
+          "created": "2024-06-17T17:56:18.808-0700",
+          "updated": "2024-06-18T12:31:53.832-0700",
+          "days_since_created": 672,
+          "is_stale": true
+        },
+        {
+          "key": "M6-2702",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2702",
+          "summary": "M3 FW package ",
+          "priority": "P2",
+          "status": "For Review",
+          "created": "2024-06-05T11:06:46.227-0700",
+          "updated": "2024-11-04T10:06:20.393-0800",
+          "days_since_created": 685,
+          "is_stale": true
+        },
+        {
+          "key": "M6-2584",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2584",
+          "summary": "Rakuten - IOT EPIC",
+          "priority": "P2",
+          "status": "New",
+          "created": "2023-10-26T14:07:10.475-0700",
+          "updated": "2024-08-06T11:42:49.488-0700",
+          "days_since_created": 908,
+          "is_stale": true
+        },
+        {
+          "key": "M6-2820",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2820",
+          "summary": "Integrate 20241204_M6_LE12_PostCS8_V1.22",
+          "priority": "P3",
+          "status": "For Review",
+          "created": "2024-12-16T14:32:53.926-0800",
+          "updated": "2024-12-18T17:57:57.354-0800",
+          "days_since_created": 491,
+          "is_stale": true
+        }
+      ]
+    },
+    {
+      "cluster": "Mobile app / UI",
+      "total": 111,
+      "open": 36,
+      "stale": 36,
+      "by_priority": {
+        "P3": 47,
+        "P4": 26,
+        "P2": 21,
+        "P1": 17
+      },
+      "top_open_tickets": [
+        {
+          "key": "M6-2943",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2943",
+          "summary": "Error sending RA data for MR6500-1TLAUS SKU",
+          "priority": "P1",
+          "status": "Triage",
+          "created": "2025-06-06T17:16:43.359-0700",
+          "updated": "2025-08-12T11:22:54.756-0700",
+          "days_since_created": 318,
+          "is_stale": true
+        },
+        {
+          "key": "M6-2935",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2935",
+          "summary": "The MR6110-111AUS screen requires a 12-digit password, but the label only prints 8 characters",
+          "priority": "P1",
+          "status": "Open",
+          "created": "2025-05-26T09:42:51.138-0700",
+          "updated": "2025-05-29T14:22:44.604-0700",
+          "days_since_created": 330,
+          "is_stale": true
+        },
+        {
+          "key": "M6-2762",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2762",
+          "summary": "AT&T Mandatory CR up to August 2024 for M6",
+          "priority": "P1",
+          "status": "Triage",
+          "created": "2024-10-02T09:50:23.837-0700",
+          "updated": "2025-01-22T14:14:07.366-0800",
+          "days_since_created": 566,
+          "is_stale": true
+        },
+        {
+          "key": "M6-2661",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2661",
+          "summary": "Add support for Singapore CLS Level1 security compliance requirements",
+          "priority": "P1",
+          "status": "New",
+          "created": "2024-02-04T22:31:05.064-0800",
+          "updated": "2024-02-04T22:37:46.596-0800",
+          "days_since_created": 806,
+          "is_stale": true
+        },
+        {
+          "key": "M6-3015",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-3015",
+          "summary": "Remove Opt in/Opt out related screens and pages from LCD and Webui for M3/M6",
+          "priority": "P2",
+          "status": "Triage",
+          "created": "2025-11-25T15:23:23.646-0800",
+          "updated": "2025-11-26T08:20:52.722-0800",
+          "days_since_created": 146,
+          "is_stale": true
+        },
+        {
+          "key": "M6-3000",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-3000",
+          "summary": "Https support on Web Interface",
+          "priority": "P2",
+          "status": "Triage",
+          "created": "2025-10-01T12:48:27.121-0700",
+          "updated": "2025-10-02T10:03:00.354-0700",
+          "days_since_created": 202,
+          "is_stale": true
+        },
+        {
+          "key": "M6-2983",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2983",
+          "summary": "[WebUI][EU-RED] Remove Introspection.html page for production releases",
+          "priority": "P2",
+          "status": "Triage",
+          "created": "2025-08-06T13:01:55.733-0700",
+          "updated": "2025-08-06T13:43:04.307-0700",
+          "days_since_created": 258,
+          "is_stale": true
+        },
+        {
+          "key": "M6-2912",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2912",
+          "summary": "M6-EU, APS, NAS - SA enable/disable options",
+          "priority": "P2",
+          "status": "Triage",
+          "created": "2025-05-07T14:38:53.578-0700",
+          "updated": "2025-05-30T09:16:31.852-0700",
+          "days_since_created": 349,
+          "is_stale": true
+        },
+        {
+          "key": "M6-2719",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2719",
+          "summary": "MHS RA requirements - Phase 5 ",
+          "priority": "P2",
+          "status": "Open",
+          "created": "2024-08-02T11:53:19.985-0700",
+          "updated": "2025-03-11T09:46:43.955-0700",
+          "days_since_created": 627,
+          "is_stale": true
+        },
+        {
+          "key": "M6-2716",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2716",
+          "summary": "Web UI for M3 ",
+          "priority": "P2",
+          "status": "New",
+          "created": "2024-07-03T11:38:58.522-0700",
+          "updated": "2024-07-04T11:27:53.809-0700",
+          "days_since_created": 657,
+          "is_stale": true
+        }
+      ]
+    },
+    {
+      "cluster": "Ethernet / passthrough",
+      "total": 75,
+      "open": 24,
+      "stale": 24,
+      "by_priority": {
+        "P3": 30,
+        "P4": 23,
+        "P2": 16,
+        "P1": 6
+      },
+      "top_open_tickets": [
+        {
+          "key": "M6-2883",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2883",
+          "summary": "[CradleDongle] LAN still active when device is in Standby mode",
+          "priority": "P2",
+          "status": "Triage",
+          "created": "2025-04-15T16:38:49.415-0700",
+          "updated": "2025-07-30T14:58:03.877-0700",
+          "days_since_created": 370,
+          "is_stale": true
+        },
+        {
+          "key": "M6-2880",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2880",
+          "summary": "Detection of ethernet offload connection is slow",
+          "priority": "P2",
+          "status": "Triage",
+          "created": "2025-04-11T14:56:53.389-0700",
+          "updated": "2025-07-14T08:55:37.280-0700",
+          "days_since_created": 375,
+          "is_stale": true
+        },
+        {
+          "key": "M6-2731",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2731",
+          "summary": "Dongle Auto-Detection with Failover Feature",
+          "priority": "P2",
+          "status": "New",
+          "created": "2024-08-22T13:53:01.275-0700",
+          "updated": "2024-08-22T13:54:15.980-0700",
+          "days_since_created": 607,
+          "is_stale": true
+        },
+        {
+          "key": "M6-2677",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2677",
+          "summary": "CLONE - Rule for blocking local IP from accessing WWAN interface does not cover all interfaces",
+          "priority": "P2",
+          "status": "Triage",
+          "created": "2024-03-12T15:04:25.864-0700",
+          "updated": "2024-10-04T23:25:22.634-0700",
+          "days_since_created": 770,
+          "is_stale": true
+        },
+        {
+          "key": "M6-3038",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-3038",
+          "summary": "CLONE - [ATT] [Insight] [WEB] Missing LCD Pin lock control from Web and Insight management interfaces",
+          "priority": "P3",
+          "status": "Triage",
+          "created": "2026-02-02T15:16:09.620-0800",
+          "updated": "2026-02-10T08:28:26.507-0800",
+          "days_since_created": 77,
+          "is_stale": true
+        },
+        {
+          "key": "M6-2904",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2904",
+          "summary": "[CradleDongle] M3 with Dongle ethernet DMZ enabled, DL TCP TP is low around 240Mbps",
+          "priority": "P3",
+          "status": "Triage",
+          "created": "2025-04-24T15:16:46.177-0700",
+          "updated": "2025-07-14T08:55:09.744-0700",
+          "days_since_created": 362,
+          "is_stale": true
+        },
+        {
+          "key": "M6-2903",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2903",
+          "summary": "[CradleDongle] M3 with Dongle ethernet port port forwarding TCP throughput is low (230~240Mbps)",
+          "priority": "P3",
+          "status": "Triage",
+          "created": "2025-04-24T14:34:34.305-0700",
+          "updated": "2025-07-14T08:55:26.529-0700",
+          "days_since_created": 362,
+          "is_stale": true
+        },
+        {
+          "key": "M6-2902",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2902",
+          "summary": "[CradleDongle] M3 with Dongle  ethernet port IPT TCP throughput is low (230~250Mbps)",
+          "priority": "P3",
+          "status": "Triage",
+          "created": "2025-04-24T07:22:36.042-0700",
+          "updated": "2025-07-14T08:56:33.633-0700",
+          "days_since_created": 362,
+          "is_stale": true
+        },
+        {
+          "key": "M6-2859",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2859",
+          "summary": "Public ip address assigned by carrier does not appear in ipconfig with IPT enabled",
+          "priority": "P3",
+          "status": "Triage",
+          "created": "2025-03-18T16:12:03.442-0700",
+          "updated": "2025-08-05T15:38:26.822-0700",
+          "days_since_created": 398,
+          "is_stale": true
+        },
+        {
+          "key": "M6-2848",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2848",
+          "summary": "[M6] Incorrect IP address assigned when using the dongle with M6 when ethernet setting is on",
+          "priority": "P3",
+          "status": "New",
+          "created": "2025-03-03T11:21:04.410-0800",
+          "updated": "2025-04-10T17:28:05.387-0700",
+          "days_since_created": 414,
+          "is_stale": true
+        }
+      ]
+    },
+    {
+      "cluster": "APN / SIM / carrier",
+      "total": 74,
+      "open": 6,
+      "stale": 6,
+      "by_priority": {
+        "P2": 22,
+        "P3": 22,
+        "P4": 20,
+        "P1": 10
+      },
+      "top_open_tickets": [
+        {
+          "key": "M6-3041",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-3041",
+          "summary": "Bump SVN to 20 for M6 ATT MR",
+          "priority": "P2",
+          "status": "Ready To Verify",
+          "created": "2026-02-13T16:33:56.370-0800",
+          "updated": "2026-02-25T23:37:58.097-0800",
+          "days_since_created": 66,
+          "is_stale": true
+        },
+        {
+          "key": "M6-2567",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2567",
+          "summary": " APN verification to include a data connectivity test",
+          "priority": "P2",
+          "status": "New",
+          "created": "2023-10-19T09:50:09.090-0700",
+          "updated": "2023-10-19T09:50:18.921-0700",
+          "days_since_created": 915,
+          "is_stale": true
+        },
+        {
+          "key": "M6-991",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-991",
+          "summary": "Fix new roaming logic to support retail SIM",
+          "priority": "P2",
+          "status": "For Review",
+          "created": "2022-09-21T14:21:38.391-0700",
+          "updated": "2023-12-07T10:21:48.990-0800",
+          "days_since_created": 1308,
+          "is_stale": true
+        },
+        {
+          "key": "M6-2621",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2621",
+          "summary": "[Telstra][Data Usage] Timezone is parsed incorrectly for billEndDate and billStartDate",
+          "priority": "P3",
+          "status": "Ready To Verify",
+          "created": "2023-12-07T14:20:05.502-0800",
+          "updated": "2024-03-22T10:53:35.742-0700",
+          "days_since_created": 866,
+          "is_stale": true
+        },
+        {
+          "key": "M6-2589",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2589",
+          "summary": "UP Agent phase 3",
+          "priority": "P3",
+          "status": "For Review",
+          "created": "2023-11-01T20:34:00.996-0700",
+          "updated": "2023-11-04T16:28:14.898-0700",
+          "days_since_created": 901,
+          "is_stale": true
+        },
+        {
+          "key": "M6-2084",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2084",
+          "summary": "Check restricted apn list during auto apn selection from database",
+          "priority": "P4",
+          "status": "New",
+          "created": "2023-04-24T16:09:05.023-0700",
+          "updated": "2023-04-24T16:09:05.023-0700",
+          "days_since_created": 1092,
+          "is_stale": true
+        }
+      ]
+    },
+    {
+      "cluster": "Battery / power",
+      "total": 54,
+      "open": 11,
+      "stale": 11,
+      "by_priority": {
+        "P3": 27,
+        "P2": 14,
+        "P4": 8,
+        "P1": 4,
+        "P0": 1
+      },
+      "top_open_tickets": [
+        {
+          "key": "M6-2625",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2625",
+          "summary": "RA thermal data",
+          "priority": "P2",
+          "status": "For Review",
+          "created": "2024-01-02T10:57:36.209-0800",
+          "updated": "2024-01-14T13:35:33.443-0800",
+          "days_since_created": 840,
+          "is_stale": true
+        },
+        {
+          "key": "M6-2895",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2895",
+          "summary": "[CradleDongle] Battery low alert not showing when dongle no PA inserted",
+          "priority": "P3",
+          "status": "Triage",
+          "created": "2025-04-17T14:09:24.997-0700",
+          "updated": "2025-04-17T17:06:34.851-0700",
+          "days_since_created": 369,
+          "is_stale": true
+        },
+        {
+          "key": "M6-2831",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2831",
+          "summary": "M3 Increase PD VBUS from 5V to 7V",
+          "priority": "P3",
+          "status": "Open",
+          "created": "2025-01-23T15:52:58.197-0800",
+          "updated": "2025-03-20T13:29:38.528-0700",
+          "days_since_created": 452,
+          "is_stale": true
+        },
+        {
+          "key": "M6-2728",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2728",
+          "summary": "RA missing amount/percentage of devices exceeding thermal thresholds",
+          "priority": "P3",
+          "status": "New",
+          "created": "2024-08-07T14:56:24.043-0700",
+          "updated": "2024-10-04T23:49:13.212-0700",
+          "days_since_created": 622,
+          "is_stale": true
+        },
+        {
+          "key": "M6-2679",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2679",
+          "summary": "RA, ThermalDuration value is reduced upon entering/leaving one threshold to another",
+          "priority": "P3",
+          "status": "Triage",
+          "created": "2024-03-14T13:48:42.864-0700",
+          "updated": "2024-08-08T13:32:54.353-0700",
+          "days_since_created": 768,
+          "is_stale": true
+        },
+        {
+          "key": "M6-2639",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2639",
+          "summary": "Battery UX improvements",
+          "priority": "P3",
+          "status": "New",
+          "created": "2024-01-09T11:08:18.362-0800",
+          "updated": "2024-01-09T16:56:34.657-0800",
+          "days_since_created": 833,
+          "is_stale": true
+        },
+        {
+          "key": "M6-2094",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2094",
+          "summary": "Charging current periodically and momentary drop down to 300mA",
+          "priority": "P3",
+          "status": "New",
+          "created": "2023-04-26T11:31:02.861-0700",
+          "updated": "2023-04-26T12:28:38.150-0700",
+          "days_since_created": 1091,
+          "is_stale": true
+        },
+        {
+          "key": "M6-2039",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2039",
+          "summary": "BatChgState is toggling between 0 and 1",
+          "priority": "P3",
+          "status": "Triage",
+          "created": "2023-04-17T10:19:17.308-0700",
+          "updated": "2023-04-17T10:37:49.133-0700",
+          "days_since_created": 1100,
+          "is_stale": true
+        },
+        {
+          "key": "M6-2038",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2038",
+          "summary": "DX battery has two temperature state parameters which could be confusing",
+          "priority": "P3",
+          "status": "Fixed",
+          "created": "2023-04-17T10:17:03.919-0700",
+          "updated": "2023-07-20T11:29:14.815-0700",
+          "days_since_created": 1100,
+          "is_stale": true
+        },
+        {
+          "key": "M6-1881",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-1881",
+          "summary": "[STC] [M6] customers complaining that Battery drain so fast EMR 01.01 or IR 00.08",
+          "priority": "P3",
+          "status": "New",
+          "created": "2023-03-31T02:05:13.613-0700",
+          "updated": "2024-03-14T17:01:03.986-0700",
+          "days_since_created": 1117,
+          "is_stale": true
+        }
+      ]
+    },
+    {
+      "cluster": "VPN / security",
+      "total": 9,
+      "open": 4,
+      "stale": 4,
+      "by_priority": {
+        "P4": 4,
+        "P3": 3,
+        "P2": 1,
+        "P0": 1
+      },
+      "top_open_tickets": [
+        {
+          "key": "M6-2732",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2732",
+          "summary": "M3 Disable UART/debug ports in MH3150",
+          "priority": "P2",
+          "status": "New",
+          "created": "2024-09-05T10:15:50.936-0700",
+          "updated": "2024-11-19T15:37:02.797-0800",
+          "days_since_created": 593,
+          "is_stale": true
+        },
+        {
+          "key": "M6-205",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-205",
+          "summary": "Security Centrifuge: Multiple expired certificates ",
+          "priority": "P3",
+          "status": "New",
+          "created": "2022-01-31T10:15:25.124-0800",
+          "updated": "2023-10-04T22:04:54.800-0700",
+          "days_since_created": 1541,
+          "is_stale": true
+        },
+        {
+          "key": "M6-203",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-203",
+          "summary": "Security Centrifuge: 3 Private Keys found",
+          "priority": "P3",
+          "status": "Triage",
+          "created": "2022-01-31T10:05:56.409-0800",
+          "updated": "2023-10-04T22:05:22.649-0700",
+          "days_since_created": 1541,
+          "is_stale": true
+        },
+        {
+          "key": "M6-2765",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2765",
+          "summary": "Disable UART terminal",
+          "priority": "P4",
+          "status": "For Review",
+          "created": "2024-10-04T16:53:38.785-0700",
+          "updated": "2024-11-19T15:37:02.806-0800",
+          "days_since_created": 563,
+          "is_stale": true
+        }
+      ]
+    },
+    {
+      "cluster": "Stability / disconnection",
+      "total": 6,
+      "open": 1,
+      "stale": 1,
+      "by_priority": {
+        "P3": 4,
+        "P4": 1,
+        "P2": 1
+      },
+      "top_open_tickets": [
+        {
+          "key": "M6-2723",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2723",
+          "summary": "RA missing disconnect history",
+          "priority": "P4",
+          "status": "New",
+          "created": "2024-08-07T14:45:26.228-0700",
+          "updated": "2025-03-06T10:03:15.700-0800",
+          "days_since_created": 622,
+          "is_stale": true
+        }
+      ]
+    },
+    {
+      "cluster": "IPv6 / networking",
+      "total": 4,
+      "open": 1,
+      "stale": 1,
+      "by_priority": {
+        "P3": 2,
+        "P4": 2
+      },
+      "top_open_tickets": [
+        {
+          "key": "M6-2565",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2565",
+          "summary": "AT&T found issue during nationwide WEA test",
+          "priority": "P3",
+          "status": "Triage",
+          "created": "2023-10-17T18:31:19.766-0700",
+          "updated": "2024-01-09T16:37:38.105-0800",
+          "days_since_created": 916,
+          "is_stale": true
+        }
+      ]
+    },
+    {
+      "cluster": "Cradle / dongle",
+      "total": 3,
+      "open": 0,
+      "stale": 0,
+      "by_priority": {
+        "P1": 2,
+        "P0": 1
+      },
+      "top_open_tickets": []
+    },
+    {
+      "cluster": "Throughput / speed",
+      "total": 1,
+      "open": 0,
+      "stale": 0,
+      "by_priority": {
+        "P2": 1
+      },
+      "top_open_tickets": []
+    }
+  ],
+  "duplicate_groups": [
+    {
+      "size": 15,
+      "members": [
+        {
+          "key": "M6-2215",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2215",
+          "summary": "Aspire - [IR-001] M6 Pro continually reboots, connects to 5G, then reboots. I’ve tried resetting, without SIM, two different sims, connected via Ethernet, but it always reboots.",
+          "priority": "P4",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-2216",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2216",
+          "summary": "Aspire - [IR-002] Update on issue already submitted",
+          "priority": "P4",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-2217",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2217",
+          "summary": "Aspire - [IR-003] Boot loop with Sim card inserted",
+          "priority": "P4",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-2218",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2218",
+          "summary": "Aspire - [IR-004] Device has firmware 12.01.23.00 PRI 00.06 - Do I need to upgrade to begin testing?",
+          "priority": "P4",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-2219",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2219",
+          "summary": "Aspire - [IR-005] PRI Version 00.06 - Wont Boot - Boot Loop",
+          "priority": "P4",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-2221",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2221",
+          "summary": "Aspire - [IR-007] Random - \"Wifi Resetting\" Message & UI Lockup",
+          "priority": "P4",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-2222",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2222",
+          "summary": "Aspire - [IR-008] Random - Power Off & Boot Loop",
+          "priority": "P4",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-2223",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2223",
+          "summary": "Aspire - [IR-009] Unit required reset",
+          "priority": "P4",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-2224",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2224",
+          "summary": "Aspire - [IR-010] Unable to boot",
+          "priority": "P4",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-2225",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2225",
+          "summary": "Aspire - [IR-011] M6 keeps power cycling after NETGEAR and 5G Banner.",
+          "priority": "P4",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-2228",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2228",
+          "summary": "Aspire - [IR-014] Multiple Unexpected Reboots",
+          "priority": "P4",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-2232",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2232",
+          "summary": "Aspire - [IR-017] Boot loop (5G <-> NETGEAR)",
+          "priority": "P2",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-2257",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2257",
+          "summary": "Aspire - [IR-034] PRI firmware incorrect to begin testing",
+          "priority": "P2",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-2262",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2262",
+          "summary": "Aspire - [IR-038] after pressing Power and holding for 2 seconds, display showed \"Netgear\" and \"5G\" repeatedly...then off. how to check up fir firmware version?",
+          "priority": "P2",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-2266",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2266",
+          "summary": "Aspire - [IR-042] Wrong PRI",
+          "priority": "P2",
+          "status": "Closed",
+          "is_open": false
+        }
+      ]
+    },
+    {
+      "size": 7,
+      "members": [
+        {
+          "key": "M6-1120",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-1120",
+          "summary": "SliderII - [IR-084] Ethernet to mobile data failover not working",
+          "priority": "P2",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-1124",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-1124",
+          "summary": "SliderII - [IR-087] Wifi to mobile data failover not working",
+          "priority": "P2",
+          "status": "To Be Fixed",
+          "is_open": true
+        },
+        {
+          "key": "M6-1372",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-1372",
+          "summary": "Failover support using offloading feature",
+          "priority": "P2",
+          "status": "New",
+          "is_open": true
+        },
+        {
+          "key": "M6-1444",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-1444",
+          "summary": "Critical fixes for failover on M6",
+          "priority": "P2",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-1661",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-1661",
+          "summary": "SliderII - [IR-280] Offload wifi/eth doesn't fall back to LTE if the wifi/eth connection is ok but the connection received through wifi/eth doesn't work",
+          "priority": "P4",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-1782",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-1782",
+          "summary": "Traveler - [IR-057] Ethernet Failover to 5G did not work",
+          "priority": "P3",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-2341",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2341",
+          "summary": "Aspire - [IR-080] Failover to 5G when offloading not functioning correctly.",
+          "priority": "P2",
+          "status": "Closed",
+          "is_open": false
+        }
+      ]
+    },
+    {
+      "size": 6,
+      "members": [
+        {
+          "key": "M6-1333",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-1333",
+          "summary": "SliderII - [IR-240] M6 high temperature",
+          "priority": "P3",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-1538",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-1538",
+          "summary": "[Telstra][MR6500] Device Disconnects showing APN needs to be configured on LCD.",
+          "priority": "P2",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-1667",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-1667",
+          "summary": "Stingray - [IR-056] The modem shows searching for a connection",
+          "priority": "P2",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-1824",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-1824",
+          "summary": "[M6] [Zain]  M6  device goes searching and need reboot to recover",
+          "priority": "P1",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-2365",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2365",
+          "summary": "Traveler - [IR-135] Hot-Connection Drop",
+          "priority": "P3",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-2497",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2497",
+          "summary": "APN error 1028 / 512 due to overheating ( QTI# 6780496)",
+          "priority": "P1",
+          "status": "Closed",
+          "is_open": false
+        }
+      ]
+    },
+    {
+      "size": 5,
+      "members": [
+        {
+          "key": "M6-2201",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2201",
+          "summary": "While DUT attached to LTE+n258 or SA [n78+n258] Telstra environment, network status displays as \"5GSUB6\" instead of \"5GMMWAVE\" in DUT UI and Web UI.",
+          "priority": "P3",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-2260",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2260",
+          "summary": "Aspire - [IR-037] Unable to connect to 5G",
+          "priority": "P2",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-2267",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2267",
+          "summary": "Aspire - [IR-043] 5G Registration",
+          "priority": "P3",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-2279",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2279",
+          "summary": "Aspire - [IR-048] M6 Pro doesn't connect to 5G in areas with 5G reception",
+          "priority": "P2",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-2281",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2281",
+          "summary": "Aspire - [IR-050] The device is unable to connect to a 5G network",
+          "priority": "P2",
+          "status": "Closed",
+          "is_open": false
+        }
+      ]
+    },
+    {
+      "size": 5,
+      "members": [
+        {
+          "key": "M6-2030",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2030",
+          "summary": "Ripple - [IR-110] device too hot",
+          "priority": "P2",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-2033",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2033",
+          "summary": "Ripple - [IR-113] Significant heat : top unit at screen level",
+          "priority": "P2",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-2044",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2044",
+          "summary": "Ripple - [IR-121] Device hot and for a while did not was able to connect to network during traveling by train",
+          "priority": "P2",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-2090",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2090",
+          "summary": "Ripple - [IR-143] M6 gets hot in Backbag",
+          "priority": "P3",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-2103",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2103",
+          "summary": "Ripple - [IR-144] Overheating Battery Performance Mode (Lan+2,4Ghz+5Ghz+heavy downloads)",
+          "priority": "P3",
+          "status": "Closed",
+          "is_open": false
+        }
+      ]
+    },
+    {
+      "size": 5,
+      "members": [
+        {
+          "key": "M6-2018",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2018",
+          "summary": "Ripple - [IR-104] Missing number in information text",
+          "priority": "P4",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-2034",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2034",
+          "summary": "Ripple - [IR-114] Poor translation or use of Swedish language",
+          "priority": "P3",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-2042",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2042",
+          "summary": "Ripple - [IR-119] Translation error",
+          "priority": "P4",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-2078",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2078",
+          "summary": "Ripple - [IR-137] FRENCH: English text in Data",
+          "priority": "P4",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-2088",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2088",
+          "summary": "Ripple - [IR-142] FRENCH / De liaison ??",
+          "priority": "P3",
+          "status": "Closed",
+          "is_open": false
+        }
+      ]
+    },
+    {
+      "size": 5,
+      "members": [
+        {
+          "key": "M6-1937",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-1937",
+          "summary": "Ripple - [IR-044] Intermittent reboot ",
+          "priority": "P4",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-1987",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-1987",
+          "summary": "Ripple - [IR-084] GCC crash reported by 2 users ",
+          "priority": "P2",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-1989",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-1989",
+          "summary": "Ripple - [IR-086] Reboot and overheat after a day on the way",
+          "priority": "P4",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-2067",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2067",
+          "summary": "Ripple - [IR-132] Unexpected reboot",
+          "priority": "P4",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-717",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-717",
+          "summary": "GCC Reset Status 0x03",
+          "priority": "P3",
+          "status": "Closed",
+          "is_open": false
+        }
+      ]
+    },
+    {
+      "size": 5,
+      "members": [
+        {
+          "key": "M6-1521",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-1521",
+          "summary": "Wi-Fi 6Ghz SSID not seen on Samsung Phone",
+          "priority": "P1",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-1666",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-1666",
+          "summary": "Stingray - [IR-055], WiFi 6E connection failure with certain client (Samsung, Macbook)",
+          "priority": "P1",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-1689",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-1689",
+          "summary": "[Telstra][MR6500] WiFi6e not picked up by some WiFi6e clients",
+          "priority": "P4",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-1704",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-1704",
+          "summary": "[Telstra][MR6500] WiFi6e SSID not picked up at all by Apple and not easily by Samsung S22+",
+          "priority": "P1",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-1866",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-1866",
+          "summary": "Macbook Pro M2 Pro cannot find M6's 6Ghz Wi-Fi network",
+          "priority": "P2",
+          "status": "Closed",
+          "is_open": false
+        }
+      ]
+    },
+    {
+      "size": 4,
+      "members": [
+        {
+          "key": "M6-2370",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2370",
+          "summary": "disconnections issue occasionally during Verizon SIM activation ",
+          "priority": "P2",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-2413",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2413",
+          "summary": "StingrayII - [IR-005] Disconnected ",
+          "priority": "P3",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-2443",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2443",
+          "summary": "StingrayII - [IR-009] Network unstable and page not loading",
+          "priority": "P2",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-2677",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2677",
+          "summary": "CLONE - Rule for blocking local IP from accessing WWAN interface does not cover all interfaces",
+          "priority": "P2",
+          "status": "Triage",
+          "is_open": true
+        }
+      ]
+    },
+    {
+      "size": 4,
+      "members": [
+        {
+          "key": "M6-2405",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2405",
+          "summary": "Wi-Fi clients disconnected after 7 days (unable to reconnect again)",
+          "priority": "P1",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-2446",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2446",
+          "summary": "SIGSEGV crash when receiving class 0 sms",
+          "priority": "P2",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-2448",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2448",
+          "summary": "Client devices unable to connect to MR6500 WiFi after multi day test",
+          "priority": "P1",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-2496",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2496",
+          "summary": "Client is being disconnected from 5G and or 2G WiFi and not reconnecting",
+          "priority": "P1",
+          "status": "Closed",
+          "is_open": false
+        }
+      ]
+    },
+    {
+      "size": 4,
+      "members": [
+        {
+          "key": "M6-1713",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-1713",
+          "summary": "Traveler - [IR-007] Android App not compatible with newer Android versions",
+          "priority": "P3",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-2230",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2230",
+          "summary": "Aspire - [IR-015] Unable to download Netgear Mobile app to Android 13 or 14 handset",
+          "priority": "P3",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-2256",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2256",
+          "summary": "Aspire - [IR-033] mobile app is not installable on galaxy ultra s22",
+          "priority": "P3",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-2400",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2400",
+          "summary": "Aspire - [IR-099] android app needs to be updated to support modern Android versions.",
+          "priority": "P3",
+          "status": "Closed",
+          "is_open": false
+        }
+      ]
+    },
+    {
+      "size": 4,
+      "members": [
+        {
+          "key": "M6-2007",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2007",
+          "summary": "Ripple - [IR-098] Battery is fast empty",
+          "priority": "P2",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-2009",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2009",
+          "summary": "Ripple - [IR-100] Battery loads extremely slow",
+          "priority": "P3",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-2029",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2029",
+          "summary": "Ripple - [IR-109] Charging is very slow - only about 40% during a complete night",
+          "priority": "P2",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-2031",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2031",
+          "summary": "Ripple - [IR-111] Charge really slow or bogus",
+          "priority": "P4",
+          "status": "Closed",
+          "is_open": false
+        }
+      ]
+    },
+    {
+      "size": 4,
+      "members": [
+        {
+          "key": "M6-1899",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-1899",
+          "summary": "Ripple - [IR-006] French language selected but QWERTY keyboard",
+          "priority": "P4",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-1917",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-1917",
+          "summary": "Ripple - [IR-024] Keyboard is still in qwerty during setup even after choose \"french\" language",
+          "priority": "P4",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-1934",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-1934",
+          "summary": "Ripple - [IR-041] On screen keyboard does not use German QWERTZ layout",
+          "priority": "P4",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-1988",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-1988",
+          "summary": "Ripple - [IR-085] QWERTY keyboard for french setup: need AZERTY",
+          "priority": "P4",
+          "status": "Closed",
+          "is_open": false
+        }
+      ]
+    },
+    {
+      "size": 4,
+      "members": [
+        {
+          "key": "M6-817",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-817",
+          "summary": "Slider - [IR-015] unable to get power off menu",
+          "priority": "P2",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-917",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-917",
+          "summary": "Slider - [IR-092] Top Button Will Not Power Off Device",
+          "priority": "P2",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-935",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-935",
+          "summary": "Slider - [IR-102] power button works intermittently to restart",
+          "priority": "P4",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-945",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-945",
+          "summary": "Slider - [IR-109] Restart Menu Wouldn't Load",
+          "priority": "P4",
+          "status": "Closed",
+          "is_open": false
+        }
+      ]
+    },
+    {
+      "size": 4,
+      "members": [
+        {
+          "key": "M6-120",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-120",
+          "summary": "Unit crash while using WiFi during battery life test (Str: sys_m_smsm_mpss.c) (WLAN_HSP Crash - Kernel panic - not syncing: subsys-restart: Resetting the SoC - wlan crashed)",
+          "priority": "P1",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-20",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-20",
+          "summary": "Device crashes with repeatedly rebooting (Str: sys_m_smsm_mpss.c)",
+          "priority": "P1",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-87",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-87",
+          "summary": "WLAN_HSP Crash - Kernel panic - not syncing: subsys-restart: Resetting the SoC - wlan crashed.",
+          "priority": "P1",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-97",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-97",
+          "summary": "Wlan crashed during downloading big size file (WLAN_HSP Crash - Kernel panic - not syncing: subsys-restart: Resetting the SoC - wlan crashed)",
+          "priority": "P2",
+          "status": "Closed",
+          "is_open": false
+        }
+      ]
+    },
+    {
+      "size": 3,
+      "members": [
+        {
+          "key": "M6-2622",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2622",
+          "summary": "Data stall after period of time ",
+          "priority": "P2",
+          "status": "Triage",
+          "is_open": true
+        },
+        {
+          "key": "M6-2698",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2698",
+          "summary": "Date Stall reported with FW 12.01.54.00 on ATT and T-Mobile network by 2 customers",
+          "priority": "P2",
+          "status": "New",
+          "is_open": true
+        },
+        {
+          "key": "M6-3013",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-3013",
+          "summary": "Wifi Client lost internet connection at medium interval ",
+          "priority": "P2",
+          "status": "Triage",
+          "is_open": true
+        }
+      ]
+    },
+    {
+      "size": 3,
+      "members": [
+        {
+          "key": "M6-1324",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-1324",
+          "summary": "SliderII - [IR-235] Whenever connecting to mobile network message asking to confirm APN appears and disappears",
+          "priority": "P4",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-2520",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2520",
+          "summary": "Incorrect message on UI when E/G/MM network reject code returned",
+          "priority": "P1",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-2524",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2524",
+          "summary": "EMM reject and UI display improvement",
+          "priority": "P3",
+          "status": "Closed",
+          "is_open": false
+        }
+      ]
+    },
+    {
+      "size": 3,
+      "members": [
+        {
+          "key": "M6-1234",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-1234",
+          "summary": "SliderII - [IR-173] Battery Heat mode and device hot",
+          "priority": "P2",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-2461",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2461",
+          "summary": "StingrayII - [IR-011] Battery Stuck at 70% charging level for last couple of days",
+          "priority": "P2",
+          "status": "Open",
+          "is_open": true
+        },
+        {
+          "key": "M6-440",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-440",
+          "summary": "After 48 hours in stability test, battery charging source = NONE",
+          "priority": "P3",
+          "status": "Triage",
+          "is_open": true
+        }
+      ]
+    },
+    {
+      "size": 3,
+      "members": [
+        {
+          "key": "M6-2268",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2268",
+          "summary": "Aspire - [IR-044] No 6 Ghz Option for WiFi Band",
+          "priority": "P2",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-2295",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2295",
+          "summary": "Aspire - [IR-061] No 6GHz WiFi signal",
+          "priority": "P2",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-2298",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2298",
+          "summary": "Aspire - [IR-064] wi-fi 6e not available",
+          "priority": "P2",
+          "status": "Closed",
+          "is_open": false
+        }
+      ]
+    },
+    {
+      "size": 3,
+      "members": [
+        {
+          "key": "M6-1767",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-1767",
+          "summary": "Traveler - [IR-047] Switching from \"Ethernet + Cellular\" to \"Cellular\" only - NO Internet",
+          "priority": "P2",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-2020",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2020",
+          "summary": "Traveler - [IR-097] No internet after removing Ethernet (used for Data Offloading) and switching only to Mobile connection",
+          "priority": "P3",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-2109",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2109",
+          "summary": "CLONE - Traveler - [IR-047] Switching from \"Ethernet + Cellular\" to \"Cellular\" only - NO Internet",
+          "priority": "P2",
+          "status": "Closed",
+          "is_open": false
+        }
+      ]
+    },
+    {
+      "size": 3,
+      "members": [
+        {
+          "key": "M6-2074",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2074",
+          "summary": "Forceful OOM during idle test with insight onboarded after 3 days",
+          "priority": "P1",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-619",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-619",
+          "summary": "APPS Crash - Kernel panic - not syncing: FORCEFUL PANIC FOR OOM",
+          "priority": "P2",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-879",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-879",
+          "summary": "APPS Crash - Kernel panic - not syncing: FORCEFUL PANIC FOR OOM",
+          "priority": "P2",
+          "status": "Closed",
+          "is_open": false
+        }
+      ]
+    },
+    {
+      "size": 3,
+      "members": [
+        {
+          "key": "M6-1678",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-1678",
+          "summary": "After FR, device sometimes will randomly do another reboot during onboarding",
+          "priority": "P4",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-2046",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2046",
+          "summary": "Traveler - [IR-098] Restart while setting up the Wifi",
+          "priority": "P4",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-2051",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2051",
+          "summary": "Traveler - [IR-099] Double reboot after factory reset",
+          "priority": "P4",
+          "status": "Closed",
+          "is_open": false
+        }
+      ]
+    },
+    {
+      "size": 3,
+      "members": [
+        {
+          "key": "M6-1898",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-1898",
+          "summary": "Ripple - [IR-005] Device reboot when i try to scroll the language list (without changeing the language)",
+          "priority": "P2",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-1915",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-1915",
+          "summary": "Ripple - [IR-022] Unexpected reboot",
+          "priority": "P4",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-2004",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2004",
+          "summary": "Ripple - [IR-095] Router reboot while entering WiFi password",
+          "priority": "P2",
+          "status": "Closed",
+          "is_open": false
+        }
+      ]
+    },
+    {
+      "size": 3,
+      "members": [
+        {
+          "key": "M6-1981",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-1981",
+          "summary": "Ripple - [IR-079] Charge indicator blinking and device not fully charged after a full night on charger",
+          "priority": "P4",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-1984",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-1984",
+          "summary": "Ripple - [IR-082] Charging, button, temperature",
+          "priority": "P4",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-1991",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-1991",
+          "summary": "Ripple - [IR-088] Battery remains at 70%",
+          "priority": "P4",
+          "status": "Closed",
+          "is_open": false
+        }
+      ]
+    },
+    {
+      "size": 3,
+      "members": [
+        {
+          "key": "M6-1656",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-1656",
+          "summary": "Stingray - [IR-050] Mobile Router rebooted during setup process",
+          "priority": "P2",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-1950",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-1950",
+          "summary": "Stingray - [IR-097] 2. After factory reset, during onboarding process, does the device have an extra reboot",
+          "priority": "P4",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-1951",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-1951",
+          "summary": "Stingray - [IR-098] Device reboot during onboard/setup",
+          "priority": "P4",
+          "status": "Closed",
+          "is_open": false
+        }
+      ]
+    },
+    {
+      "size": 3,
+      "members": [
+        {
+          "key": "M6-1413",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-1413",
+          "summary": "SliderII - [IR-257] Following update to firmware: 10.04.24.00 / PRI: 00.32.  network name is now 000-00",
+          "priority": "P4",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-1415",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-1415",
+          "summary": "SliderII - [IR-258] Provider not named correctly ",
+          "priority": "P4",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-1925",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-1925",
+          "summary": "Ripple - [IR-032] [Cosmetic] Wrong registerNetworkDisplay",
+          "priority": "P4",
+          "status": "Closed",
+          "is_open": false
+        }
+      ]
+    },
+    {
+      "size": 3,
+      "members": [
+        {
+          "key": "M6-1388",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-1388",
+          "summary": "Device stuck at searching after a drive test ,when going in/out of service",
+          "priority": "P2",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-1851",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-1851",
+          "summary": "Integrate r00332.1.27958.1 to 1.2 trunk",
+          "priority": "P2",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-856",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-856",
+          "summary": "cannot get a data connection after moving from a no-service area to service area",
+          "priority": "P2",
+          "status": "Closed",
+          "is_open": false
+        }
+      ]
+    },
+    {
+      "size": 3,
+      "members": [
+        {
+          "key": "M6-1501",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-1501",
+          "summary": "[M5][M6] unofficial unlock tool available on internet",
+          "priority": "P2",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-1584",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-1584",
+          "summary": "Need to update tools and manufacturing processes to prevent device from being hacked",
+          "priority": "P2",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-1702",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-1702",
+          "summary": "Improve security control for M6 devices",
+          "priority": "P0",
+          "status": "Closed",
+          "is_open": false
+        }
+      ]
+    },
+    {
+      "size": 3,
+      "members": [
+        {
+          "key": "M6-1168",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-1168",
+          "summary": "SliderII - [IR-129] App Mobile - WIFI profiles",
+          "priority": "P3",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-1311",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-1311",
+          "summary": "SliderII - [IR-224] Unable to set WIFI 6 using mobile app",
+          "priority": "P4",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-1695",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-1695",
+          "summary": "Stingray - [IR-068] Mobile App: No Option to turn on and change WiFi band to 6G on the mobile app when mobile router is working of Power Adapter",
+          "priority": "P4",
+          "status": "Closed",
+          "is_open": false
+        }
+      ]
+    },
+    {
+      "size": 3,
+      "members": [
+        {
+          "key": "M6-1315",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-1315",
+          "summary": "SliderII - [IR-228] SMS Memory Full",
+          "priority": "P4",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-1392",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-1392",
+          "summary": "SMS memory full warning appears without any SMS (VZN SIM)",
+          "priority": "P3",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-1519",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-1519",
+          "summary": "SMS full using Verizon SIM",
+          "priority": "P2",
+          "status": "Closed",
+          "is_open": false
+        }
+      ]
+    },
+    {
+      "size": 3,
+      "members": [
+        {
+          "key": "M6-1165",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-1165",
+          "summary": "SliderII - [IR-126] Dual Band 2.4Ghz - 5Ghz - Wifi6E",
+          "priority": "P2",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-1166",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-1166",
+          "summary": "SliderII - [IR-127] Dual Band 2.4Ghz - 5Ghz - I always see only one active",
+          "priority": "P2",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-1276",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-1276",
+          "summary": "SliderII - [IR-203] Samsung S6 EDGE - Can't connect to WIFI",
+          "priority": "P4",
+          "status": "Closed",
+          "is_open": false
+        }
+      ]
+    },
+    {
+      "size": 3,
+      "members": [
+        {
+          "key": "M6-799",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-799",
+          "summary": "[MR6150_NA][SPE-011][IR-023][IR-043] model.json missing 5G information",
+          "priority": "P3",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-825",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-825",
+          "summary": "Slider - [IR-023] model.json Missing Band Info",
+          "priority": "P4",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-845",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-845",
+          "summary": "Slider - [IR-043] NR5G band info missing from JSON",
+          "priority": "P4",
+          "status": "Closed",
+          "is_open": false
+        }
+      ]
+    },
+    {
+      "size": 3,
+      "members": [
+        {
+          "key": "M6-276",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-276",
+          "summary": "After reboot LCDUI shows airplane mode icon before showing network signal bar icon",
+          "priority": "P4",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-427",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-427",
+          "summary": "UI displays airplane mode on bootup with airplane mode off",
+          "priority": "P2",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-466",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-466",
+          "summary": "[Dish][DEF-4485] Connection status symbols/AP mode symbol on device UI lags in updating",
+          "priority": "P3",
+          "status": "Closed",
+          "is_open": false
+        }
+      ]
+    },
+    {
+      "size": 2,
+      "members": [
+        {
+          "key": "M6-3000",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-3000",
+          "summary": "Https support on Web Interface",
+          "priority": "P2",
+          "status": "Triage",
+          "is_open": true
+        },
+        {
+          "key": "M7-1409",
+          "url": "",
+          "summary": "(ticket from another project)",
+          "priority": "",
+          "status": "",
+          "is_open": false
+        }
+      ]
+    },
+    {
+      "size": 2,
+      "members": [
+        {
+          "key": "M6-2917",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2917",
+          "summary": "failover backhaul wan change to LTE but very slow",
+          "priority": "P1",
+          "status": "To Be Fixed",
+          "is_open": true
+        },
+        {
+          "key": "M6-2971",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2971",
+          "summary": "M3 - Failover to 4G/5G takes longer than 30 seconds",
+          "priority": "P2",
+          "status": "Triage",
+          "is_open": true
+        }
+      ]
+    },
+    {
+      "size": 2,
+      "members": [
+        {
+          "key": "M6-2947",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2947",
+          "summary": "[Cradle Dongle]  Failover backhaul keeps switching between ETH and LTE using cradle",
+          "priority": "P2",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-2959",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2959",
+          "summary": "[CradleDongle] Unable to use ethernet offloading (with 4G/5G backup mode enabled) after unplugging/plugging ethernet cable  ",
+          "priority": "P3",
+          "status": "Closed",
+          "is_open": false
+        }
+      ]
+    },
+    {
+      "size": 2,
+      "members": [
+        {
+          "key": "M6-2924",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2924",
+          "summary": "[CradleDongle] Unable to surf internet after Warm reboot using NBO+Cradle/Dongle",
+          "priority": "P0",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-2932",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2932",
+          "summary": "[M6][CradleDongle] Cradle is not detected after reboot on NBO",
+          "priority": "P3",
+          "status": "Closed",
+          "is_open": false
+        }
+      ]
+    },
+    {
+      "size": 2,
+      "members": [
+        {
+          "key": "M6-2894",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2894",
+          "summary": "Warm reboot (adb shell reboot) causing detection issue on Netgear FW",
+          "priority": "P3",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-2910",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2910",
+          "summary": "M6 cannot warm reboot in NBO mode with PD PA/MD200 cradle",
+          "priority": "P1",
+          "status": "Closed",
+          "is_open": false
+        }
+      ]
+    },
+    {
+      "size": 2,
+      "members": [
+        {
+          "key": "M6-2884",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2884",
+          "summary": "[CradleDongle] No Data if device is rebooted while docked to Cradle",
+          "priority": "P1",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-2906",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2906",
+          "summary": "Failed to detect cradle after software reboot",
+          "priority": "P4",
+          "status": "Closed",
+          "is_open": false
+        }
+      ]
+    },
+    {
+      "size": 2,
+      "members": [
+        {
+          "key": "M6-2887",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2887",
+          "summary": "[CradleDongle] Unsupported Accessory Notification when plug in PA",
+          "priority": "P2",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M7-1832",
+          "url": "",
+          "summary": "(ticket from another project)",
+          "priority": "",
+          "status": "",
+          "is_open": false
+        }
+      ]
+    },
+    {
+      "size": 2,
+      "members": [
+        {
+          "key": "M6-2866",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2866",
+          "summary": "M3 - Increase fast charge mode (sleep) charging current to 2A",
+          "priority": "P3",
+          "status": "Open",
+          "is_open": true
+        },
+        {
+          "key": "M7-848",
+          "url": "",
+          "summary": "(ticket from another project)",
+          "priority": "",
+          "status": "",
+          "is_open": false
+        }
+      ]
+    },
+    {
+      "size": 2,
+      "members": [
+        {
+          "key": "M6-2810",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2810",
+          "summary": "Paragon_MR3150 - [IR-099] Black screen when inserting Simyo SIM (swiapp unexpected signal SIGSEGV)",
+          "priority": "P2",
+          "status": "For Review",
+          "is_open": true
+        },
+        {
+          "key": "M6-2811",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2811",
+          "summary": "M3 Paragon_MR3150 - [IR-099] Black screen when inserting Simyo SIM (swiapp unexpected signal SIGSEGV)",
+          "priority": "P1",
+          "status": "Closed",
+          "is_open": false
+        }
+      ]
+    },
+    {
+      "size": 2,
+      "members": [
+        {
+          "key": "M6-2732",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2732",
+          "summary": "M3 Disable UART/debug ports in MH3150",
+          "priority": "P2",
+          "status": "New",
+          "is_open": true
+        },
+        {
+          "key": "M6-2765",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2765",
+          "summary": "Disable UART terminal",
+          "priority": "P4",
+          "status": "For Review",
+          "is_open": true
+        }
+      ]
+    },
+    {
+      "size": 2,
+      "members": [
+        {
+          "key": "M6-2739",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2739",
+          "summary": "[M3-EU] Sometimes unable to browse Internet over WiFi connection",
+          "priority": "P0",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-2759",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2759",
+          "summary": "[M3-EU] Wi-Fi Tput not working for 2.4GHz, 5GHz ",
+          "priority": "P4",
+          "status": "Closed",
+          "is_open": false
+        }
+      ]
+    },
+    {
+      "size": 2,
+      "members": [
+        {
+          "key": "M6-2690",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2690",
+          "summary": "Shipping FW for M3 ",
+          "priority": "P3",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-2702",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2702",
+          "summary": "M3 FW package ",
+          "priority": "P2",
+          "status": "For Review",
+          "is_open": true
+        }
+      ]
+    },
+    {
+      "size": 2,
+      "members": [
+        {
+          "key": "M6-2697",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2697",
+          "summary": "Router Analytics: minimal RA from MHS even when user opt out",
+          "priority": "P1",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M7-477",
+          "url": "",
+          "summary": "(ticket from another project)",
+          "priority": "",
+          "status": "",
+          "is_open": false
+        }
+      ]
+    },
+    {
+      "size": 2,
+      "members": [
+        {
+          "key": "M6-2685",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2685",
+          "summary": "AutoAPN MVNO comparing doesn't work when database version increase",
+          "priority": "P3",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-2688",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2688",
+          "summary": "default custom APN is replaced with new autoapn after update ",
+          "priority": "P0",
+          "status": "Closed",
+          "is_open": false
+        }
+      ]
+    },
+    {
+      "size": 2,
+      "members": [
+        {
+          "key": "M6-2652",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2652",
+          "summary": "RA thermal skips L1 and jumps to L2 state directly for both On-Battery and NBO scenario",
+          "priority": "P2",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-2653",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2653",
+          "summary": "RA thermal incorrectly increments L1/L2 counts",
+          "priority": "P1",
+          "status": "Closed",
+          "is_open": false
+        }
+      ]
+    },
+    {
+      "size": 2,
+      "members": [
+        {
+          "key": "M6-2540",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2540",
+          "summary": "AspireII - [IR-011] Auto APN Issue",
+          "priority": "P2",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-2545",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2545",
+          "summary": "AspireII - [IR-012] Auto-detected wrong APN Docomo name.",
+          "priority": "P3",
+          "status": "Closed",
+          "is_open": false
+        }
+      ]
+    },
+    {
+      "size": 2,
+      "members": [
+        {
+          "key": "M6-2349",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2349",
+          "summary": "[EU] [M6]Missing notification message to end user when device enters in thermal mitigation ",
+          "priority": "P2",
+          "status": "Closed",
+          "is_open": false
+        },
+        {
+          "key": "M6-2504",
+          "url": "https://netgearcloud.atlassian.net/browse/M6-2504",
+          "summary": "Optimizing Thermal Mitigation For M6 ",
+          "priority": "P0",
+          "status": "Closed",
+          "is_open": false
+        }
+      ]
+    }
+  ]
+}

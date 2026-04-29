@@ -1,0 +1,179 @@
+================================================================
+  mAIchael — Reddit & Forum Post Analysis (Netgear)
+  65 posts · analyzed 2026-04-22
+================================================================
+
+OVERALL SENTIMENT
+────────────────────────────────────────────────────────────────
+  Good     :   10  (15%)
+  Neutral  :   53  (82%)
+  Bad      :    2  (3%)
+
+BREAKDOWN BY SOURCE
+────────────────────────────────────────────────────────────────
+  netgear_forum         total=30  good=5  neutral=24  bad=1
+     10×  Performance / speed
+      9×  Software / firmware
+      7×  Compatibility / interoperability
+      1×  Other / general
+      1×  Setup / installation
+  reddit                total=35  good=5  neutral=29  bad=1
+     23×  Other / general
+      4×  Software / firmware
+      3×  Performance / speed
+      2×  Customer support
+      2×  Compatibility / interoperability
+
+ISSUE FREQUENCY (posts may have multiple tags)
+────────────────────────────────────────────────────────────────
+    24  Other / general
+    13  Performance / speed
+    13  Software / firmware
+     9  Compatibility / interoperability
+     2  Setup / installation
+     2  Customer support
+     1  Hardware / build quality
+     1  Reliability / stability
+
+FEATURES RANKED BY BAD FEEDBACK
+────────────────────────────────────────────────────────────────
+  Rank  Feature                                 Bad  Neutral  Good
+  ────  ───────                                 ───  ───────  ────
+  1     Performance / speed                       1        9     3
+  2     Customer support                          1        1     0
+
+FEATURES RANKED BY GOOD FEEDBACK
+────────────────────────────────────────────────────────────────
+  Rank  Feature                                 Good  Neutral  Bad
+  ────  ───────                                 ────  ───────  ───
+  1     Performance / speed                        3        9    1
+  2     Software / firmware                        3       10    0
+  3     Compatibility / interoperability           2        7    0
+  4     Other / general                            1       23    0
+  5     Reliability / stability                    1        0    0
+
+PRODUCTS RANKED BY BAD FEEDBACK
+────────────────────────────────────────────────────────────────
+  1. AC1900                bad=1  neutral=4  good=0  total=5
+
+PRODUCTS RANKED BY GOOD FEEDBACK
+────────────────────────────────────────────────────────────────
+  1. BE550                 good=3  neutral=1  bad=0  total=4
+  2. R7000                 good=2  neutral=1  bad=0  total=3
+  3. RAX200                good=1  neutral=0  bad=0  total=1
+  4. RAXE300               good=1  neutral=0  bad=0  total=1
+  5. RS500                 good=1  neutral=0  bad=0  total=1
+
+RECURRING THEMES (grouped similar posts)
+────────────────────────────────────────────────────────────────
+
+  [App / web UI problems]  23 posts  (good=1 neutral=21 bad=1)
+    · [netgear_forum ] [AX1600]  AX1600 - new out of box - default password not working
+    · [netgear_forum ]  model CAX30 Netflix will not connect
+    · [netgear_forum ]  Upgrading to a new router with existing account
+    · [netgear_forum ]  I can't get it to setup via the app
+    + [netgear_forum ] [R7000]  Best WiFi 5 Router?
+    · [reddit        ]  Netgear becomes the first consumer router company in th
+    · [reddit        ]  Netgear becomes the first consumer router company in th
+    · [reddit        ]  Netgear becomes the first consumer router company in th
+    · [reddit        ]  Netgear becomes the first consumer router company in th
+    · [reddit        ]  Netgear becomes the first consumer router company in th
+    · [reddit        ]  Netgear becomes the first consumer router company in th
+    · [reddit        ]  Netgear becomes the first consumer router company in th
+    · [reddit        ]  Netgear becomes the first consumer router company in th
+    · [reddit        ]  Netgear becomes the first consumer router company in th
+    · [reddit        ]  Netgear becomes the first consumer router company in th
+    · [reddit        ]  Netgear becomes the first consumer router company in th
+    ! [reddit        ] [AC1900]  Netgear is a scam company
+    · [reddit        ] [AC1900]  Netgear is a scam company
+    · [reddit        ] [AC1900]  Netgear is a scam company
+    · [reddit        ] [MARCH2026]  Netgear is the first company to receive conditional app
+    · [reddit        ] [IN2026]  Netgear is the first company to receive conditional app
+    · [reddit        ] [MARCH2026]  Netgear is the first company to receive conditional app
+    · [reddit        ] [MARCH2026]  Netgear is the first company to receive conditional app
+
+  [Firmware update issues]  20 posts  (good=5 neutral=14 bad=1)
+    · [netgear_forum ] [AX1800]  Upgrading from Netgear AX1800 to RS300
+    + [netgear_forum ] [RAX200]  netgear rax200
+    + [netgear_forum ] [RAXE300]  RAXE300 serving DHCP despite AP mode
+    · [netgear_forum ]  Upgrade firmware
+    + [netgear_forum ]  VPN setup on NETGEAR router causing high latency and re
+    ! [netgear_forum ]  Need recommendations
+    · [netgear_forum ] [R8000P]  R8000P firmware - 1.4.4.94_1.3.56 (beta version)
+    · [netgear_forum ]  RBR40 Blinking White Light
+    · [netgear_forum ]  RBS20 bricked? red power led flashing
+    · [netgear_forum ]  Looks like today is the day for firmware updates
+    · [netgear_forum ]  RBR50-V2.7.6.6 firmware install issues
+    + [netgear_forum ]  RBS50Yv2
+    · [reddit        ]  Netgear becomes the first consumer router company in th
+    · [reddit        ]  Netgear becomes the first consumer router company in th
+    · [reddit        ] [AX6000]  Netgear router "end of service email" how serious is th
+    · [reddit        ] [AX6000]  Netgear router "end of service email" how serious is th
+    + [reddit        ] [BE550]  Netgear or Tplink for my next router. Thoughts?
+    · [reddit        ] [MARCH2026]  Netgear is the first company to receive conditional app
+    · [reddit        ] [MARCH2026]  Netgear is the first company to receive conditional app
+    · [reddit        ] [IN2026]  Netgear is the first company to receive conditional app
+
+  [WiFi band / signal issues]  16 posts  (good=3 neutral=13 bad=0)
+    · [netgear_forum ] [AX5400]  Data Blackmail via Router Function?
+    · [netgear_forum ]  Nighthawk RAX30
+    · [netgear_forum ]  Security Email
+    · [netgear_forum ]  USB HD attach to R6900v2
+    · [netgear_forum ]  I was having some issues with the 2.4GHz not showing pr
+    · [netgear_forum ] [R6350]  R7450 AP Mode Stop Guest access LAN
+    · [netgear_forum ]  How to remove device? And account?
+    · [netgear_forum ]  RBS2.0 satellite
+    · [netgear_forum ] [Orbi RBS50Y outdoor]  Resetting Orbi RBS50Y outdoor satellite
+    · [reddit        ] [AC1900]  Netgear is a scam company
+    · [reddit        ] [AC1900]  Netgear is a scam company
+    · [reddit        ] [R7000]  Netgear is a scam company
+    · [reddit        ] [AX6000]  Netgear router "end of service email" how serious is th
+    + [reddit        ] [RS500]  Netgear or Tplink for my next router. Thoughts?
+    + [reddit        ] [BE550]  Netgear or Tplink for my next router. Thoughts?
+    + [reddit        ] [R7000]  Netgear or Tplink for my next router. Thoughts?
+
+  [VPN setup / compatibility]  3 posts  (good=0 neutral=3 bad=0)
+    · [netgear_forum ]  RAX48 VPN?
+    · [netgear_forum ]  RBR50 VPN Setup with OpenVPN Client on Mac
+    · [netgear_forum ] [Orbi VPN server]  using Orbi VPN server with User Name/Password
+
+  [Device won't connect / boot]  2 posts  (good=1 neutral=1 bad=0)
+    · [netgear_forum ] [R7800]  R7800 reboots in AP mode
+    + [reddit        ] [BE550]  Netgear or Tplink for my next router. Thoughts?
+
+  [Other]  1 posts  (good=0 neutral=1 bad=0)
+    · [reddit        ] [BE550]  Netgear or Tplink for my next router. Thoughts?
+
+TOP ENGAGED POSTS (by likes)
+────────────────────────────────────────────────────────────────
+   231 likes  [neutral]  Netgear becomes the first consumer router company 
+             reddit  https://www.reddit.com/r/HomeNetworking/comments/1sljp0z/netgear_becom
+   129 likes  [neutral]  Netgear is the first company to receive conditiona
+             reddit  https://www.reddit.com/r/HomeNetworking/comments/1sljq0r/netgear_is_th
+    88 likes  [neutral]  Netgear is the first company to receive conditiona
+             reddit  https://www.reddit.com/r/HomeNetworking/comments/1sljq0r/netgear_is_th
+    77 likes  [neutral]  Netgear is the first company to receive conditiona
+             reddit  https://www.reddit.com/r/HomeNetworking/comments/1sljq0r/netgear_is_th
+    41 likes  [neutral]  Netgear becomes the first consumer router company 
+             reddit  https://www.reddit.com/r/HomeNetworking/comments/1sljp0z/netgear_becom
+    36 likes  [neutral]  Netgear is the first company to receive conditiona
+             reddit  https://www.reddit.com/r/HomeNetworking/comments/1sljq0r/netgear_is_th
+    21 likes  [neutral]  Netgear is the first company to receive conditiona
+             reddit  https://www.reddit.com/r/HomeNetworking/comments/1sljq0r/netgear_is_th
+    19 likes  [neutral]  Netgear becomes the first consumer router company 
+             reddit  https://www.reddit.com/r/HomeNetworking/comments/1sljp0z/netgear_becom
+    18 likes  [neutral]  Netgear becomes the first consumer router company 
+             reddit  https://www.reddit.com/r/HomeNetworking/comments/1sljp0z/netgear_becom
+    18 likes  [neutral]  Netgear is a scam company
+             reddit  https://www.reddit.com/r/HomeNetworking/comments/1qii085/netgear_is_a_
+
+KEY INSIGHTS
+────────────────────────────────────────────────────────────────
+  • Most Reddit posts are replies to a single FCC approval thread — overwhelmingly negative brand sentiment, even when labeled 'neutral' by the scraper.
+  • Customer support is the strongest driver of negative sentiment on Reddit, with users reporting being charged for basic troubleshooting.
+  • Firmware / software issues dominate forum complaints; many users report update failures, missing updates, or bricked devices after updates.
+  • Compatibility (VPN, AP mode, mesh, third-party devices) is the second most common forum pain point.
+  • Positive posts are almost exclusively from users who found a workaround or solution themselves — not praise for Netgear.
+  • Product model data is unreliable for Reddit posts (most are null); forum posts have cleaner model attribution.
+
+================================================================

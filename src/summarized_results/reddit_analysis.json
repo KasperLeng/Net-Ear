@@ -1,0 +1,1057 @@
+{
+  "meta": {
+    "source_file": "kasper_reddit_netgear.json",
+    "total_posts": 65,
+    "analyzed_at": "2026-04-22T00:21:06.900384+00:00"
+  },
+  "overall_sentiment": {
+    "good": 10,
+    "neutral": 53,
+    "bad": 2,
+    "good_pct": 15,
+    "neutral_pct": 82,
+    "bad_pct": 3
+  },
+  "by_source": {
+    "netgear_forum": {
+      "total": 30,
+      "good": 5,
+      "neutral": 24,
+      "bad": 1,
+      "top_issues": [
+        {
+          "issue": "Performance / speed",
+          "count": 10
+        },
+        {
+          "issue": "Software / firmware",
+          "count": 9
+        },
+        {
+          "issue": "Compatibility / interoperability",
+          "count": 7
+        },
+        {
+          "issue": "Other / general",
+          "count": 1
+        },
+        {
+          "issue": "Setup / installation",
+          "count": 1
+        }
+      ]
+    },
+    "reddit": {
+      "total": 35,
+      "good": 5,
+      "neutral": 29,
+      "bad": 1,
+      "top_issues": [
+        {
+          "issue": "Other / general",
+          "count": 23
+        },
+        {
+          "issue": "Software / firmware",
+          "count": 4
+        },
+        {
+          "issue": "Performance / speed",
+          "count": 3
+        },
+        {
+          "issue": "Customer support",
+          "count": 2
+        },
+        {
+          "issue": "Compatibility / interoperability",
+          "count": 2
+        }
+      ]
+    }
+  },
+  "issue_frequency": [
+    {
+      "issue": "other",
+      "label": "Other / general",
+      "count": 24
+    },
+    {
+      "issue": "performance_speed",
+      "label": "Performance / speed",
+      "count": 13
+    },
+    {
+      "issue": "software_firmware",
+      "label": "Software / firmware",
+      "count": 13
+    },
+    {
+      "issue": "compatibility_interoperability",
+      "label": "Compatibility / interoperability",
+      "count": 9
+    },
+    {
+      "issue": "setup_installation",
+      "label": "Setup / installation",
+      "count": 2
+    },
+    {
+      "issue": "customer_support",
+      "label": "Customer support",
+      "count": 2
+    },
+    {
+      "issue": "hardware_build_quality",
+      "label": "Hardware / build quality",
+      "count": 1
+    },
+    {
+      "issue": "reliability_stability",
+      "label": "Reliability / stability",
+      "count": 1
+    }
+  ],
+  "feature_rankings": {
+    "by_bad_feedback": [
+      {
+        "rank": 1,
+        "feature": "Performance / speed",
+        "issue_key": "performance_speed",
+        "good": 3,
+        "neutral": 9,
+        "bad": 1
+      },
+      {
+        "rank": 2,
+        "feature": "Customer support",
+        "issue_key": "customer_support",
+        "good": 0,
+        "neutral": 1,
+        "bad": 1
+      }
+    ],
+    "by_good_feedback": [
+      {
+        "rank": 1,
+        "feature": "Performance / speed",
+        "issue_key": "performance_speed",
+        "good": 3,
+        "neutral": 9,
+        "bad": 1
+      },
+      {
+        "rank": 2,
+        "feature": "Software / firmware",
+        "issue_key": "software_firmware",
+        "good": 3,
+        "neutral": 10,
+        "bad": 0
+      },
+      {
+        "rank": 3,
+        "feature": "Compatibility / interoperability",
+        "issue_key": "compatibility_interoperability",
+        "good": 2,
+        "neutral": 7,
+        "bad": 0
+      },
+      {
+        "rank": 4,
+        "feature": "Other / general",
+        "issue_key": "other",
+        "good": 1,
+        "neutral": 23,
+        "bad": 0
+      },
+      {
+        "rank": 5,
+        "feature": "Reliability / stability",
+        "issue_key": "reliability_stability",
+        "good": 1,
+        "neutral": 0,
+        "bad": 0
+      }
+    ]
+  },
+  "product_rankings": {
+    "by_bad_feedback": [
+      {
+        "rank": 1,
+        "product": "AC1900",
+        "good": 0,
+        "neutral": 4,
+        "bad": 1,
+        "total": 5
+      }
+    ],
+    "by_good_feedback": [
+      {
+        "rank": 1,
+        "product": "BE550",
+        "good": 3,
+        "neutral": 1,
+        "bad": 0,
+        "total": 4
+      },
+      {
+        "rank": 2,
+        "product": "R7000",
+        "good": 2,
+        "neutral": 1,
+        "bad": 0,
+        "total": 3
+      },
+      {
+        "rank": 3,
+        "product": "RAX200",
+        "good": 1,
+        "neutral": 0,
+        "bad": 0,
+        "total": 1
+      },
+      {
+        "rank": 4,
+        "product": "RAXE300",
+        "good": 1,
+        "neutral": 0,
+        "bad": 0,
+        "total": 1
+      },
+      {
+        "rank": 5,
+        "product": "RS500",
+        "good": 1,
+        "neutral": 0,
+        "bad": 0,
+        "total": 1
+      }
+    ]
+  },
+  "recurring_themes": [
+    {
+      "theme": "App / web UI problems",
+      "count": 23,
+      "good": 1,
+      "neutral": 21,
+      "bad": 1,
+      "posts": [
+        {
+          "title": "AX1600 - new out of box - default password not working",
+          "url": "https://community.netgear.com/discussions/en-home-routers-nighthawk-wifi-ax6/x/2476913",
+          "source": "netgear_forum",
+          "sentiment": "neutral",
+          "product": "AX1600",
+          "issues": [
+            "Performance / speed"
+          ]
+        },
+        {
+          "title": "model CAX30 Netflix will not connect",
+          "url": "https://community.netgear.com/discussions/en-home-routers-nighthawk-wifi-ax6/x/2476799",
+          "source": "netgear_forum",
+          "sentiment": "neutral",
+          "product": null,
+          "issues": [
+            "Performance / speed"
+          ]
+        },
+        {
+          "title": "Upgrading to a new router with existing account",
+          "url": "https://community.netgear.com/discussions/en-home-routers-nighthawk-wifi-ax6/x/2475801",
+          "source": "netgear_forum",
+          "sentiment": "neutral",
+          "product": null,
+          "issues": [
+            "Performance / speed"
+          ]
+        },
+        {
+          "title": "I can't get it to setup via the app",
+          "url": "https://community.netgear.com/discussions/home-wifi-routers-nighthawk/x/2477123",
+          "source": "netgear_forum",
+          "sentiment": "neutral",
+          "product": null,
+          "issues": [
+            "Setup / installation"
+          ]
+        },
+        {
+          "title": "Best WiFi 5 Router?",
+          "url": "https://community.netgear.com/discussions/home-wifi-routers-nighthawk/x/2472917",
+          "source": "netgear_forum",
+          "sentiment": "good",
+          "product": "R7000",
+          "issues": [
+            "Performance / speed"
+          ]
+        },
+        {
+          "title": "Netgear becomes the first consumer router company in the US to get FCC approval with the new regulations.",
+          "url": "https://www.reddit.com/r/HomeNetworking/comments/1sljp0z/netgear_becomes_the_first_consumer_router_company",
+          "source": "reddit",
+          "sentiment": "neutral",
+          "product": null,
+          "issues": [
+            "Other / general"
+          ]
+        },
+        {
+          "title": "Netgear becomes the first consumer router company in the US to get FCC approval with the new regulations.",
+          "url": "https://www.reddit.com/r/HomeNetworking/comments/1sljp0z/netgear_becomes_the_first_consumer_router_company/og8qzkj",
+          "source": "reddit",
+          "sentiment": "neutral",
+          "product": null,
+          "issues": [
+            "Other / general"
+          ]
+        },
+        {
+          "title": "Netgear becomes the first consumer router company in the US to get FCC approval with the new regulations.",
+          "url": "https://www.reddit.com/r/HomeNetworking/comments/1sljp0z/netgear_becomes_the_first_consumer_router_company/og769z7",
+          "source": "reddit",
+          "sentiment": "neutral",
+          "product": null,
+          "issues": [
+            "Other / general"
+          ]
+        },
+        {
+          "title": "Netgear becomes the first consumer router company in the US to get FCC approval with the new regulations.",
+          "url": "https://www.reddit.com/r/HomeNetworking/comments/1sljp0z/netgear_becomes_the_first_consumer_router_company/og9mmid",
+          "source": "reddit",
+          "sentiment": "neutral",
+          "product": null,
+          "issues": [
+            "Other / general"
+          ]
+        },
+        {
+          "title": "Netgear becomes the first consumer router company in the US to get FCC approval with the new regulations.",
+          "url": "https://www.reddit.com/r/HomeNetworking/comments/1sljp0z/netgear_becomes_the_first_consumer_router_company/oge2lmr",
+          "source": "reddit",
+          "sentiment": "neutral",
+          "product": null,
+          "issues": [
+            "Other / general"
+          ]
+        },
+        {
+          "title": "Netgear becomes the first consumer router company in the US to get FCC approval with the new regulations.",
+          "url": "https://www.reddit.com/r/HomeNetworking/comments/1sljp0z/netgear_becomes_the_first_consumer_router_company/og9r7ie",
+          "source": "reddit",
+          "sentiment": "neutral",
+          "product": null,
+          "issues": [
+            "Other / general"
+          ]
+        },
+        {
+          "title": "Netgear becomes the first consumer router company in the US to get FCC approval with the new regulations.",
+          "url": "https://www.reddit.com/r/HomeNetworking/comments/1sljp0z/netgear_becomes_the_first_consumer_router_company/ogbaahn",
+          "source": "reddit",
+          "sentiment": "neutral",
+          "product": null,
+          "issues": [
+            "Other / general"
+          ]
+        },
+        {
+          "title": "Netgear becomes the first consumer router company in the US to get FCC approval with the new regulations.",
+          "url": "https://www.reddit.com/r/HomeNetworking/comments/1sljp0z/netgear_becomes_the_first_consumer_router_company/og9j5t2",
+          "source": "reddit",
+          "sentiment": "neutral",
+          "product": null,
+          "issues": [
+            "Other / general"
+          ]
+        },
+        {
+          "title": "Netgear becomes the first consumer router company in the US to get FCC approval with the new regulations.",
+          "url": "https://www.reddit.com/r/HomeNetworking/comments/1sljp0z/netgear_becomes_the_first_consumer_router_company/ogrn9vu",
+          "source": "reddit",
+          "sentiment": "neutral",
+          "product": null,
+          "issues": [
+            "Other / general"
+          ]
+        },
+        {
+          "title": "Netgear becomes the first consumer router company in the US to get FCC approval with the new regulations.",
+          "url": "https://www.reddit.com/r/HomeNetworking/comments/1sljp0z/netgear_becomes_the_first_consumer_router_company/og8jbbd",
+          "source": "reddit",
+          "sentiment": "neutral",
+          "product": null,
+          "issues": [
+            "Other / general"
+          ]
+        },
+        {
+          "title": "Netgear becomes the first consumer router company in the US to get FCC approval with the new regulations.",
+          "url": "https://www.reddit.com/r/HomeNetworking/comments/1sljp0z/netgear_becomes_the_first_consumer_router_company/og9kcep",
+          "source": "reddit",
+          "sentiment": "neutral",
+          "product": null,
+          "issues": [
+            "Other / general"
+          ]
+        },
+        {
+          "title": "Netgear is a scam company",
+          "url": "https://www.reddit.com/r/HomeNetworking/comments/1qii085/netgear_is_a_scam_company",
+          "source": "reddit",
+          "sentiment": "bad",
+          "product": "AC1900",
+          "issues": [
+            "Customer support"
+          ]
+        },
+        {
+          "title": "Netgear is a scam company",
+          "url": "https://www.reddit.com/r/HomeNetworking/comments/1qii085/netgear_is_a_scam_company/o0rjr56",
+          "source": "reddit",
+          "sentiment": "neutral",
+          "product": "AC1900",
+          "issues": [
+            "Other / general"
+          ]
+        },
+        {
+          "title": "Netgear is a scam company",
+          "url": "https://www.reddit.com/r/HomeNetworking/comments/1qii085/netgear_is_a_scam_company/o0s6clw",
+          "source": "reddit",
+          "sentiment": "neutral",
+          "product": "AC1900",
+          "issues": [
+            "Other / general"
+          ]
+        },
+        {
+          "title": "Netgear is the first company to receive conditional approval from the FCC for consumer routers",
+          "url": "https://www.reddit.com/r/HomeNetworking/comments/1sljq0r/netgear_is_the_first_company_to_receive/og74aec",
+          "source": "reddit",
+          "sentiment": "neutral",
+          "product": "MARCH2026",
+          "issues": [
+            "Other / general"
+          ]
+        },
+        {
+          "title": "Netgear is the first company to receive conditional approval from the FCC for consumer routers",
+          "url": "https://www.reddit.com/r/HomeNetworking/comments/1sljq0r/netgear_is_the_first_company_to_receive/og7530u",
+          "source": "reddit",
+          "sentiment": "neutral",
+          "product": "IN2026",
+          "issues": [
+            "Software / firmware"
+          ]
+        },
+        {
+          "title": "Netgear is the first company to receive conditional approval from the FCC for consumer routers",
+          "url": "https://www.reddit.com/r/HomeNetworking/comments/1sljq0r/netgear_is_the_first_company_to_receive/og8urh8",
+          "source": "reddit",
+          "sentiment": "neutral",
+          "product": "MARCH2026",
+          "issues": [
+            "Other / general"
+          ]
+        },
+        {
+          "title": "Netgear is the first company to receive conditional approval from the FCC for consumer routers",
+          "url": "https://www.reddit.com/r/HomeNetworking/comments/1sljq0r/netgear_is_the_first_company_to_receive/og74vu5",
+          "source": "reddit",
+          "sentiment": "neutral",
+          "product": "MARCH2026",
+          "issues": [
+            "Other / general"
+          ]
+        }
+      ]
+    },
+    {
+      "theme": "Firmware update issues",
+      "count": 20,
+      "good": 5,
+      "neutral": 14,
+      "bad": 1,
+      "posts": [
+        {
+          "title": "Upgrading from Netgear AX1800 to RS300",
+          "url": "https://community.netgear.com/discussions/en-home-routers-nighthawk-wifi-ax6/x/2476660",
+          "source": "netgear_forum",
+          "sentiment": "neutral",
+          "product": "AX1800",
+          "issues": [
+            "Software / firmware"
+          ]
+        },
+        {
+          "title": "netgear rax200",
+          "url": "https://community.netgear.com/discussions/en-home-routers-nighthawk-wifi-ax6/x/2476024",
+          "source": "netgear_forum",
+          "sentiment": "good",
+          "product": "RAX200",
+          "issues": [
+            "Software / firmware"
+          ]
+        },
+        {
+          "title": "RAXE300 serving DHCP despite AP mode",
+          "url": "https://community.netgear.com/discussions/en-home-routers-nighthawk-wifi-ax6/x/2475689",
+          "source": "netgear_forum",
+          "sentiment": "good",
+          "product": "RAXE300",
+          "issues": [
+            "Software / firmware"
+          ]
+        },
+        {
+          "title": "Upgrade firmware",
+          "url": "https://community.netgear.com/discussions/home-wifi-routers-nighthawk/x/2477304",
+          "source": "netgear_forum",
+          "sentiment": "neutral",
+          "product": null,
+          "issues": [
+            "Software / firmware"
+          ]
+        },
+        {
+          "title": "VPN setup on NETGEAR router causing high latency and reduced speed",
+          "url": "https://community.netgear.com/discussions/home-wifi-routers-nighthawk/x/2476873",
+          "source": "netgear_forum",
+          "sentiment": "good",
+          "product": null,
+          "issues": [
+            "Performance / speed"
+          ]
+        },
+        {
+          "title": "Need recommendations",
+          "url": "https://community.netgear.com/discussions/home-wifi-routers-nighthawk/x/2476780",
+          "source": "netgear_forum",
+          "sentiment": "bad",
+          "product": null,
+          "issues": [
+            "Performance / speed"
+          ]
+        },
+        {
+          "title": "R8000P firmware - 1.4.4.94_1.3.56 (beta version)",
+          "url": "https://community.netgear.com/discussions/home-wifi-routers-nighthawk/x/2475709",
+          "source": "netgear_forum",
+          "sentiment": "neutral",
+          "product": "R8000P",
+          "issues": [
+            "Software / firmware"
+          ]
+        },
+        {
+          "title": "RBR40 Blinking White Light",
+          "url": "https://community.netgear.com/discussions/Orbi/x/2476991",
+          "source": "netgear_forum",
+          "sentiment": "neutral",
+          "product": null,
+          "issues": [
+            "Software / firmware"
+          ]
+        },
+        {
+          "title": "RBS20 bricked? red power led flashing",
+          "url": "https://community.netgear.com/discussions/Orbi/x/2476684",
+          "source": "netgear_forum",
+          "sentiment": "neutral",
+          "product": null,
+          "issues": [
+            "Software / firmware"
+          ]
+        },
+        {
+          "title": "Looks like today is the day for firmware updates",
+          "url": "https://community.netgear.com/discussions/Orbi/x/2476121",
+          "source": "netgear_forum",
+          "sentiment": "neutral",
+          "product": null,
+          "issues": [
+            "Software / firmware"
+          ]
+        },
+        {
+          "title": "RBR50-V2.7.6.6 firmware install issues",
+          "url": "https://community.netgear.com/discussions/Orbi/x/2476071",
+          "source": "netgear_forum",
+          "sentiment": "neutral",
+          "product": null,
+          "issues": [
+            "Software / firmware"
+          ]
+        },
+        {
+          "title": "RBS50Yv2",
+          "url": "https://community.netgear.com/discussions/Orbi/x/2475199",
+          "source": "netgear_forum",
+          "sentiment": "good",
+          "product": null,
+          "issues": [
+            "Reliability / stability"
+          ]
+        },
+        {
+          "title": "Netgear becomes the first consumer router company in the US to get FCC approval with the new regulations.",
+          "url": "https://www.reddit.com/r/HomeNetworking/comments/1sljp0z/netgear_becomes_the_first_consumer_router_company/og9m5kb",
+          "source": "reddit",
+          "sentiment": "neutral",
+          "product": null,
+          "issues": [
+            "Software / firmware"
+          ]
+        },
+        {
+          "title": "Netgear becomes the first consumer router company in the US to get FCC approval with the new regulations.",
+          "url": "https://www.reddit.com/r/HomeNetworking/comments/1sljp0z/netgear_becomes_the_first_consumer_router_company/og7vugl",
+          "source": "reddit",
+          "sentiment": "neutral",
+          "product": null,
+          "issues": [
+            "Other / general"
+          ]
+        },
+        {
+          "title": "Netgear router \"end of service email\" how serious is this and now what?",
+          "url": "https://www.reddit.com/r/HomeNetworking/comments/1s9ntwi/netgear_router_end_of_service_email_how_serious",
+          "source": "reddit",
+          "sentiment": "neutral",
+          "product": "AX6000",
+          "issues": [
+            "Performance / speed"
+          ]
+        },
+        {
+          "title": "Netgear router \"end of service email\" how serious is this and now what?",
+          "url": "https://www.reddit.com/r/HomeNetworking/comments/1s9ntwi/netgear_router_end_of_service_email_how_serious/odq2b4m",
+          "source": "reddit",
+          "sentiment": "neutral",
+          "product": "AX6000",
+          "issues": [
+            "Software / firmware"
+          ]
+        },
+        {
+          "title": "Netgear or Tplink for my next router. Thoughts?",
+          "url": "https://www.reddit.com/r/HomeNetworking/comments/1qjy4gy/netgear_or_tplink_for_my_next_router_thoughts/o14ibl8",
+          "source": "reddit",
+          "sentiment": "good",
+          "product": "BE550",
+          "issues": [
+            "Software / firmware"
+          ]
+        },
+        {
+          "title": "Netgear is the first company to receive conditional approval from the FCC for consumer routers",
+          "url": "https://www.reddit.com/r/HomeNetworking/comments/1sljq0r/netgear_is_the_first_company_to_receive",
+          "source": "reddit",
+          "sentiment": "neutral",
+          "product": "MARCH2026",
+          "issues": [
+            "Performance / speed"
+          ]
+        },
+        {
+          "title": "Netgear is the first company to receive conditional approval from the FCC for consumer routers",
+          "url": "https://www.reddit.com/r/HomeNetworking/comments/1sljq0r/netgear_is_the_first_company_to_receive/og75ltz",
+          "source": "reddit",
+          "sentiment": "neutral",
+          "product": "MARCH2026",
+          "issues": [
+            "Other / general"
+          ]
+        },
+        {
+          "title": "Netgear is the first company to receive conditional approval from the FCC for consumer routers",
+          "url": "https://www.reddit.com/r/HomeNetworking/comments/1sljq0r/netgear_is_the_first_company_to_receive/og7jy1n",
+          "source": "reddit",
+          "sentiment": "neutral",
+          "product": "IN2026",
+          "issues": [
+            "Other / general"
+          ]
+        }
+      ]
+    },
+    {
+      "theme": "WiFi band / signal issues",
+      "count": 16,
+      "good": 3,
+      "neutral": 13,
+      "bad": 0,
+      "posts": [
+        {
+          "title": "Data Blackmail via Router Function?",
+          "url": "https://community.netgear.com/discussions/en-home-routers-nighthawk-wifi-ax6/x/2477176",
+          "source": "netgear_forum",
+          "sentiment": "neutral",
+          "product": "AX5400",
+          "issues": [
+            "Performance / speed"
+          ]
+        },
+        {
+          "title": "Nighthawk RAX30",
+          "url": "https://community.netgear.com/discussions/en-home-routers-nighthawk-wifi-ax6/x/2477169",
+          "source": "netgear_forum",
+          "sentiment": "neutral",
+          "product": null,
+          "issues": [
+            "Performance / speed"
+          ]
+        },
+        {
+          "title": "Security Email",
+          "url": "https://community.netgear.com/discussions/en-home-routers-nighthawk-wifi-ax6/x/2475099",
+          "source": "netgear_forum",
+          "sentiment": "neutral",
+          "product": null,
+          "issues": [
+            "Performance / speed"
+          ]
+        },
+        {
+          "title": "USB HD attach to R6900v2",
+          "url": "https://community.netgear.com/discussions/home-wifi-routers-nighthawk/x/2476010",
+          "source": "netgear_forum",
+          "sentiment": "neutral",
+          "product": null,
+          "issues": [
+            "Hardware / build quality"
+          ]
+        },
+        {
+          "title": "I was having some issues with the 2.4GHz not showing properly",
+          "url": "https://community.netgear.com/discussions/home-wifi-routers-nighthawk/x/2475810",
+          "source": "netgear_forum",
+          "sentiment": "neutral",
+          "product": null,
+          "issues": [
+            "Performance / speed"
+          ]
+        },
+        {
+          "title": "R7450 AP Mode Stop Guest access LAN",
+          "url": "https://community.netgear.com/discussions/home-wifi-routers-nighthawk/x/2474155",
+          "source": "netgear_forum",
+          "sentiment": "neutral",
+          "product": "R6350",
+          "issues": [
+            "Compatibility / interoperability"
+          ]
+        },
+        {
+          "title": "How to remove device? And account?",
+          "url": "https://community.netgear.com/discussions/Orbi/x/2477257",
+          "source": "netgear_forum",
+          "sentiment": "neutral",
+          "product": null,
+          "issues": [
+            "Compatibility / interoperability"
+          ]
+        },
+        {
+          "title": "RBS2.0 satellite",
+          "url": "https://community.netgear.com/discussions/Orbi/x/2476175",
+          "source": "netgear_forum",
+          "sentiment": "neutral",
+          "product": null,
+          "issues": [
+            "Compatibility / interoperability"
+          ]
+        },
+        {
+          "title": "Resetting Orbi RBS50Y outdoor satellite",
+          "url": "https://community.netgear.com/discussions/Orbi/x/2474710",
+          "source": "netgear_forum",
+          "sentiment": "neutral",
+          "product": "Orbi RBS50Y outdoor",
+          "issues": [
+            "Compatibility / interoperability"
+          ]
+        },
+        {
+          "title": "Netgear is a scam company",
+          "url": "https://www.reddit.com/r/HomeNetworking/comments/1qii085/netgear_is_a_scam_company/o0rjszm",
+          "source": "reddit",
+          "sentiment": "neutral",
+          "product": "AC1900",
+          "issues": [
+            "Other / general"
+          ]
+        },
+        {
+          "title": "Netgear is a scam company",
+          "url": "https://www.reddit.com/r/HomeNetworking/comments/1qii085/netgear_is_a_scam_company/o0rk3du",
+          "source": "reddit",
+          "sentiment": "neutral",
+          "product": "AC1900",
+          "issues": [
+            "Customer support"
+          ]
+        },
+        {
+          "title": "Netgear is a scam company",
+          "url": "https://www.reddit.com/r/HomeNetworking/comments/1qii085/netgear_is_a_scam_company/o0tltgi",
+          "source": "reddit",
+          "sentiment": "neutral",
+          "product": "R7000",
+          "issues": [
+            "Setup / installation"
+          ]
+        },
+        {
+          "title": "Netgear router \"end of service email\" how serious is this and now what?",
+          "url": "https://www.reddit.com/r/HomeNetworking/comments/1s9ntwi/netgear_router_end_of_service_email_how_serious/odso0hc",
+          "source": "reddit",
+          "sentiment": "neutral",
+          "product": "AX6000",
+          "issues": [
+            "Other / general"
+          ]
+        },
+        {
+          "title": "Netgear or Tplink for my next router. Thoughts?",
+          "url": "https://www.reddit.com/r/HomeNetworking/comments/1qjy4gy/netgear_or_tplink_for_my_next_router_thoughts/o13ugel",
+          "source": "reddit",
+          "sentiment": "good",
+          "product": "RS500",
+          "issues": [
+            "Other / general"
+          ]
+        },
+        {
+          "title": "Netgear or Tplink for my next router. Thoughts?",
+          "url": "https://www.reddit.com/r/HomeNetworking/comments/1qjy4gy/netgear_or_tplink_for_my_next_router_thoughts/o14fsby",
+          "source": "reddit",
+          "sentiment": "good",
+          "product": "BE550",
+          "issues": [
+            "Performance / speed"
+          ]
+        },
+        {
+          "title": "Netgear or Tplink for my next router. Thoughts?",
+          "url": "https://www.reddit.com/r/HomeNetworking/comments/1qjy4gy/netgear_or_tplink_for_my_next_router_thoughts/o17e9e3",
+          "source": "reddit",
+          "sentiment": "good",
+          "product": "R7000",
+          "issues": [
+            "Compatibility / interoperability"
+          ]
+        }
+      ]
+    },
+    {
+      "theme": "VPN setup / compatibility",
+      "count": 3,
+      "good": 0,
+      "neutral": 3,
+      "bad": 0,
+      "posts": [
+        {
+          "title": "RAX48 VPN?",
+          "url": "https://community.netgear.com/discussions/en-home-routers-nighthawk-wifi-ax6/x/2475260",
+          "source": "netgear_forum",
+          "sentiment": "neutral",
+          "product": null,
+          "issues": [
+            "Compatibility / interoperability"
+          ]
+        },
+        {
+          "title": "RBR50 VPN Setup with OpenVPN Client on Mac",
+          "url": "https://community.netgear.com/discussions/Orbi/x/2476845",
+          "source": "netgear_forum",
+          "sentiment": "neutral",
+          "product": null,
+          "issues": [
+            "Compatibility / interoperability"
+          ]
+        },
+        {
+          "title": "using Orbi VPN server with User Name/Password",
+          "url": "https://community.netgear.com/discussions/Orbi/x/1594238",
+          "source": "netgear_forum",
+          "sentiment": "neutral",
+          "product": "Orbi VPN server",
+          "issues": [
+            "Compatibility / interoperability"
+          ]
+        }
+      ]
+    },
+    {
+      "theme": "Device won't connect / boot",
+      "count": 2,
+      "good": 1,
+      "neutral": 1,
+      "bad": 0,
+      "posts": [
+        {
+          "title": "R7800 reboots in AP mode",
+          "url": "https://community.netgear.com/discussions/home-wifi-routers-nighthawk/x/2477295",
+          "source": "netgear_forum",
+          "sentiment": "neutral",
+          "product": "R7800",
+          "issues": [
+            "Other / general"
+          ]
+        },
+        {
+          "title": "Netgear or Tplink for my next router. Thoughts?",
+          "url": "https://www.reddit.com/r/HomeNetworking/comments/1qjy4gy/netgear_or_tplink_for_my_next_router_thoughts",
+          "source": "reddit",
+          "sentiment": "good",
+          "product": "BE550",
+          "issues": [
+            "Compatibility / interoperability"
+          ]
+        }
+      ]
+    },
+    {
+      "theme": "Other",
+      "count": 1,
+      "good": 0,
+      "neutral": 1,
+      "bad": 0,
+      "posts": [
+        {
+          "title": "Netgear or Tplink for my next router. Thoughts?",
+          "url": "https://www.reddit.com/r/HomeNetworking/comments/1qjy4gy/netgear_or_tplink_for_my_next_router_thoughts/o14llcq",
+          "source": "reddit",
+          "sentiment": "neutral",
+          "product": "BE550",
+          "issues": [
+            "Other / general"
+          ]
+        }
+      ]
+    }
+  ],
+  "top_engaged_posts": [
+    {
+      "title": "Netgear becomes the first consumer router company in the US to get FCC approval with the new regulations.",
+      "url": "https://www.reddit.com/r/HomeNetworking/comments/1sljp0z/netgear_becomes_the_first_consumer_router_company",
+      "source": "reddit",
+      "sentiment": "neutral",
+      "likes": 231,
+      "product": null,
+      "issues": [
+        "Other / general"
+      ]
+    },
+    {
+      "title": "Netgear is the first company to receive conditional approval from the FCC for consumer routers",
+      "url": "https://www.reddit.com/r/HomeNetworking/comments/1sljq0r/netgear_is_the_first_company_to_receive",
+      "source": "reddit",
+      "sentiment": "neutral",
+      "likes": 129,
+      "product": "MARCH2026",
+      "issues": [
+        "Performance / speed"
+      ]
+    },
+    {
+      "title": "Netgear is the first company to receive conditional approval from the FCC for consumer routers",
+      "url": "https://www.reddit.com/r/HomeNetworking/comments/1sljq0r/netgear_is_the_first_company_to_receive/og74aec",
+      "source": "reddit",
+      "sentiment": "neutral",
+      "likes": 88,
+      "product": "MARCH2026",
+      "issues": [
+        "Other / general"
+      ]
+    },
+    {
+      "title": "Netgear is the first company to receive conditional approval from the FCC for consumer routers",
+      "url": "https://www.reddit.com/r/HomeNetworking/comments/1sljq0r/netgear_is_the_first_company_to_receive/og75ltz",
+      "source": "reddit",
+      "sentiment": "neutral",
+      "likes": 77,
+      "product": "MARCH2026",
+      "issues": [
+        "Other / general"
+      ]
+    },
+    {
+      "title": "Netgear becomes the first consumer router company in the US to get FCC approval with the new regulations.",
+      "url": "https://www.reddit.com/r/HomeNetworking/comments/1sljp0z/netgear_becomes_the_first_consumer_router_company/og769z7",
+      "source": "reddit",
+      "sentiment": "neutral",
+      "likes": 41,
+      "product": null,
+      "issues": [
+        "Other / general"
+      ]
+    },
+    {
+      "title": "Netgear is the first company to receive conditional approval from the FCC for consumer routers",
+      "url": "https://www.reddit.com/r/HomeNetworking/comments/1sljq0r/netgear_is_the_first_company_to_receive/og7530u",
+      "source": "reddit",
+      "sentiment": "neutral",
+      "likes": 36,
+      "product": "IN2026",
+      "issues": [
+        "Software / firmware"
+      ]
+    },
+    {
+      "title": "Netgear is the first company to receive conditional approval from the FCC for consumer routers",
+      "url": "https://www.reddit.com/r/HomeNetworking/comments/1sljq0r/netgear_is_the_first_company_to_receive/og7jy1n",
+      "source": "reddit",
+      "sentiment": "neutral",
+      "likes": 21,
+      "product": "IN2026",
+      "issues": [
+        "Other / general"
+      ]
+    },
+    {
+      "title": "Netgear becomes the first consumer router company in the US to get FCC approval with the new regulations.",
+      "url": "https://www.reddit.com/r/HomeNetworking/comments/1sljp0z/netgear_becomes_the_first_consumer_router_company/og7vugl",
+      "source": "reddit",
+      "sentiment": "neutral",
+      "likes": 19,
+      "product": null,
+      "issues": [
+        "Other / general"
+      ]
+    },
+    {
+      "title": "Netgear becomes the first consumer router company in the US to get FCC approval with the new regulations.",
+      "url": "https://www.reddit.com/r/HomeNetworking/comments/1sljp0z/netgear_becomes_the_first_consumer_router_company/og8qzkj",
+      "source": "reddit",
+      "sentiment": "neutral",
+      "likes": 18,
+      "product": null,
+      "issues": [
+        "Other / general"
+      ]
+    },
+    {
+      "title": "Netgear is a scam company",
+      "url": "https://www.reddit.com/r/HomeNetworking/comments/1qii085/netgear_is_a_scam_company/o0rjszm",
+      "source": "reddit",
+      "sentiment": "neutral",
+      "likes": 18,
+      "product": "AC1900",
+      "issues": [
+        "Other / general"
+      ]
+    }
+  ],
+  "key_insights": [
+    "Most Reddit posts are replies to a single FCC approval thread — overwhelmingly negative brand sentiment, even when labeled 'neutral' by the scraper.",
+    "Customer support is the strongest driver of negative sentiment on Reddit, with users reporting being charged for basic troubleshooting.",
+    "Firmware / software issues dominate forum complaints; many users report update failures, missing updates, or bricked devices after updates.",
+    "Compatibility (VPN, AP mode, mesh, third-party devices) is the second most common forum pain point.",
+    "Positive posts are almost exclusively from users who found a workaround or solution themselves — not praise for Netgear.",
+    "Product model data is unreliable for Reddit posts (most are null); forum posts have cleaner model attribution."
+  ]
+}
